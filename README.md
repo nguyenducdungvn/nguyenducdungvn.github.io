@@ -1,22 +1,21 @@
-# nguyenducdungvn.github.io
+# nguyenducdungvn.github.io – bản dự phòng ba nhà
 
-Bản sao dự phòng của trang **HLV Sức Khỏe** – trang cá nhân của Nguyễn Đức Dũng (bản chính: https://hlvsuckhoe.com, mã nguồn: `nguyenducdungvn/hlvsuckhoe-web`).
+Kho này **không phải trang công khai**: là bản sao dự phòng của ba trang chính, chạy trên GitHub Pages, không phụ thuộc tên miền. Nếu một tên miền hết hạn hoặc gặp sự cố, nội dung vẫn đọc được ở đây.
 
-Bản sao này chạy trên GitHub Pages, không phụ thuộc tên miền. Nếu tên miền hlvsuckhoe.com hết hạn, các bài viết vẫn đọc được ở đây.
+| Nhà | Bản chính | Bản dự phòng | Kho nguồn |
+|---|---|---|---|
+| Gieo Mầm Sức Khỏe (Hiểu) | gieomamsuckhoe.com | /gieomam/ | nguyenducdungvn/gieomamsuckhoe-web |
+| Bếp Cô Kỹ (Làm) | bepcoky.com | /bepcoky/ | tranthiky/tranthiky.github.io |
+| HLV · Hiểu Luật, Vào Sân (Chơi) | hlvsuckhoe.com | /hlv/ | nguyenducdungvn/hlvsuckhoe-web |
+| Xem trước HLV 3.0 | – | /xem-truoc/hlv/ | hlvsuckhoe-web, nhánh ban-3 |
 
-- Địa chỉ: https://nguyenducdungvn.github.io/
-- Không có tệp `CNAME` – cố ý, để trang chạy trên địa chỉ github.io.
-- Thẻ `canonical` trong mỗi bài vẫn trỏ về hlvsuckhoe.com, để Google coi bản chính là hlvsuckhoe.com và không tính trùng nội dung.
+- Workflow `.github/workflows/dong-bo.yml` chép 6 tiếng một lần (bỏ CNAME). Chạy ngay: Actions → "Đồng bộ ba nhà" → Run workflow. GitHub tạm dừng lịch nếu kho 60 ngày không hoạt động: vào Actions bật lại.
+- Thẻ canonical trong mỗi bài vẫn trỏ về tên miền chính nên Google không tính trùng.
+- Ở bản dự phòng, bộ khung chung (`nha-chung`) chỉ **đọc** số đếm, không cộng thêm; liên kết giữa các nhà đi trong bản dự phòng.
+- `index.html` (trang mục lục riêng, không cho Google lập chỉ mục) và `404.html` (đưa địa chỉ cũ `/bai-viet/...` tới đúng nhà) là tệp của kho này, workflow không ghi đè.
 
-## Đồng bộ tự động
-- Workflow `.github/workflows/dong-bo.yml` chép bản mới nhất từ `hlvsuckhoe-web` sang đây **6 tiếng một lần** (bỏ CNAME, giữ README.md và .github).
-- Muốn chạy ngay: tab **Actions** → **Đồng bộ từ hlvsuckhoe-web** → **Run workflow**.
-- GitHub tự tạm dừng lịch chạy nếu kho không có hoạt động trong 60 ngày; khi đó vào tab Actions bấm bật lại.
-
-## Những gì không có trong bản sao
-Các ứng dụng ở tên miền con (app., tho., giadinh., thienvan., phankim., kiemdem., hvflaw.) nằm ở kho riêng; liên kết tới chúng vẫn dùng tên miền hlvsuckhoe.com. Bộ đếm lượt xem chạy trên Cloudflare Worker riêng, không phụ thuộc tên miền.
+## Thêm chuyên mục riêng
+Mở `index.html` → tìm `CHUYEN_MUC` → chép một dòng, sửa tên, mô tả, địa chỉ → Commit.
 
 ## Khi tên miền hết hạn
-1. Mở `Settings → Pages` của kho này, kiểm tra trang đang chạy.
-2. Báo cho người đọc địa chỉ mới.
-3. Tôi & Gia Đình chạy trên Netlify: địa chỉ dự phòng là `https://giadinh-hlvsuckhoe.netlify.app/`. Trong `hlvsuckhoe-web` đổi `FAM_URL` (index.html) và trang `giadinh/index.html` sang địa chỉ này; bản sao tự cập nhật sau lần đồng bộ kế tiếp.
+Báo người đọc địa chỉ bản dự phòng tương ứng ở bảng trên.
