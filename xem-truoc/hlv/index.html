@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HLV · Hiểu Luật, Vào Sân</title>
+<meta name="description" content="HLV – Hiểu Luật, Vào Sân. Tổ hợp thể thao – văn hoá: hiểu luật, xem thấy hay, tập an toàn; nhà hát, phòng tranh, sân khấu múa, trạm du lịch.">
+<meta name="theme-color" content="#1D4E9E">
+<link rel="canonical" href="https://hlvsuckhoe.com/">
+<meta property="og:type" content="website"><meta property="og:title" content="HLV · Hiểu Luật, Vào Sân – tổ hợp thể thao, văn hoá">
+<meta property="og:description" content="Hiểu luật, xem thấy hay, chơi an toàn. Sân bóng, bể bơi, sân golf, nhà thi đấu, nhà hát, phòng tranh, sân khấu múa, trạm du lịch.">
+<meta property="og:url" content="https://hlvsuckhoe.com/"><meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân"><meta property="og:locale" content="vi_VN">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='44' fill='%23C8502A'/%3E%3Crect x='34' y='50' width='132' height='100' rx='6' fill='none' stroke='%23fff' stroke-width='10'/%3E%3Cline x1='100' y1='50' x2='100' y2='150' stroke='%23fff' stroke-width='10'/%3E%3Ccircle cx='100' cy='100' r='20' fill='none' stroke='%23fff' stroke-width='10'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Be+Vietnam+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="nha-chung/nha-chung.css">
+<style>
+/* VOICE: một huấn luyện viên vui tính dẫn bạn đi một vòng tổ hợp.
+   IDEA: tổ hợp thể thao – văn hoá nhìn từ trên cao; mỗi toà nhà là một góc, bấm vào thì toà nhà toả ra.
+   PICTURE: bản đồ tổ hợp: sân bóng, bể bơi, sân golf, nhà thi đấu, đường chạy, nhà hát, phòng tranh, sân khấu múa, trạm du lịch, bảng tỉ số, quầy cà phê, phòng chiếu.
+   COLOUR and TYPE: xanh sân cứng, cam đất nện, vạch vôi, nền cát; Barlow Condensed nghiêng + Be Vietnam Pro.
+   LAYOUT: dải ba nhà, tiêu đề + bảng ngày, bản đồ đầy dải, dải nút, lịch kênh, bộ đếm, chân trang. */
+:root{color-scheme:light dark;
+--bg:light-dark(#F7F6F2,#0c1322);--card:light-dark(#fff,#131d31);--ink:light-dark(#0F1A2B,#e8edf6);--mute:light-dark(#566176,#9eabc3);--line:light-dark(#dfe2e8,#25324d);
+--blue:light-dark(#1D4E9E,#6f9bea);--clay:light-dark(#C8502A,#ec7c54);--sand:light-dark(#EBDDC9,#2a2a26);--path:light-dark(#f7f1e7,#3a3a33);
+--nha-nhan:#1D4E9E;--nha-ink:var(--ink);--nha-card:var(--card);--nha-line:var(--line);--nha-mute:var(--mute);--nha-bg:var(--bg)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(24px,4vw,56px) max(4vw,16px)}.wrap{max-width:1200px;margin:auto}
+h1,h2{font-family:"Barlow Condensed","Be Vietnam Pro",sans-serif;font-style:italic;font-weight:800;line-height:.98;text-wrap:balance;margin:0 0 10px}
+h1{font-size:clamp(42px,6vw,72px)}h1 span{color:var(--clay)}h2{font-size:clamp(34px,4.4vw,52px)}
+h3{font-size:20px;line-height:1.15;margin:0 0 6px}
+p{max-width:68ch;margin:0 0 12px}.mute{color:var(--mute)}.s{font-size:14px}
+.top{display:flex;align-items:center;gap:14px;padding:10px max(4vw,16px);flex-wrap:wrap;background:#0F1A2B;color:#fff}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}.brand svg{width:40px;height:40px}
+.brand b{font:italic 800 30px/1 "Barlow Condensed",sans-serif}.brand small{display:block;font-size:12.5px;opacity:.8}
+.top [data-nha=chuoi]{flex:1 1 440px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,380px);gap:20px;align-items:end}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+.lead{font-size:18.5px}
+.map{width:100%;height:auto;display:block;border-radius:22px;margin-top:18px;background:var(--sand)}
+.obj{cursor:pointer;outline:none}.obj .hl{opacity:0;transition:opacity .2s}.obj:hover .hl,.obj:focus-visible .hl{opacity:1}
+.obj:focus-visible .lb rect{stroke:#ec7c54;stroke-width:4}
+.lb rect{fill:#0F1A2B}.lb text{fill:#fff;font:700 15px "Be Vietnam Pro",sans-serif}
+.go{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.go button{font:600 15px "Be Vietnam Pro";min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.go .d{width:10px;height:10px;border-radius:3px;background:var(--c,var(--blue))}
+.go .lbl{width:100%;font-size:13.5px;color:var(--mute);margin-top:4px}
+.sched{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.sc{border-radius:18px;padding:18px;color:#fff}
+.sc b{font:italic 800 26px/1 "Barlow Condensed",sans-serif;display:block;margin-bottom:4px}
+/* phòng */
+.nha-phong h2{font-size:clamp(38px,5vw,60px)}
+.kick{font-weight:700;color:var(--c,var(--clay));margin:0 0 4px;font-size:15px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));margin:14px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:6px;text-decoration:none}
+.card.today{border:2px solid var(--c,var(--blue))}
+.card.post{color:inherit}.card.post:hover{border-color:var(--blue)}
+.card .k{font-size:13px;font-weight:700;color:var(--c,var(--clay))}
+.card .more{margin-top:auto;font-weight:600;color:var(--c,var(--blue));text-decoration:none}
+.card a.more:hover,.card.post:hover h3{text-decoration:underline}
+.board{background:#0F1A2B;color:#fff;border-radius:20px;padding:22px;display:grid;gap:10px;margin:14px 0}
+.score{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}.score .n{font:italic 800 clamp(44px,6vw,64px)/.9 "Barlow Condensed",sans-serif}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.facts div{background:#ffffff14;border-radius:10px;padding:10px}.facts b{display:block;font:italic 800 26px/1 "Barlow Condensed",sans-serif;color:#ffb497}.facts span{font-size:13px;opacity:.85}
+.board h3{color:#ffb497;font-size:15px;margin:6px 0 0}.board p{margin:0;font-size:15.5px}.board .src{font-size:13px;opacity:.65}
+.yt{display:flex;gap:12px;align-items:center;flex-wrap:wrap;background:var(--blue);color:#fff;border-radius:18px;padding:16px 18px;margin:16px 0}
+.yt a{background:#e62117;color:#fff;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:99px;min-height:44px;display:inline-flex;align-items:center}
+.song{display:flex;gap:10px;align-items:center;flex-direction:row}.song i{flex:none;width:40px;height:40px;border-radius:10px;background:#e62117;display:grid;place-items:center;color:#fff;font-style:normal}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{font:600 14px "Be Vietnam Pro";min-height:40px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.rules{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.rules div{border-left:4px solid var(--clay);padding:2px 0 2px 12px}
+footer{background:#0F1A2B;color:#cfd6e4}footer .cols{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+footer a{display:block;text-decoration:none;padding:3px 0;color:#cfd6e4}footer b{color:#fff}
+.demo{background:var(--clay);color:#fff;text-align:center;font-size:13.5px;padding:6px 12px}
+</style>
+<script>
+window.NHA_CONFIG={site:'home',counterUrl:'https://hlv-dem.nddzungx.workers.dev',
+cafe:{tieuDe:'Mời HLV một ly cà phê',loi:'Tổ hợp mở cửa miễn phí. Thấy hữu ích thì mời Dũng một ly nhé.',ten:'NGUYEN DUC DUNG',nganHang:'BIDV',maNH:'BIDV',soTk:'3210256468',noiDung:'Moi HLV ca phe',paypal:'ndd.phateco@gmail.com'}};
+</script>
+<script src="js/daily.js" defer></script>
+<script src="nha-chung/nha-chung.js" defer></script>
+</head>
+<body>
+<header class="top">
+<a class="brand" href="#"><svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" rx="44" fill="#C8502A"/><rect x="34" y="50" width="132" height="100" rx="6" fill="none" stroke="#fff" stroke-width="10"/><line x1="100" y1="50" x2="100" y2="150" stroke="#fff" stroke-width="10"/><circle cx="100" cy="100" r="20" fill="none" stroke="#fff" stroke-width="10"/><circle cx="142" cy="78" r="9" fill="#0F1A2B"/></svg><span><b>HLV</b><small>Hiểu Luật, Vào Sân</small></span></a>
+<nav data-nha="chuoi"></nav>
+</header>
+
+<section class="band" style="padding-bottom:0"><div class="wrap">
+<div class="hero">
+<div><h1>Tổ hợp thể thao – văn hoá.<br><span>Hiểu rồi, vào sân.</span></h1>
+<p class="lead mute">Khoẻ từ <a href="https://gieomamsuckhoe.com/">Gieo Mầm</a>, ăn lành từ <a href="https://bepcoky.com">Bếp Cô Kỹ</a> – giờ thì ra sân. Bấm vào một toà nhà để vào trong.</p></div>
+<div data-nha="ngay"></div>
+</div>
+<svg class="map" viewBox="0 0 1200 840" role="group" aria-label="Bản đồ tổ hợp: bấm vào từng toà nhà">
+<rect width="1200" height="840" fill="var(--sand)"/><path d="M0 690 H1200" stroke="var(--path)" stroke-width="30"/>
+<path d="M0 340 H1200 M600 0 V680" stroke="var(--path)" stroke-width="34"/>
+<circle cx="600" cy="340" r="54" fill="var(--path)"/><circle cx="600" cy="340" r="30" fill="#7fb36a"/>
+<!-- sân bóng -->
+<g class="obj" tabindex="0" role="button" aria-label="Sân vận động – bóng đá" data-mo="san-bong" transform="translate(40 30)">
+<rect class="hl" x="-10" y="-10" width="340" height="250" rx="22" fill="#1D4E9E" opacity=".22"/><rect width="320" height="230" rx="18" fill="#c9c3b5"/><rect x="24" y="22" width="272" height="186" rx="4" fill="#4f9a55"/>
+<g fill="none" stroke="#fff" stroke-width="4"><rect x="34" y="32" width="252" height="166"/><line x1="160" y1="32" x2="160" y2="198"/><circle cx="160" cy="115" r="26"/><rect x="34" y="78" width="38" height="74"/><rect x="248" y="78" width="38" height="74"/></g>
+<g class="lb" transform="translate(160 -2)"><rect x="-58" y="-16" width="116" height="28" rx="14"/><text text-anchor="middle" y="3">Sân bóng</text></g></g>
+<!-- bể bơi -->
+<g class="obj" tabindex="0" role="button" aria-label="Bể bơi" data-mo="be-boi" transform="translate(390 40)">
+<rect class="hl" x="-10" y="-10" width="190" height="220" rx="18" fill="#1D4E9E" opacity=".22"/><rect width="170" height="200" rx="14" fill="#fff"/><rect x="14" y="14" width="142" height="172" rx="6" fill="#4fb3e0"/>
+<g stroke="#fff" stroke-width="3" stroke-dasharray="8 8"><line x1="42" y1="14" x2="42" y2="186"/><line x1="71" y1="14" x2="71" y2="186"/><line x1="100" y1="14" x2="100" y2="186"/><line x1="129" y1="14" x2="129" y2="186"/></g>
+<g class="lb" transform="translate(85 -2)"><rect x="-44" y="-16" width="88" height="28" rx="14"/><text text-anchor="middle" y="3">Bể bơi</text></g></g>
+<!-- nhà hát -->
+<g class="obj" tabindex="0" role="button" aria-label="Nhà hát – âm nhạc" data-mo="nha-hat" transform="translate(660 30)">
+<rect class="hl" x="-10" y="-10" width="270" height="250" rx="20" fill="#C8502A" opacity=".22"/><path d="M0 230 V80 Q125 -20 250 80 V230z" fill="#8f2d1c"/><path d="M30 230 V96 Q125 20 220 96 V230z" fill="#b5462e"/>
+<g fill="#F2A93B"><rect x="60" y="150" width="18" height="80"/><rect x="100" y="150" width="18" height="80"/><rect x="132" y="150" width="18" height="80"/><rect x="172" y="150" width="18" height="80"/></g><path d="M110 92 v32 a8 8 0 1 1 -6 -8 V100 l24 -6 v24 a8 8 0 1 1 -6 -8 V100z" fill="#fff"/>
+<g class="lb" transform="translate(125 -2)"><rect x="-50" y="-16" width="100" height="28" rx="14"/><text text-anchor="middle" y="3">Nhà hát</text></g></g>
+<!-- phòng tranh -->
+<g class="obj" tabindex="0" role="button" aria-label="Phòng tranh – hội hoạ" data-mo="phong-tranh" transform="translate(950 40)">
+<rect class="hl" x="-10" y="-10" width="230" height="220" rx="18" fill="#C8502A" opacity=".22"/><rect width="210" height="200" rx="10" fill="#f3efe6" stroke="#0F1A2B" stroke-width="4"/>
+<rect x="20" y="30" width="70" height="56" fill="#1D4E9E"/><circle cx="72" cy="46" r="9" fill="#F2A93B"/><rect x="110" y="30" width="80" height="56" fill="#C8502A"/><path d="M110 86 l26 -30 l20 18 l34 -26 v38z" fill="#4f9a55"/><rect x="20" y="110" width="170" height="70" fill="#E9D8C2"/><path d="M30 170 q40 -50 80 -10 t70 -20" stroke="#0F1A2B" stroke-width="4" fill="none"/>
+<g class="lb" transform="translate(105 -2)"><rect x="-62" y="-16" width="124" height="28" rx="14"/><text text-anchor="middle" y="3">Phòng tranh</text></g></g>
+<!-- sân golf -->
+<g class="obj" tabindex="0" role="button" aria-label="Sân golf" data-mo="san-golf" transform="translate(40 390)">
+<rect class="hl" x="-10" y="-10" width="300" height="270" rx="30" fill="#1D4E9E" opacity=".22"/><path d="M10 120 C10 30 120 0 200 30 C290 60 290 180 220 230 C150 270 10 240 10 120z" fill="#6fae5c"/><ellipse cx="190" cy="90" rx="58" ry="40" fill="#8fd17a"/><ellipse cx="90" cy="190" rx="30" ry="18" fill="#efe1b8"/><line x1="196" y1="90" x2="196" y2="30" stroke="#fff" stroke-width="4"/><path d="M196 30 l30 10 l-30 10z" fill="#C8502A"/><circle cx="196" cy="92" r="5" fill="#0F1A2B"/>
+<g class="lb" transform="translate(140 -2)"><rect x="-48" y="-16" width="96" height="28" rx="14"/><text text-anchor="middle" y="3">Sân golf</text></g></g>
+<!-- nhà thi đấu -->
+<g class="obj" tabindex="0" role="button" aria-label="Nhà thi đấu – cầu lông, pickleball, bóng bàn" data-mo="nha-thi-dau" transform="translate(360 390)">
+<rect class="hl" x="-10" y="-10" width="230" height="250" rx="20" fill="#1D4E9E" opacity=".22"/><rect width="210" height="230" rx="16" fill="#1D4E9E"/><rect x="18" y="18" width="174" height="194" rx="4" fill="#C8502A"/>
+<g fill="none" stroke="#fff" stroke-width="4"><rect x="30" y="30" width="150" height="170"/><line x1="30" y1="115" x2="180" y2="115"/><line x1="105" y1="30" x2="105" y2="80"/><line x1="105" y1="150" x2="105" y2="200"/><line x1="30" y1="80" x2="180" y2="80"/><line x1="30" y1="150" x2="180" y2="150"/></g>
+<g class="lb" transform="translate(105 -2)"><rect x="-66" y="-16" width="132" height="28" rx="14"/><text text-anchor="middle" y="3">Nhà thi đấu</text></g></g>
+<!-- sân khấu múa -->
+<g class="obj" tabindex="0" role="button" aria-label="Sân khấu múa – ba lê, múa dân gian" data-mo="san-khau" transform="translate(660 390)">
+<rect class="hl" x="-10" y="-10" width="250" height="250" rx="22" fill="#C8502A" opacity=".22"/><path d="M0 230 L0 60 L230 60 L230 230z" fill="#3a2a5a"/><path d="M0 60 q60 70 0 170z M230 60 q-60 70 0 170z" fill="#b5462e"/><ellipse cx="115" cy="200" rx="80" ry="22" fill="#F2A93B" opacity=".5"/>
+<g transform="translate(115 150)" fill="#fff"><circle cy="-36" r="9"/><path d="M0 -26 l-4 26 l-16 24 M0 -26 l4 26 l20 18 M-2 -18 l-24 -12 M2 -18 l24 -16" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/></g>
+<g class="lb" transform="translate(115 40)"><rect x="-60" y="-16" width="120" height="28" rx="14"/><text text-anchor="middle" y="3">Sân khấu múa</text></g></g>
+<!-- đường chạy -->
+<g class="obj" tabindex="0" role="button" aria-label="Đường chạy, khu khởi động và trạm Garmin" data-mo="duong-chay" transform="translate(940 380)">
+<rect class="hl" x="-12" y="-10" width="250" height="160" rx="70" fill="#1D4E9E" opacity=".22"/><rect width="226" height="140" rx="70" fill="#C8502A"/><rect x="26" y="26" width="174" height="88" rx="44" fill="#6fae5c"/><rect x="13" y="13" width="200" height="114" rx="57" fill="none" stroke="#fff" stroke-width="2" opacity=".7"/>
+<g class="lb" transform="translate(113 -2)"><rect x="-58" y="-16" width="116" height="28" rx="14"/><text text-anchor="middle" y="3">Đường chạy</text></g></g>
+<!-- trạm du lịch -->
+<g class="obj" tabindex="0" role="button" aria-label="Trạm du lịch" data-mo="du-lich" transform="translate(950 560)">
+<rect class="hl" x="-10" y="-10" width="220" height="110" rx="16" fill="#C8502A" opacity=".22"/><rect width="200" height="90" rx="12" fill="#0F1A2B"/><path d="M20 70 l40 -44 l26 26 l20 -16 l40 34z" fill="#4f9a55"/><circle cx="150" cy="30" r="12" fill="#F2A93B"/>
+<g class="lb" transform="translate(100 -2)"><rect x="-56" y="-16" width="112" height="28" rx="14"/><text text-anchor="middle" y="3">Du lịch</text></g></g>
+<!-- khu trò chơi -->
+<g class="obj" tabindex="0" role="button" aria-label="Khu trò chơi – Kiểm Đếm Ca Đêm, Phù thủy Phân kim, The Invisible Flaw" data-mo="khu-tro-choi" transform="translate(60 720)">
+<rect class="hl" x="-10" y="-10" width="420" height="120" rx="16" fill="#3a2a5a" opacity=".25"/><rect width="400" height="100" rx="12" fill="#3a2a5a"/>
+<g transform="translate(24 16)"><rect width="60" height="68" rx="8" fill="#241a3a"/><rect x="8" y="8" width="44" height="30" rx="3" fill="#0d1020"/><circle cx="20" cy="52" r="6" fill="#c0392b"/><circle cx="40" cy="52" r="6" fill="#F2A93B"/></g>
+<g transform="translate(104 16)"><path d="M18 0 h16 v20 l18 36 a6 6 0 0 1 -5 9 h-48 a6 6 0 0 1 -5 -9 l18 -36z" fill="#e8f6ff"/><path d="M6 52 l10 -18 h20 l10 18z" fill="#F2A93B"/></g>
+<g transform="translate(184 18)"><rect width="80" height="62" rx="8" fill="#2b2b2b"/><rect x="6" y="6" width="68" height="34" rx="3" fill="#0d2b1a"/><path d="M10 30 h14 l4 -18 l4 18 h14 l3 -8 l3 8 h18" stroke="#4ade80" stroke-width="2.5" fill="none"/></g>
+<text x="330" y="58" text-anchor="middle" font-family="Barlow Condensed" font-style="italic" font-weight="800" font-size="30" fill="#fff">PLAY</text>
+<g class="lb" transform="translate(200 -4)"><rect x="-62" y="-16" width="124" height="28" rx="14"/><text text-anchor="middle" y="3">Khu trò chơi</text></g></g>
+<!-- ga ra công nghệ -->
+<g class="obj" tabindex="0" role="button" aria-label="Ga ra công nghệ – xe tự lái" data-mo="ga-ra" transform="translate(500 720)">
+<rect class="hl" x="-10" y="-10" width="300" height="120" rx="16" fill="#1D4E9E" opacity=".22"/><rect width="280" height="100" rx="10" fill="#cfd3da"/><rect x="20" y="24" width="240" height="76" fill="#8a94a6"/><g stroke="#b8bec9" stroke-width="3"><line x1="20" y1="44" x2="260" y2="44"/><line x1="20" y1="64" x2="260" y2="64"/></g>
+<g transform="translate(90 50)"><path d="M0 40 v-14 q3 -8 13 -10 l16 -14 h44 l19 14 q13 2 16 10 v14z" fill="#c0392b"/><circle cx="26" cy="42" r="10" fill="#2b2b2b"/><circle cx="84" cy="42" r="10" fill="#2b2b2b"/></g>
+<g class="lb" transform="translate(140 -4)"><rect x="-68" y="-16" width="136" height="28" rx="14"/><text text-anchor="middle" y="3">Ga ra công nghệ</text></g></g>
+<!-- bảng tỉ số, cà phê, phòng chiếu quanh vòng xoay -->
+<g class="obj" tabindex="0" role="button" aria-label="Bảng tỉ số – ngày và lịch nghỉ lễ" data-mo="bang-tin" transform="translate(500 270)">
+<rect width="70" height="44" rx="6" fill="#0F1A2B"/><text x="35" y="31" text-anchor="middle" font-family="Barlow Condensed" font-style="italic" font-weight="800" font-size="26" fill="#ffb497" id="bangSo">01</text></g>
+<g class="obj" tabindex="0" role="button" aria-label="Phòng chiếu – kênh YouTube HLV" data-mo="kenh" transform="translate(632 270)">
+<rect width="70" height="44" rx="6" fill="#e62117"/><path d="M28 12 l18 10 l-18 10z" fill="#fff"/></g>
+<g class="obj" tabindex="0" role="button" aria-label="Quầy cà phê" data-mo="cafe" transform="translate(566 392)">
+<rect width="68" height="44" rx="8" fill="#a8743f"/><path d="M22 12 h20 l-3 20 h-14z" fill="#fff"/></g>
+</svg>
+<div class="go">
+<span class="lbl">Thể thao</span><button data-mo="san-bong"><span class="d"></span>Sân bóng</button><button data-mo="be-boi"><span class="d"></span>Bể bơi</button><button data-mo="san-golf"><span class="d"></span>Sân golf</button><button data-mo="nha-thi-dau"><span class="d"></span>Nhà thi đấu</button><button data-mo="duong-chay"><span class="d"></span>Đường chạy &amp; Garmin</button>
+<span class="lbl">Văn hoá</span><button data-mo="nha-hat" style="--c:var(--clay)"><span class="d"></span>Nhà hát</button><button data-mo="phong-tranh" style="--c:var(--clay)"><span class="d"></span>Phòng tranh</button><button data-mo="san-khau" style="--c:var(--clay)"><span class="d"></span>Sân khấu múa</button><button data-mo="du-lich" style="--c:var(--clay)"><span class="d"></span>Du lịch</button>
+<span class="lbl">Giải trí</span><button data-mo="khu-tro-choi" style="--c:#3a2a5a"><span class="d"></span>Khu trò chơi</button><button data-mo="ga-ra" style="--c:#8a94a6"><span class="d"></span>Ga ra công nghệ</button>
+<span class="lbl">Quầy chung</span><button data-mo="kenh" style="--c:#e62117"><span class="d"></span>Phòng chiếu YouTube</button><button data-mo="bang-tin" style="--c:#0F1A2B"><span class="d"></span>Bảng ngày</button><button data-mo="cafe" style="--c:#a8743f"><span class="d"></span>Cà phê</button>
+</div>
+</div></section>
+
+<section class="band" id="bai-moi"><div class="wrap">
+<h2>Kệ bài viết</h2>
+<p class="mute">Bài đọc kỹ, có sân vẽ tay và mô phỏng để tự thử. Mỗi bài là khung cho một video sau này.</p>
+<div class="grid"><a class="card post" href="bai-viet/bong-da-cho-nguoi-moi.html"><span class="k">Sân bóng</span><h3>Bóng đá cho người mới</h3><p class="s mute">Nhìn ra khoảng trống.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/boi-loi-cho-nguoi-moi.html"><span class="k">Bể bơi</span><h3>Bơi lội cho người mới</h3><p class="s mute">Làm bạn với nước.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/golf-cho-nguoi-moi.html"><span class="k">Sân golf</span><h3>Golf cho người mới</h3><p class="s mute">Trò chơi của sự trung thực.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/khoi-dong-va-gian-co-dung-cach.html"><span class="k">Trước khi vào sân</span><h3>Khởi động và giãn cơ đúng cách</h3><p class="s mute">5 phút trước, 5 phút sau.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/nhac-co-dien-cho-nguoi-moi.html"><span class="k">Nhà hát</span><h3>Nhạc cổ điển cho người mới</h3><p class="s mute">Nghệ thuật của thời gian.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/dem-guitar-bon-hop-am.html"><span class="k">Nhà hát</span><h3>Đệm guitar bốn hợp âm</h3><p class="s mute">Cho người mới cầm đàn.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/sang-tac-bai-hat-cho-nguoi-moi.html"><span class="k">Nhà hát</span><h3>Sáng tác bài hát cho người mới</h3><p class="s mute">Tám chữ đầu tiên.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/hoi-hoa-cho-nguoi-moi.html"><span class="k">Phòng tranh</span><h3>Hội hoạ cho người mới</h3><p class="s mute">Học cách nhìn ánh sáng.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/ba-le-cho-nguoi-moi.html"><span class="k">Sân khấu múa</span><h3>Ba lê cho người mới</h3><p class="s mute">Đối thoại với trọng lực.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/mua-dan-gian-viet-nam.html"><span class="k">Sân khấu múa</span><h3>Múa dân gian Việt</h3><p class="s mute">Tay, nón, quạt và vòng xoè.</p><span class="more">Đọc bài →</span></a><a class="card post" href="bai-viet/fsd-v15-xe-tu-lai-co-giam-sat.html"><span class="k">Ga ra công nghệ</span><h3>FSD v15: xe tự lái có giám sát</h3><p class="s mute">Khi chiếc xe cho bạn xem nó đang nghĩ gì.</p><span class="more">Đọc bài →</span></a></div>
+<p class="s mute">Bài sức khoẻ, an toàn trong nhà, thở và thiền đã chuyển sang nhà <a href="https://gieomamsuckhoe.com/">Gieo Mầm Sức Khỏe</a>.</p>
+</div></section>
+
+<!-- ============ CÁC TOÀ NHÀ TOẢ RA ============ -->
+<template id="tplSport"><div class="board"><div class="score"><span class="n"></span><span class="u"></span></div><div class="facts"></div><h3>Luật trong 5 phút</h3><p class="law"></p><h3>Xem thấy hay</h3><p class="see"></p><h3>Khi tự chơi</h3><p class="play"></p><span class="src"></span></div></template>
+
+<section class="nha-phong" id="san-bong" aria-labelledby="h-sb"><p class="kick">Sân vận động</p><h2 id="h-sb">Bóng đá</h2><div data-sport="bong-da"></div>
+<div class="grid"><div class="card"><span class="k">Bài viết</span><h3>Bóng đá: mười một người, một quả bóng</h3><a class="more" href="bai-viet/bong-da-cho-nguoi-moi.html">Đọc bài →</a></div></div>
+<div data-nha="tim" data-slug="hlv-bong-da" data-title="Bóng đá – HLV" data-hash="#san-bong"></div></section>
+
+<section class="nha-phong" id="be-boi" aria-labelledby="h-bb"><p class="kick">Bể bơi</p><h2 id="h-bb">Bơi lội</h2><div data-sport="boi"></div>
+<div class="grid"><div class="card"><span class="k">Bài viết</span><h3>Bơi lội: cuộc trò chuyện với dòng nước</h3><a class="more" href="bai-viet/boi-loi-cho-nguoi-moi.html">Đọc bài →</a></div></div>
+<div data-nha="tim" data-slug="hlv-boi" data-title="Bơi lội – HLV" data-hash="#be-boi"></div></section>
+
+<section class="nha-phong" id="san-golf" aria-labelledby="h-sg"><p class="kick">Sân golf</p><h2 id="h-sg">Golf</h2><div data-sport="golf"></div>
+<div class="grid"><div class="card"><span class="k">Bài viết</span><h3>Golf: cuộc đối thoại giữa bạn và chính mình</h3><a class="more" href="bai-viet/golf-cho-nguoi-moi.html">Đọc bài →</a></div></div>
+<div data-nha="tim" data-slug="hlv-golf" data-title="Golf – HLV" data-hash="#san-golf"></div></section>
+
+<section class="nha-phong" id="nha-thi-dau" aria-labelledby="h-nt"><p class="kick">Nhà thi đấu</p><h2 id="h-nt">Cầu lông, pickleball, bóng bàn</h2>
+<div class="chips" role="group" aria-label="Chọn môn"><button data-sw="cau-long" aria-pressed="true">Cầu lông</button><button data-sw="pickleball" aria-pressed="false">Pickleball</button></div>
+<div data-sport="cau-long" id="ntSport"></div>
+<div class="card today"><span class="k">Mẹo thể thao hôm nay</span><p id="sportTip"></p></div>
+<div data-nha="tim" data-slug="hlv-nha-thi-dau" data-title="Nhà thi đấu – HLV" data-hash="#nha-thi-dau"></div></section>
+
+<section class="nha-phong" id="duong-chay" aria-labelledby="h-dc"><p class="kick">Đường chạy · khu khởi động · trạm Garmin</p><h2 id="h-dc">Trước khi vào sân</h2><div data-sport="chay"></div>
+<div class="grid">
+<div class="card"><span class="k">Bài viết</span><h3>Khởi động &amp; giãn cơ đúng cách</h3><p class="s mute">10 phút làm nóng cho mọi môn.</p><a class="more" href="bai-viet/khoi-dong-va-gian-co-dung-cach.html">Đọc bài →</a></div>
+<div class="card"><span class="k">Sắp có · nhip.hlvsuckhoe.com</span><h3>NhịpKhỏe – đồng hồ nói gì sau trận</h3><p class="s mute">Đọc tệp xuất dữ liệu Garmin ngay trên trình duyệt, không gửi đi đâu.</p></div>
+<div class="card"><span class="k">Bài viết sắp đăng</span><h3>Đồng hồ Garmin đo được gì?</h3><p class="s mute">Hướng dẫn đọc các chỉ số sức khoẻ.</p></div>
+</div>
+<p class="s mute">Chỉ số chỉ để tham khảo, không thay thế tư vấn chuyên môn. Muốn hiểu cơ thể từ gốc: sang <a href="https://gieomamsuckhoe.com/#than">Gieo Mầm – Thân khoẻ</a>.</p>
+<div data-nha="tim" data-slug="hlv-duong-chay" data-title="Trước khi vào sân – HLV" data-hash="#duong-chay"></div></section>
+
+<section class="nha-phong" id="nha-hat" style="--c:var(--clay)" aria-labelledby="h-nh"><p class="kick">Nhà hát</p><h2 id="h-nh">Âm nhạc</h2>
+<div class="grid">
+<div class="card"><span class="k">Nhập môn</span><h3>Nhạc cổ điển: bốn trăm năm lắng nghe</h3><a class="more" href="bai-viet/nhac-co-dien-cho-nguoi-moi.html">Đọc bài →</a></div>
+<div class="card"><span class="k">Tự chơi</span><h3>Đệm guitar với bốn hợp âm</h3><a class="more" href="bai-viet/dem-guitar-bon-hop-am.html">Đọc bài →</a></div>
+<div class="card"><span class="k">Tự viết</span><h3>Sáng tác bài hát cho người mới</h3><a class="more" href="bai-viet/sang-tac-bai-hat-cho-nguoi-moi.html">Đọc bài →</a></div>
+</div>
+<h3>Hai mươi bài hát của Dũng</h3>
+<div class="chips" id="songChips" role="group" aria-label="Lọc bài hát"><button data-f="all" aria-pressed="true">Tất cả</button><button data-f="kheo" aria-pressed="false">Sống khoẻ</button><button data-f="tam" aria-pressed="false">An tâm &amp; thiền</button><button data-f="luc" aria-pressed="false">Nghị lực</button><button data-f="nha" aria-pressed="false">Gia đình vui</button><button data-f="tri" aria-pressed="false">Tri ân &amp; khoa học</button></div>
+<div class="grid" id="songBox"></div>
+<div class="yt"><span>Hơn 160 video trên kênh nhạc của Dũng</span><a href="https://www.youtube.com/@nguyenducdung1977?sub_confirmation=1">@nguyenducdung1977</a></div>
+<div data-nha="tim" data-slug="hlv-nha-hat" data-title="Nhà hát – HLV" data-hash="#nha-hat"></div></section>
+
+<section class="nha-phong" id="phong-tranh" style="--c:var(--clay)" aria-labelledby="h-pt"><p class="kick">Phòng tranh</p><h2 id="h-pt">Hội hoạ</h2>
+<div class="grid">
+<div class="card"><span class="k">Nhập môn</span><h3>Hội hoạ: cùng một cảnh, nhiều cách nhìn</h3><a class="more" href="bai-viet/hoi-hoa-cho-nguoi-moi.html">Đọc bài →</a></div>
+<div class="card today"><span class="k">Thử vẽ hôm nay</span><p id="artTip"></p></div>
+</div>
+<div data-nha="tim" data-slug="hlv-phong-tranh" data-title="Phòng tranh – HLV" data-hash="#phong-tranh"></div></section>
+
+<section class="nha-phong" id="san-khau" style="--c:var(--clay)" aria-labelledby="h-sk"><p class="kick">Sân khấu múa</p><h2 id="h-sk">Múa</h2>
+<div class="grid">
+<div class="card"><span class="k">Nhập môn</span><h3>Ba lê cho người mới</h3><a class="more" href="bai-viet/ba-le-cho-nguoi-moi.html">Đọc bài →</a></div>
+<div class="card"><span class="k">Văn hoá Việt</span><h3>Múa dân gian Việt Nam</h3><a class="more" href="bai-viet/mua-dan-gian-viet-nam.html">Đọc bài →</a></div>
+</div>
+<div data-nha="tim" data-slug="hlv-san-khau" data-title="Sân khấu múa – HLV" data-hash="#san-khau"></div></section>
+
+<section class="nha-phong" id="du-lich" style="--c:var(--clay)" aria-labelledby="h-dl"><p class="kick">Trạm du lịch</p><h2 id="h-dl">Đi để thấy</h2>
+<p class="mute">Mỗi ngày một nơi ở Việt Nam – đi bộ, leo núi, bơi biển là cách vận động vui nhất.</p>
+<div class="grid" id="travelBox"></div>
+<div data-nha="tim" data-slug="hlv-du-lich" data-title="Du lịch – HLV" data-hash="#du-lich"></div></section>
+
+<section class="nha-phong" id="kenh" style="--c:#e62117" aria-labelledby="h-k"><p class="kick">Phòng chiếu</p><h2 id="h-k">Kênh YouTube HLV</h2>
+<p class="mute">Mỗi toà nhà là một danh sách phát. Video đầu tiên làm từ các bài đã có trên trang.</p>
+<div class="rules">
+<div><b>Không cá cược</b><p class="s mute">Không dự đoán kèo, không liên kết nhà cái.</p></div>
+<div><b>Luật có ngày tháng</b><p class="s mute">Mỗi thẻ ghi bản luật, ngày cập nhật, nguồn liên đoàn.</p></div>
+<div><b>Hình tự vẽ</b><p class="s mute">Không dùng ảnh phát sóng, biểu trưng giải đấu.</p></div>
+</div>
+<div class="yt"><span>Kênh đang chuẩn bị – tạm theo dõi kênh nhạc của Dũng</span><a href="https://www.youtube.com/@nguyenducdung1977">@nguyenducdung1977</a></div></section>
+
+<section class="nha-phong" id="khu-tro-choi" style="--c:#6b4fa0" aria-labelledby="h-tc"><p class="kick">Khu trò chơi</p><h2 id="h-tc">Chơi mà học</h2>
+<div class="grid">
+<div class="card"><span class="k">Truyện tương tác</span><h3>Kiểm Đếm Ca Đêm – Mùa 1</h3><p class="s mute">Kinh dị tâm lý, 4 màn: đêm cuối kiểm đếm 40 căn hộ trước khi nhà tập thể B4 bị phá dỡ.</p><a class="more" href="https://kiemdem.hlvsuckhoe.com/">Chơi →</a></div>
+<div class="card"><span class="k">Truyện tương tác</span><h3>Kiểm Đếm Ca Đêm – Mùa 2: Phiếu Bàn Giao</h3><p class="s mute">Tập 1 Bãi Bồi: 3 màn, khoảng 40 phút, 10 kết thúc. Chơi riêng được.</p><a class="more" href="https://kiemdem2.hlvsuckhoe.com/">Chơi →</a></div>
+<div class="card"><span class="k">Trò chơi giáo dục</span><h3>Phù thủy Phân kim</h3><p class="s mute">Hoá học nghề tinh luyện vàng bạc: 7 nhiệm vụ, phòng thí nghiệm 3D. Không phải hướng dẫn tự làm tại nhà.</p><a class="more" href="https://phankim.hlvsuckhoe.com/">Chơi →</a></div>
+<div class="card"><span class="k">Mô phỏng nghề</span><h3>The Invisible Flaw</h3><p class="s mute">Kiểm tra không phá huỷ: chọn phương pháp, đọc tín hiệu, ký Đạt hay Loại. Điểm trong game không thay thế chứng nhận NDT.</p><a class="more" href="https://hvflaw.hlvsuckhoe.com/">Mở →</a></div>
+</div>
+<div data-nha="tim" data-slug="hlv-khu-tro-choi" data-title="Khu trò chơi – HLV" data-hash="#khu-tro-choi"></div></section>
+
+<section class="nha-phong" id="ga-ra" style="--c:#5a6475" aria-labelledby="h-gr"><p class="kick">Ga ra công nghệ</p><h2 id="h-gr">Xe và máy móc</h2>
+<div class="grid"><div class="card"><span class="k">Bài viết</span><h3>FSD v15: khi chiếc xe cho bạn xem nó đang nghĩ gì</h3><p class="s mute">Con đường mô phỏng, đo phản xạ người giám sát.</p><a class="more" href="bai-viet/fsd-v15-xe-tu-lai-co-giam-sat.html">Đọc bài →</a></div></div>
+<div data-nha="tim" data-slug="hlv-ga-ra" data-title="Ga ra công nghệ – HLV" data-hash="#ga-ra"></div></section>
+
+<section class="nha-phong" id="chuyen-nha" style="--c:#0F8A5F" aria-labelledby="h-cn"><p class="kick">Đã chuyển nhà</p><h2 id="h-cn">Góc này giờ ở Gieo Mầm Sức Khỏe</h2>
+<p>Từ tháng 12/2026, toàn bộ kiến thức sức khoẻ – thân, tâm, trí, thở và thiền, an toàn trong nhà, gia đình, chỉ mục BS. Trần Văn Phúc – chuyển sang nhà riêng <b>Gieo Mầm Sức Khỏe</b>. HLV giữ phần thể thao và văn hoá.</p>
+<p><a class="more" id="cnLink" href="https://gieomamsuckhoe.com/" style="display:inline-flex;min-height:44px;align-items:center;padding:0 18px;border-radius:99px;background:#0F8A5F;color:#fff;text-decoration:none;font-weight:700">Sang Gieo Mầm Sức Khỏe →</a></p></section>
+
+<section class="nha-phong" id="bang-tin" aria-labelledby="h-bt"><p class="kick">Bảng tỉ số</p><h2 id="h-bt">Hôm nay</h2><div data-nha="ngay"></div></section>
+<section class="nha-phong" id="cafe" aria-labelledby="h-cf"><p class="kick">Quầy cà phê</p><h2 id="h-cf">Nghỉ giữa hiệp</h2><div data-nha="cafe"></div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap"><div data-nha="dem"></div></div></section>
+<footer class="band"><div class="wrap cols">
+<div><b>HLV · Hiểu Luật, Vào Sân</b><p class="s">Tập luyện và chỉ số chỉ để tham khảo, không thay thế tư vấn chuyên môn. Luật thay đổi theo mùa giải – luôn xem nguồn chính thức.</p></div>
+<div><b>Thể thao</b><a href="#san-bong" data-mo="san-bong">Bóng đá</a><a href="#be-boi" data-mo="be-boi">Bơi lội</a><a href="#san-golf" data-mo="san-golf">Golf</a><a href="#nha-thi-dau" data-mo="nha-thi-dau">Cầu lông · Pickleball</a></div>
+<div><b>Văn hoá</b><a href="#nha-hat" data-mo="nha-hat">Nhà hát</a><a href="#phong-tranh" data-mo="phong-tranh">Phòng tranh</a><a href="#san-khau" data-mo="san-khau">Sân khấu múa</a><a href="#du-lich" data-mo="du-lich">Du lịch</a></div>
+<div><b>Ba nhà</b><a href="https://gieomamsuckhoe.com/">Gieo Mầm – Hiểu</a><a href="https://bepcoky.com">Bếp Cô Kỹ – Làm</a><a href="#">HLV – Chơi</a><span class="s">© 2026 Nguyễn Đức Dũng · bản 3.0.0 · Thời tiết: Open-Meteo; vị trí chỉ dùng khi bạn bấm</span></div>
+</div></footer>
+
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+var D=window.HLV_DAILY||{},esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+var now=new Date(Date.now()+7*3600000),day=Math.floor(now.getTime()/86400000);
+function pick(a,o){return a&&a.length?a[(day+(o||0))%a.length]:null}
+function set(id,t){var e=document.getElementById(id);if(e)e.textContent=t||''}
+var S={
+'bong-da':{big:'2 × 45',u:'phút · 11 người mỗi đội',f:[['11','người/đội'],['1','bóng'],['VAR','hỗ trợ trọng tài*']],law:'Đưa bóng vào lưới đối phương nhiều hơn. Việt vị: khi đồng đội chuyền, cầu thủ tấn công đứng ở phần sân đối phương, gần đường biên ngang hơn cả bóng lẫn cầu thủ đối phương thứ hai tính từ cuối – nhưng chỉ bị thổi khi tham gia tình huống.',see:'Đừng chỉ nhìn bóng: nhìn khoảng trống. Pha hay thường bắt đầu từ một người chạy chỗ không có bóng.',play:'Khởi động kỹ cổ chân, gối; giày đúng mặt sân.',src:'Luật IFAB (bản hiện hành) · *tuỳ giải'},
+'boi':{big:'4',u:'kiểu bơi thi đấu',f:[['4','kiểu'],['50 m','bể Olympic'],['1','xuất phát sai là loại']],law:'Tự do, ngửa, ếch, bướm. Hỗn hợp cá nhân bơi theo thứ tự bướm – ngửa – ếch – tự do.',see:'Xem lượt quay vòng và đoạn lướt dưới nước: nhiều cuộc đua thắng thua ở đây.',play:'Không bơi một mình nơi không có cứu hộ; nghỉ khi thấy chuột rút.',src:'World Aquatics (bản hiện hành)'},
+'golf':{big:'18',u:'lỗ · ít gậy nhất thắng',f:[['Par','số gậy chuẩn'],['−1','birdie'],['+1','bogey']],law:'Đưa bóng vào lỗ với ít cú đánh nhất. Dưới par một gậy là birdie, trên một gậy là bogey.',see:'Để ý cách người chơi đọc mặt cỏ trước cú gạt: độ dốc và hướng cỏ quyết định đường lăn.',play:'Khởi động vai, lưng; giữ im lặng khi người khác đánh.',src:'Luật R&A / USGA (bản hiện hành)'},
+'cau-long':{big:'21',u:'điểm một ván · thắng 2/3 ván',f:[['21','điểm/ván'],['2','điểm cách biệt'],['30','chạm là thắng']],law:'Mỗi pha cầu đều tính điểm. Ván kết thúc ở 21 nếu hơn 2 điểm; hoà 29–29 thì ai chạm 30 trước thắng.',see:'Xem người chơi trở về giữa sân sau mỗi cú: ai về nhanh, người đó làm chủ trận.',play:'Bảo vệ cổ chân khi lùi, khởi động cổ tay và vai.',src:'Luật BWF (bản hiện hành)'},
+'pickleball':{big:'11',u:'điểm · hơn 2 điểm',f:[['11','điểm/ván'],['Bếp','vùng sát lưới'],['2','lần nảy đầu']],law:'Theo cách tính truyền thống, chỉ bên giao mới ghi điểm. Không vô-lê khi đứng trong vùng sát lưới. Hai cú đầu tiên phải để bóng nảy.',see:'Xem những pha bỏ nhỏ sát lưới: kiên nhẫn hơn đối thủ là thắng điểm.',play:'Hay lật cổ chân khi lùi gấp – khởi động kỹ.',src:'USA Pickleball (bản hiện hành)'},
+'chay':{big:'42,195',u:'km · đường marathon',f:[['100 m','nước rút'],['400 m','một vòng sân'],['1','xuất phát sai là loại']],law:'Ở cự ly ngắn, vận động viên chạy trong làn của mình; xuất phát sai bị loại ngay.',see:'Ở cự ly dài, xem cách chia tốc độ: người thắng thường chạy nửa sau nhanh hơn nửa đầu.',play:'Tăng quãng chạy từ từ; dừng ngay khi đau ngực, chóng mặt.',src:'World Athletics (bản hiện hành)'}};
+var tpl=document.getElementById('tplSport');
+function fill(el,k){var s=S[k];if(!s)return;el.innerHTML='';var n=tpl.content.cloneNode(true);n.querySelector('.n').textContent=s.big;n.querySelector('.u').textContent=s.u;n.querySelector('.facts').innerHTML=s.f.map(function(x){return '<div><b>'+esc(x[0])+'</b><span>'+esc(x[1])+'</span></div>'}).join('');n.querySelector('.law').textContent=s.law;n.querySelector('.see').textContent=s.see;n.querySelector('.play').textContent=s.play;n.querySelector('.src').textContent='Nguồn: '+s.src;el.appendChild(n)}
+document.querySelectorAll('[data-sport]').forEach(function(el){fill(el,el.getAttribute('data-sport'))});
+document.querySelectorAll('[data-sw]').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('[data-sw]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});fill(document.getElementById('ntSport'),b.getAttribute('data-sw'))})});
+set('sportTip',pick(D.sport));set('artTip',pick(D.art));
+var tb=document.getElementById('travelBox');if(tb&&D.travel){var h='';for(var i=0;i<6;i++){var t=pick(D.travel,i);h+='<div class="card'+(i?'':' today')+'"><span class="k">'+(i?esc(t[1]):'Hôm nay · '+esc(t[1]))+'</span><h3>'+esc(t[0])+'</h3><p class="s">'+esc(t[2])+'</p></div>'}tb.innerHTML=h}
+var SONG=[["kheo","VtI6BtRhSJE","Thở đi nhẹ một kiếp người","Vui đi để có nụ cười thênh thang"],["kheo","V5P-Joy1Ijs","Tiếng đập của trái tim","Lắng nghe nhịp tim của chính mình"],["kheo","La9AQ3DEC1k","Quên tuổi già đi nhé","Sống trẻ, sống vui mỗi ngày"],["kheo","YSdnwC8Q5y0","Sống để cảm nhận","Chậm lại để thấy cuộc sống đẹp"],["kheo","YY8ey5o27f0","Em ơi, đừng có bồn chồn!","Tuổi dậy thì qua một bài hát vui"],["tam","KNAxpNzfKf0","Hồ tâm tỉnh thức","Hợp khi ngồi thiền, tập thở"],["tam","6F7CPCdVhSE","Thảnh thơi giữa cõi hồng trần","Thương người cũng biết thương mình"],["tam","-0W8LDwrTzs","Hạnh phúc ở trong ta","Bình an từ bên trong"],["tam","5OuXsuIBrnE","Định tâm đường","Giữa đời sáng tâm"],["tam","uHCGTpGyv_0","Phép màu tâm trí","Sức mạnh của suy nghĩ tích cực"],["luc","ERhYwAMWOkg","Con thuyền trong giông gió","Nghị lực, niềm tin, vượt qua thử thách"],["luc","y9WGK9tOt10","Khoảng trời xanh trong tim","Giai điệu tươi sáng cho buổi đi bộ"],["luc","DYeSyiU0AKU","Học hỏi mỗi ngày","Mỗi ngày tiến bộ một chút"],["nha","5JOihj8f0yc","Vợ là sếp – chồng là nhất!","Nhạc vợ chồng vui nhộn, nhịp cha cha cha"],["nha","NrNw7Oyc8ow","So sánh – ai hơn ai?","Song ca hài hước đàn ông vs đàn bà"],["nha","p8jLZq9B_s0","Bước chung một đời","Đồng hành bên nhau"],["nha","HGOeH0XOBUk","Mẹ – người kiến tạo thế hệ","Tri ân mẹ"],["tri","STZmnOtoyVg","Mỗi người đều là người thầy","Tri ân những người thầy trong cuộc đời"],["tri","XbP5bXaJJCY","Mọi phát minh đều bắt đầu từ một câu hỏi","Khoa học tự nhiên qua bài hát"],["tri","kle8n6qSqkY","Giả thuyết Riemann – giấc mơ 167 năm","Cho người mê toán học và khoa học"]];
+var sb=document.getElementById('songBox');function songs(f){sb.innerHTML=SONG.filter(function(s){return f==='all'||s[0]===f}).map(function(s){return '<a class="card song" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v='+esc(s[1])+'"><i>▶</i><span><b>'+esc(s[2])+'</b><br><span class="s mute">'+esc(s[3])+'</span></span></a>'}).join('')}
+songs('all');document.querySelectorAll('#songChips button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('#songChips button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});songs(b.getAttribute('data-f'))})});
+var CU={'am-nhac':'nha-hat','an':'nha-hat','goc-sang-tac':'nha-hat','goc-nghe-thuat':'phong-tranh','goc-the-thao':'san-bong','goc-du-lich':'du-lich','goc-giai-do':'khu-tro-choi','goc-phan-kim':'khu-tro-choi','goc-nghe-nghiep':'khu-tro-choi','goc-lai-xe':'ga-ra','goc-cong-nghe':'ga-ra','ung-ho':'cafe','goc-chia-se':'cafe'};
+var SANG={'thien':'tam','th':'tam','van-dong':'than','vd':'than','vi-chat':'than','vc':'than','goc-than-tam-tri':'','cm':'','goc-gia-dinh':'gia-dinh','app-giadinh':'gia-dinh','goc-an-toan':'an-toan','goc-nha-o':'gia-dinh','goc-toan-hoc':'tri','bau-troi':'tri','bt':'tri','habits':'','goc-so-thich':''};
+function cu(){var h=location.hash.slice(1);if(CU[h]&&window.NHA){NHA.mo(CU[h],null)}else if(h in SANG&&window.NHA){document.getElementById('cnLink').href='https://gieomamsuckhoe.com/'+(SANG[h]?'#'+SANG[h]:'');NHA.mo('chuyen-nha',null)}else if(/^(bai-viet|bv|ud|ung-dung|cai-dat|nhan-tin|nt|gioi-thieu|gt|huong-dan)$/.test(h)){var e=document.getElementById('bai-moi');if(e)e.scrollIntoView()}}
+setTimeout(cu,50);window.addEventListener('hashchange',cu);
+set('bangSo',('0'+now.getUTCDate()).slice(-2));
+});
+</script>
+<!-- Cloudflare Web Analytics (thống kê lượt xem, không cookie, không lưu IP) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dd877b5432a4181b42a4b65990cb60c"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
