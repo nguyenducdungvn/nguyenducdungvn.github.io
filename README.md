@@ -5,7 +5,7 @@ Kho này **không phải trang công khai**: là bản sao dự phòng của ba 
 | Nhà | Bản chính | Bản dự phòng | Kho nguồn |
 |---|---|---|---|
 | Gieo Mầm Sức Khỏe (Hiểu) | gieomamsuckhoe.com | /gieomam/ | nguyenducdungvn/gieomamsuckhoe-web |
-| Bếp Cô Kỹ (Làm) | bepcoky.com | /bepcoky/ | tranthiky/tranthiky.github.io |
+| Bếp Cô Kỹ (Làm) | bepcoky.com | /bepcoky/ | bepcoky/bepcoky.github.io |
 | HLV · Hiểu Luật, Vào Sân (Chơi) | hlvsuckhoe.com | /hlv/ | nguyenducdungvn/hlvsuckhoe-web |
 | Xem trước HLV 3.0 | – | /xem-truoc/hlv/ | hlvsuckhoe-web, nhánh ban-3 |
 

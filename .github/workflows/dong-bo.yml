@@ -1,7 +1,7 @@
 # BẢN DỰ PHÒNG BA NHÀ – tự chép 6 tiếng một lần (sửa 01/12/2026, lần 2).
 #   gieomamsuckhoe-web (main)        → /gieomam/
 #   hlvsuckhoe-web (main)            → /hlv/
-#   tranthiky/tranthiky.github.io    → /bepcoky/
+#   bepcoky/bepcoky.github.io        → /bepcoky/
 #   hlvsuckhoe-web (nhánh ban-3)     → /xem-truoc/hlv/   (bản xem trước, có thì chép, không có thì xoá)
 # Bỏ tệp CNAME, README.md, .github của các kho nguồn. Giữ nguyên index.html, 404.html, README.md, .github của kho này.
 # Chạy ngay: tab Actions → "Đồng bộ ba nhà" → Run workflow.
@@ -36,7 +36,7 @@ jobs:
           }
           chep nguyenducdungvn/gieomamsuckhoe-web main gieomam
           chep nguyenducdungvn/hlvsuckhoe-web main hlv
-          chep tranthiky/tranthiky.github.io main bepcoky
+          chep bepcoky/bepcoky.github.io main bepcoky
           chep nguyenducdungvn/hlvsuckhoe-web ban-3 xem-truoc/hlv xoa
           cat /tmp/nhat-ky
       - name: Ghi lại nếu có thay đổi
