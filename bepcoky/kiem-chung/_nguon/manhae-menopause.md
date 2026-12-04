@@ -8,7 +8,7 @@ khuyen_nghi: can
 
 **Khuyến nghị: Cân nhắc kỹ, và đừng mua vì "hết nám" hay "cân bằng nội tiết".** Manhaé Ménopause là thực phẩm bổ sung thật của Pháp, liều nhẹ, ghi rõ **không chứa hormone**. Những gì người bán hứa thì vượt xa những gì hãng ghi trên hộp.
 
-"Đúng là nội tiết tố dòng VIP có khác. Ngày 1 viên hỗ trợ cân bằng cơ thể khỏe, da sáng mịn, hết nám sạm, nước nôi tràn trề!!" Các chị tuổi bốn mươi, năm mươi như em đọc câu này mà không chút xíu lòng thì hơi khó. Nhưng các chị nhìn kỹ cái hộp tím trong ảnh đi: nó in to chữ *Sans hormones*, nghĩa là không có hormone.
+"Đúng là nội tiết tố dòng VIP có khác. Ngày 1 viên hỗ trợ cân bằng cơ thể khỏe, da sáng mịn, hết nám sạm, nước nôi tràn trề!!" Ai ở tuổi bốn mươi, năm mươi đọc câu này mà không chút xíu lòng thì hơi khó. Nhưng các chị nhìn kỹ cái hộp tím trong ảnh đi: nó in to chữ *Sans hormones*, nghĩa là không có hormone.
 
 ### 1. Quảng cáo hứa gì
 

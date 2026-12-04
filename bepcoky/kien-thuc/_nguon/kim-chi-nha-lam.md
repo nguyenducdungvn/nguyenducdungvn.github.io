@@ -15,7 +15,7 @@ tham_khao: Bài Facebook của Cô Kỹ (01–04/2026); hướng dẫn làm và 
 
 ## Vì sao em chỉ làm khi trời nắng?
 
-Các bác để ý sẽ thấy em hay đăng: “sang tuần nắng đẹp đủ điều kiện làm kim chi”, có hôm còn chụp cả dự báo thời tiết lên gom đơn 😜 Một mẻ của em thường 40–50 kg, cải thảo bổ đôi, muối, rửa, để ráo, rồi chậu, rổ, thùng cũng phải rửa sạch phơi khô. Trời nồm ẩm kiểu Hải Phòng thì đồ nghề phơi mãi không khô, cải để ráo cũng lâu. Nắng ráo thì mọi khâu gọn gàng, sạch sẽ hơn hẳn – nên em chờ nắng.
+Các bác để ý sẽ thấy em hay đăng: “sang tuần nắng đẹp đủ điều kiện làm kim chi”, có hôm còn chụp cả dự báo thời tiết lên gom đơn 😜 Một mẻ của em thường 40–50 kg, cải thảo bổ đôi, muối, rửa, để ráo, rồi chậu, rổ, thùng cũng phải rửa sạch phơi khô. Trời nồm ẩm kiểu miền Bắc thì đồ nghề phơi mãi không khô, cải để ráo cũng lâu. Nắng ráo thì mọi khâu gọn gàng, sạch sẽ hơn hẳn – nên em chờ nắng.
 
 ## Một mẻ có những gì?
 

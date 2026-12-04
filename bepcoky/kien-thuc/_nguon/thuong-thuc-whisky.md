@@ -40,7 +40,7 @@ Nghe ngược nhưng đúng: sách giải thích **cho nhiều đá thì đá gi
 
 - **Ăn trước khi uống**, có đồ nhắm, có cốc nước lọc bên cạnh.
 - **Một ly nhỏ là đủ** để thưởng thức. Không “trăm phần trăm”, không ép ai.
-- **Đã uống thì không lái xe** – luật cấm hẳn việc điều khiển phương tiện khi có nồng độ cồn. Các vợ cứ mạnh dạn giữ chìa khóa xe của chồng nhé 😜
+- **Đã uống thì không lái xe** – luật cấm hẳn việc điều khiển phương tiện khi có nồng độ cồn. Ai không uống thì cứ mạnh dạn giữ chìa khóa xe giúp cả bàn nhé 😜
 - **Không uống** khi đang mang bầu, cho con bú, đang dùng thuốc, dưới 18 tuổi.
 - Nhớ rằng Tổ chức Y tế Thế giới nói **không có mức uống nào an toàn tuyệt đối** – nên ít được chừng nào hay chừng ấy.
 

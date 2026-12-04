@@ -9,13 +9,13 @@ ngay: 2026-11-26
 link:
 tham_khao: Luật Phòng, chống tác hại của rượu, bia số 44/2019/QH14 (Điều 5); Tổ chức Y tế Thế giới – Văn phòng khu vực châu Âu, thông cáo 04/01/2023 "No level of alcohol consumption is safe for our health"; sách The Pocket Guide To Whisky, Everything You Need to Know About Whisky, The Handbook of Whisky (2012), Whisky: Technology, Production and Marketing, Malt Whisky Yearbook 2019, Oz Clarke's Wine Factfinder and Taste Guide.
 ---
-☘️📌♻️ Nói trước để các bác khỏi hiểu lầm: **em không thích rượu bia**, và em cũng không muốn ông chủ nhà em uống nhiều. Thế mà chuỗi bài mới của Bếp Cô Kỹ lại là… chuyện rượu 😂
+☘️📌♻️ Nói trước để các bác khỏi hiểu lầm: **em không thích rượu bia**, và em cũng không muốn người nhà mình uống nhiều. Thế mà chuỗi bài mới của Bếp Cô Kỹ lại là… chuyện rượu 😂
 
 Nhà em cùng nhau đọc mấy cuốn sách dày cộp về whisky với rượu vang, toàn tiếng Anh, rồi em viết lại bằng tiếng nhà mình. Không phải để rủ các bác uống, mà để **hiểu cho đúng, uống cho ít, chọn cho khéo** 😜😜😜
 
 ## Vì sao một người không thích rượu lại đi tìm hiểu rượu?
 
-- **Vì làm hàng thì phải hiểu hàng.** Bếp Cô Kỹ là đại lý tỏi đen SNG ở Hải Phòng, sớm muộn gì cũng có bác hỏi sang chuyện rượu ngâm, rượu tây, rượu vang biếu Tết. Em không muốn trả lời kiểu “em nghe người ta bảo”.
+- **Vì làm hàng thì phải hiểu hàng.** Bếp Cô Kỹ là đại lý tỏi đen SNG, sớm muộn gì cũng có bác hỏi sang chuyện rượu ngâm, rượu tây, rượu vang biếu Tết. Em không muốn trả lời kiểu “em nghe người ta bảo”.
 - **Vì hiểu rồi mới uống ít đi được.** Người biết thưởng thức là người rót một chút, ngửi, nhấp, ngồi nói chuyện cả buổi – chứ không phải người “trăm phần trăm” cho đến lúc gục.
 - **Vì quà biếu.** Tết nhất ai cũng có lúc phải chọn chai rượu biếu bố, biếu sếp. Đọc được cái nhãn, biết chai nào là chai nào thì đỡ bị “chém”, đỡ mua nhầm.
 
@@ -37,7 +37,7 @@ Nhà em dựa vào sáu cuốn sách (một cuốn bỏ túi, mấy cuốn sổ 
 - **Thưởng thức whisky mà không say** – ly gì, nhỏ mấy giọt nước, ngửi trước nếm sau.
 - **Rượu vang nhập môn** – đỏ, trắng, hồng, sủi tăm; uống lạnh hay để nguyên.
 
-Bác nào muốn tìm hiểu sâu hơn – từng vùng rượu, từng kiểu thùng ủ, cách ghi chép mùi vị – thì xem ở **ứng dụng Thưởng thức rượu bia** mà ông chủ nhà em đang làm, sắp mở tại *ruoubia.bepcoky.com*.
+Bác nào muốn tìm hiểu sâu hơn – từng vùng rượu, từng kiểu thùng ủ, cách ghi chép mùi vị – thì xem ở **ứng dụng Thưởng thức rượu bia** mà Bếp Cô Kỹ đang làm cùng, sắp mở tại *ruoubia.bepcoky.com*.
 
 Còn em, em vẫn trung thành với cốc trà hoa cúc buổi tối thôi các bác ạ 😂😂😂
 

@@ -1,6 +1,6 @@
 ---
 slug: whisky-la-gi
-tieu_de: Whisky là gì? Bài tổng quan cho người chưa biết gì, như em
+tieu_de: Whisky là gì? Bài tổng quan cho người mới bắt đầu
 muc: ruou-bia
 anh: whisky-ban-do.svg
 chu_thich_anh: Năm "nhà" whisky lớn trên thế giới và kiểu rượu đặc trưng của từng nơi
@@ -9,7 +9,7 @@ ngay: 2026-11-26
 link:
 tham_khao: The Pocket Guide To Whisky (tr. 10, 15, 30, 121); Everything You Need to Know About Whisky; The Handbook of Whisky (2012); Luật Phòng, chống tác hại của rượu, bia 2019.
 ---
-Các bác có để ý chai thì in “whisky”, chai lại in “whiskey” không? Không phải in sai chính tả đâu ạ 😂 Đọc mấy cuốn sách em mới vỡ ra nhiều điều, giờ em kể lại theo kiểu nhà bếp cho dễ nhớ.
+Các bác có để ý chai thì in “whisky”, chai lại in “whiskey” không? Không phải in sai chính tả đâu ạ 😂 Em đọc mấy cuốn sách chuyên về whisky rồi gom lại đây, kể theo kiểu nhà bếp cho dễ nhớ.
 
 ## Nói một câu cho dễ hiểu
 

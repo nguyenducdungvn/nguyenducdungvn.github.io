@@ -2,6 +2,14 @@
 window.KIEN_THUC_MUC = [{"k": "dung-cu", "t": "Dụng cụ bếp", "ic": "🔪"}, {"k": "an-toan", "t": "An toàn thực phẩm", "ic": "🛡️"}, {"k": "nguyen-lieu", "t": "Nguyên liệu & món", "ic": "🥬"}, {"k": "ruou-bia", "t": "Rượu – bia", "ic": "🍶"}, {"k": "nuoc-mam", "t": "Nước mắm", "ic": "🐟"}, {"k": "gia-vi", "t": "Gia vị", "ic": "🌶️"}];
 window.KIEN_THUC = [
 {
+"slug": "ruou-methanol",
+"tieu_de": "Rượu không nhãn và methanol: không ngửi, không nếm ra được – chỉ chọn đúng mới tránh được",
+"muc": "ruou-bia",
+"anh": "ruou-methanol.svg",
+"tom_tat": "Methanol (cồn công nghiệp) lẫn trong rượu trôi nổi không màu, không mùi lạ, không vị lạ. Chỉ 30 ml đã có thể gây tử vong, triệu chứng đến muộn 12–24 giờ. Cách phòng duy nhất: chỉ mua rượu có nhãn, rõ nguồn gốc.",
+"ngay": "2026-12-03"
+},
+{
 "slug": "nha-dam-het-dang",
 "tieu_de": "Nha đam ăn sao cho hết đắng: lần trước em hỏng, lần này 9 điểm – và điều nên biết về lớp nhựa vàng",
 "muc": "an-toan",
@@ -27,7 +35,7 @@ window.KIEN_THUC = [
 },
 {
 "slug": "whisky-la-gi",
-"tieu_de": "Whisky là gì? Bài tổng quan cho người chưa biết gì, như em",
+"tieu_de": "Whisky là gì? Bài tổng quan cho người mới bắt đầu",
 "muc": "ruou-bia",
 "anh": "whisky-ban-do.svg",
 "tom_tat": "Whisky là rượu mạnh chưng cất từ ngũ cốc rồi ủ trong thùng gỗ. Single malt, blended, bourbon, rye khác nhau thế nào; vì sao có chai viết whisky, có chai viết whiskey.",

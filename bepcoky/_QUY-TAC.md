@@ -6,14 +6,19 @@ Tệp này bắt đầu bằng dấu gạch dưới nên không hiện trên tra
 - Viết đúng: **Kỹ** (dấu ngã), **Cô Kỹ**, **Bếp Cô Kỹ**. Không viết "Kỳ", "Ky".
 - Bỏ dấu kiểu mới: dấu đặt ở chữ o, u trong các vần oa, oe, uy (ví dụ khỏe, hòa, tùy, thủy). Chép chữ từ Facebook/Word xong thì chạy công cụ chuẩn hóa dấu.
 
+## Định hướng (từ 03/12/2026)
+- **bepcoky.com chỉ có hai thứ: bán hàng (gian hàng, đặt món, nhật ký bếp/bán) và kiến thức chia sẻ** (kiến thức bếp, làm đẹp từ gốc, kiểm chứng, học nấu ăn, tiếng Anh, YouTube).
+- Bài cá nhân – chồng con, "ông chủ", Bố Mẹ, nội ngoại, nhà & vườn, sức khỏe bản thân, đi chơi, bài hát về em, câu trích đời tư – đăng ở trang riêng **Chuyện của Kỹ** (tranthiky.github.io), không đăng ở đây.
+- Bài bếp có nhắc chồng con thoáng qua thì được; bài mà chồng con là nhân vật chính thì sang trang riêng.
+
 ## Chủ đề và giọng văn
-- Người vợ, người mẹ ở nhà chăm gia đình, hai bên nội ngoại; mê nấu, bán món nhà làm; chăm sức khỏe, nhà cửa, cây cối; thích đi đây đó.
-- Giọng văn lấy từ bài Facebook thật của Cô Kỹ: xưng **"em"**, gọi người đọc "các bác, các mom, chị em"; chồng là "ông chủ". Kể chuyện có thoại, hài tự trào, câu ngắn, emoji vừa phải.
+- Người mê nấu, bán món nhà làm theo mẻ nhỏ; chia sẻ kiến thức chọn đúng, nấu lành, khỏe đẹp cả nhà.
+- Giọng văn lấy từ bài Facebook thật của Cô Kỹ: xưng **"em"**, gọi người đọc "các bác, các mom, chị em". Kể chuyện có thoại, hài tự trào, câu ngắn, emoji vừa phải. (Cách gọi chồng là "ông chủ" chỉ dùng ở trang Chuyện của Kỹ.)
 - Ba điều giữ: thử thật, nấu thật, chia sẻ thật. Chỉ viết điều đã làm, đã dùng, đã trải qua.
 - Không hứa chữa bệnh, không dùng "trị dứt", "đảm bảo 100%".
 
 ## Bài viết
-- Nhật ký bếp lấy từ `bai-viet.js`. Bài cũ từ Facebook ghi **đúng ngày đăng gốc** (trường `ngay`), không bịa ngày, không bịa bài.
+- Nhật ký bếp lấy từ `bai-viet.js` – chỉ `muc` `bep` và `ban`. Bài cũ từ Facebook ghi **đúng ngày đăng gốc** (trường `ngay`), không bịa ngày, không bịa bài.
 - Bài sức khỏe, làm đẹp, kiểm chứng: nói theo trải nghiệm cá nhân hoặc khuyến cáo chính thống, ghi nguồn khi dùng kiến thức người khác.
 - Bài có link mua hàng: ghi rõ là link tiếp thị Shopee, dùng `rel="sponsored noopener"` (trang tự gắn khi điền vào `gioi-thieu.js`).
 - Gửi bản nháp xem trước và được duyệt rồi mới đẩy lên.

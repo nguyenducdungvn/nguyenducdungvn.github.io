@@ -49,7 +49,7 @@ Mẹo của BS. Phúc khi hỏi AI về một hãng: bảo AI đóng vai bên ki
 
 ### Vận chuyển: hàng tốt vẫn có thể hỏng dọc đường
 
-Nhãn ghi "bảo quản nơi khô mát" là khoảng 15–25 °C. Dược điển Hoa Kỳ cho phép nhiệt độ ra khỏi khoảng 15–30 °C chỉ trong thời gian ngắn ([PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5355558/table/t0005)). Thùng xe giao hàng, cốp xe máy giữa trưa hè Hải Phòng thì nóng hơn thế nhiều. Cũng đừng để thuốc trong ô tô đang đỗ, kể cả loại không cần tủ lạnh ([GoodRx](https://www.goodrx.com/drugs/medication-basics/medication-storage-temperature-guidelines)).
+Nhãn ghi "bảo quản nơi khô mát" là khoảng 15–25 °C. Dược điển Hoa Kỳ cho phép nhiệt độ ra khỏi khoảng 15–30 °C chỉ trong thời gian ngắn ([PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5355558/table/t0005)). Thùng xe giao hàng, cốp xe máy giữa trưa hè thì nóng hơn thế nhiều. Cũng đừng để thuốc trong ô tô đang đỗ, kể cả loại không cần tủ lạnh ([GoodRx](https://www.goodrx.com/drugs/medication-basics/medication-storage-temperature-guidelines)).
 
 - **Đặt online:** dặn shop bọc chống sốc, gói kín. Mùa nóng chọn giao nhanh. Có người ở nhà nhận, đừng để shipper gửi chỗ nắng trước cửa.
 - **Xách tay về:** để viên uống, kem trong hành lý mang theo người, giữ nguyên hộp và hóa đơn. Không để va li trong cốp xe nhiều giờ.

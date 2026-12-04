@@ -2,7 +2,7 @@
    GIAO DIỆN MƯỢT – Bếp Cô Kỹ
    1. Ảnh hiện dần: trong lúc tải, khung ảnh hiện sẵn màu chủ đạo của chính ảnh đó
       (bảng MAU bên dưới, dựng bằng _cong-cu/mau_anh.py), tải xong ảnh mờ dần hiện ra.
-   2. Bấm ảnh để xem to (ảnh trong các mục Về em, Nội ngoại, Nhà & vườn, Sống khỏe, Đi đây đó),
+   2. Bấm ảnh để xem to (ảnh trong các mục Về Bếp, Em làm, Làm đẹp…),
       vuốt hoặc bấm mũi tên để xem ảnh kế, Esc để đóng.
    3. Bộ ảnh trong bài Nhật ký: thêm mũi tên trái/phải và chấm đếm ảnh.
    4. Thanh menu dài: mép phải mờ dần khi còn mục bị khuất.

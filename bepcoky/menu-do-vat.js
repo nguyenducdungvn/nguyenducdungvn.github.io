@@ -3,22 +3,22 @@
    (cách làm theo trang nguyenducdungvn.github.io, 26/11/2026).
    Sửa nhánh: sửa danh sách NHANH bên dưới. Khóa là id góc (data-go của đồ vật).
    Mỗi nhánh: [biểu tượng, chữ, đường dẫn, (ảnh)]. Khóa có thể là hàm trả về danh sách (vd 'tin-moi' lấy 5 bài mới từ tin-moi.js).
-   Đường dẫn '#bai=<mã>' mở thẳng bài Nhật ký (window.moBai). Đường dẫn '#bai-hat:<mã video>' sẽ mở và phát bài hát.
+   Đường dẫn '#bai=<mã>' mở thẳng bài Nhật ký (window.moBai). (Bài hát về em đã chuyển sang trang cá nhân của Cô Kỹ, 03/12/2026.)
    Nhánh cuối luôn là "Vào góc …" (nút vàng) – tự thêm.
    ===================================================================== */
 (function () {
   'use strict';
   var NHANH = {
-    'vuon': [['🌿', 'Nhà & vườn', '#vuon'], ['🥬', 'Nguyên liệu & món', 'kien-thuc/#nguyen-lieu'], ['🐌', 'Ốc bươu nhồi', 'kien-thuc/oc-buou-nhoi.html'], ['🍚', 'Vo gạo nhẹ tay', 'kien-thuc/vo-gao.html'], ['🌵', 'Nha đam hết đắng', 'kien-thuc/nha-dam-het-dang.html']],
-    'noi-ngoai': [['👨‍👩‍👧‍👦', 'Nội ngoại', '#noi-ngoai'], ['🎵', 'Bài hát về em', '#bai-hat'], ['💞', 'Bước chung một đời', '#bai-hat:p8jLZq9B_s0'], ['🙏', 'Những điều em tin', '#triet-ly']],
-    'di-day-di-do': [['🧭', 'Đi đây đó', '#di-day-di-do'], ['☁️', 'Anh yêu nắng hay yêu em?', '#bai-hat:r6IUzZCaynQ'], ['🍃', 'Thở đi nhẹ một kiếp người', '#bai-hat:VtI6BtRhSJE'], ['🌍', 'Trái đất này ta đến một lần thôi', '#bai-hat:jYRa-MkkHow']],
+    'kien-thuc': [['📖', 'Kiến thức bếp', '#kien-thuc'], ['🥬', 'Kim chi nhà làm', 'kien-thuc/kim-chi-nha-lam.html'], ['🐌', 'Ốc bươu nhồi', 'kien-thuc/oc-buou-nhoi.html'], ['🍚', 'Vo gạo nhẹ tay', 'kien-thuc/vo-gao.html'], ['🌵', 'Nha đam hết đắng', 'kien-thuc/nha-dam-het-dang.html'], ['📚', 'Cả kho kiến thức', 'kien-thuc/']],
+    've-em': [['🫙', 'Về Bếp Cô Kỹ', '#ve-em'], ['🦐', 'Em làm thế nào', '#em-lam'], ['▶️', 'Kênh YouTube @bepcoky', 'youtube/'], ['🛒', 'Đặt Bếp Cô Kỹ làm', '#dat-hang']],
+    'cung-lam-dep': [['💄', 'Làm đẹp', '#cung-lam-dep'], ['🌸', 'Đẹp từ gốc', 'lam-dep/'], ['🔬', 'Vết nám & lột mặt', 'lam-dep/vet-nam-va-lot-mat.html'], ['🧴', 'Da có mấy lớp', 'lam-dep/da-co-may-lop.html']],
     'gian-hang': [['🫙', 'Gian hàng', '#gian-hang'], ['🛒', 'Đặt Bếp Cô Kỹ làm', '#dat-hang'], ['🦐', 'Em làm thế nào', '#em-lam'], ['🔎', 'Soi cùng Cô Kỹ', 'https://soi.bepcoky.com/'], ['🛡️', 'Kiểm chứng trước khi mua', '#cung-thong-tin']],
-    've-em': [['👩‍🍳', 'Về em', '#ve-em'], ['🍽️', 'Hôm nay ăn gì?', '#cung-an-gi'], ['📒', 'Nhật ký bếp', '#nhat-ky'], ['😂', 'Vợ là sếp – chồng là nhất', '#bai-hat:5JOihj8f0yc']],
+    'cung-an-gi': [['🍽️', 'Hôm nay ăn gì?', '#cung-an-gi'], ['🍳', 'Cùng nấu ăn', '#cung-nau-an'], ['📒', 'Nhật ký bếp', '#nhat-ky'], ['🛒', 'Đặt món nhà làm', '#dat-hang']],
     'moi-tra-sua': [['🧋', 'Mời Cô Kỹ ly trà sữa', '#moi-tra-sua'], ['❓', 'Hướng dẫn', '#huong-dan'], ['📲', 'Cài lên điện thoại', '#cai-dat']],
     'cung-co-ky': [['📖', 'Kiến thức bếp', '#kien-thuc'], ['🍳', 'Cùng nấu ăn', '#cung-nau-an'], ['🗣️', '5 từ tiếng Anh hôm nay', '#cung-ngoai-ngu'], ['💄', 'Làm đẹp', '#cung-lam-dep'], ['🌸', 'Đẹp từ gốc', 'lam-dep/'], ['🛍️', 'Đồ em dùng', '#cung-do-dung']],
     'nhat-ky': [['📒', 'Nhật ký bếp', '#nhat-ky'], ['🥬', 'Kim chi nhà làm', 'kien-thuc/kim-chi-nha-lam.html'], ['🍳', 'Chảo lồi giữa', 'kien-thuc/chao-loi-giua.html'], ['🔪', 'Rãnh trên lưỡi dao', 'kien-thuc/ranh-tren-luoi-dao.html'], ['🧽', 'Miếng rửa chén', 'kien-thuc/mieng-rua-chen.html'], ['🥣', 'Phễu lọc chóp nón', 'kien-thuc/pheu-loc-chop-non.html']],
     'tin-moi': function () { return window.TIN_MOI_NHANH ? window.TIN_MOI_NHANH() : [['📒', 'Nhật ký bếp', '#nhat-ky']]; },
-    'song-khoe': [['🌿', 'Sống khỏe', '#song-khoe'], ['🐟', 'Gỏi cá & sán lá gan', 'kien-thuc/goi-ca-san-la-gan.html'], ['🥤', 'Máy xay & vi nhựa', 'kien-thuc/may-xay-vi-nhua.html'], ['🔎', 'Soi cùng Cô Kỹ', 'https://soi.bepcoky.com/']]
+    'cung-thong-tin': [['🛡️', 'Kiểm chứng thông tin', '#cung-thong-tin'], ['🔎', 'Soi cùng Cô Kỹ', 'https://soi.bepcoky.com/'], ['🐟', 'Gỏi cá & sán lá gan', 'kien-thuc/goi-ca-san-la-gan.html'], ['🥤', 'Máy xay & vi nhựa', 'kien-thuc/may-xay-vi-nhua.html']]
   };
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var layer = null, lastSpot = null, ignoreScroll = 0;

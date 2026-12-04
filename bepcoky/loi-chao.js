@@ -30,10 +30,10 @@ window.LOI_CHAO = {
       'Trưa rồi các mom ơi! Ăn với cơm thôi cũng phải đẹp – hôm nay nhà mình ăn gì?',
       'Đến giờ lên mâm rồi, bác nào chưa nghĩ ra món thì vào mục “Hôm nay ăn gì?” quay một vòng nhé.',
       'Trưa nắng thế này một bát canh rau ngót nấu tôm là mát ruột lắm các bác ạ.',
-      'Ăn trưa xong nhớ chợp mắt mười lăm phút, chiều làm việc tỉnh như sáo chị em ạ.'
+      'Ăn trưa xong nhớ chợp mắt mười lăm phút, chiều làm việc tỉnh như sáo các bác ạ.'
     ],
     chieu: [ // 14h – 17h59
-      'Chiều rồi, chị em đi làm sắp về chưa? Bữa tối để em lo một phần cho nhé ạ.',
+      'Chiều rồi, các bác đi làm sắp về chưa? Bữa tối để em lo một phần cho nhé ạ.',
       'Giờ này là giờ nghĩ món tối đau đầu nhất các mom nhỉ 😂 Vào bếp em lấy ý tưởng đi.',
       'Chiều nay trời đẹp, em vừa phơi xong rổ hành, các bác vào chơi tí cho vui.',
       'Một cốc trà gừng buổi chiều cho ấm bụng, rồi mình tính chuyện cơm tối các bác ạ.'
@@ -54,7 +54,7 @@ window.LOI_CHAO = {
 
   /* câu theo thứ trong tuần (0 = Chủ Nhật) – thỉnh thoảng mới hiện */
   thu: {
-    1: ['Thứ Hai rồi, cố lên các chị em ơi, tuần mới nhiều năng lượng nhé!'],
+    1: ['Thứ Hai rồi, tuần mới nhiều năng lượng nhé các bác – bếp em cũng vừa đỏ lửa!'],
     5: ['Thứ Sáu rồi các bác ơi, sắp cuối tuần, lên thực đơn đãi cả nhà thôi!'],
     6: ['Thứ Bảy là ngày em được “nghịch” bếp thỏa thích, các bác cuối tuần nấu món gì?'],
     0: ['Chủ Nhật thảnh thơi, nấu một bữa thật tươm tất cho cả nhà các mom nhé.']
@@ -63,8 +63,8 @@ window.LOI_CHAO = {
   /* ngày dương lịch đặc biệt: 'ngày/tháng' */
   duong: {
     '1/1': 'Chúc mừng năm mới dương lịch! Chúc các bác một năm khỏe mạnh, bếp lúc nào cũng đỏ lửa.',
-    '14/2': 'Lễ tình nhân rồi đấy các vợ, nấu một món ông chủ thích là ngọt hơn cả sô-cô-la 😜',
-    '8/3': 'Chúc mừng ngày 8/3! Hôm nay chị em nghỉ tay, để các ông chủ vào bếp một hôm nhé 😂',
+    '14/2': 'Lễ tình nhân rồi các bác ơi, nấu một món người thương thích là ngọt hơn cả sô-cô-la 😜',
+    '8/3': 'Chúc mừng ngày 8/3! Hôm nay chị em nghỉ tay, để các anh vào bếp một hôm nhé 😂',
     '30/4': 'Mừng ngày thống nhất đất nước! Nghỉ lễ đi chơi vui, về nhớ lên đơn với em nha.',
     '1/5': 'Ngày Quốc tế Lao động – chúc các bác người lao động nghỉ ngơi thật đã!',
     '1/6': 'Ngày Thiếu nhi! Hôm nay nhà nào cũng nấu món các bạn nhỏ thích nhất nhé.',
@@ -96,9 +96,6 @@ window.LOI_CHAO = {
     '“Cứ phải cầu kì, cứ phải cẩn thận, cứ phải là ngon nhất mới làm.”',
     'Ăn với cơm thôi cũng phải đẹp.',
     'Một trái tim biết ơn là một trái tim hạnh phúc.',
-    'Thở đi nhẹ một kiếp người, vui đi để có nụ cười thênh thang.',
-    'Đi qua ngày mưa, yêu thêm những ngày nắng.',
-    'Vẫn yêu đời dù mưa hay bão – đời của mình cứ vẽ cho xinh.',
     'Mẹo nhỏ: vo gạo nhẹ 1–2 lần là đủ, gạo có phải áo đâu mà giặt.',
     'Mẹo nhỏ: chảo đang nóng đừng xả nước lạnh, để nguội rồi hẵng rửa cho chảo bền.',
     'Mẹo nhỏ: cá nước ngọt phải nấu chín – chanh, ớt, rượu không diệt được sán đâu ạ.',
@@ -110,11 +107,11 @@ window.LOI_CHAO = {
     'Mẹo nhỏ: ốc nhồi hấp 10–15 phút từ lúc nước sôi mạnh là vừa chín tới.',
     'Mắm tép chưng với thịt băm, vàng ươm, bóng bẩy, sực mùi gừng hành.',
     'Hương xa, mùi thịt chưng buổi sáng – hương xa, mùi hành, sả mới ép xong.',
-    'Bất kể ở đâu, nếu lên đường ngay được là em sẵn sàng đi giao cho khách.',
-    'Mỗi người sinh ra mang theo nhân quả khác nhau – cứ gieo điều tốt các bác ạ.',
-    'Khi ta yêu cuộc sống bằng tất cả chân thành, nỗi buồn rồi cũng hóa màu hy vọng.',
-    'Ở bên anh em không cần phải nhớn – ông chủ nhà em bảo thế 😜',
-    'Sở trường em ít mà sở đoản em nhiều, nhưng nấu ăn thì em chịu khó lắm.',
+    'Khách cần gấp, em sắp xếp giao sớm nhất có thể – đơn nào cũng được gọi lại xác nhận.',
+    'Mẻ nào chưa đạt, em làm lại. Đơn giản vậy thôi.',
+    'Món nào em không dám ăn, em không bán.',
+    'Mẹo nhỏ: đồ ăn nấu xong cất tủ lạnh trong vòng 2 giờ, chia hộp nhỏ cho nhanh nguội.',
+    'Đã uống rượu bia thì không lái xe – câu này em nhắc hoài mà không thấy thừa.',
     'Cơm nóng xới vội, chan đầy yêu thương – món ngon bình dị, ấm lòng người xa.',
     'Bếp sạch thì nhà khỏe, nhà khỏe thì mình mới vui mà nấu tiếp.'
   ]

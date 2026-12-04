@@ -29,7 +29,7 @@ Các cơ quan y tế Mỹ cho biết: uống nhựa lô hội có thể gây **�
 4. Chần qua nước sôi một lúc rồi vớt ra thả vào nước lạnh, thịt nha đam giòn hơn và bớt nhớt.
 5. Nếm thử một miếng: còn đắng là chưa sạch, rửa tiếp nhé.
 
-Xong là làm được đủ món: sữa chua nha đam hạt chia như em, chè nha đam như bếp trưởng nhà em nấu, hay thả vào nước đường phèn ướp lạnh.
+Xong là làm được đủ món: sữa chua nha đam hạt chia như em, chè nha đam, hay thả vào nước đường phèn ướp lạnh.
 
 ## Ai nên cẩn thận?
 

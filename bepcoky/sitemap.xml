@@ -2,6 +2,10 @@
 <!-- Bếp Cô Kỹ – sơ đồ trang cho Google. Thêm trang mới: chép một khối <url>, đổi đường link và ngày. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://bepcoky.com/</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://bepcoky.com/lam-dep/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://bepcoky.com/lam-dep/vet-nam-va-lot-mat.html</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://bepcoky.com/lam-dep/da-co-may-lop.html</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://bepcoky.com/youtube/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://bepcoky.com/kiem-chung/huong-dan-mua-va-bao-quan.html</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://bepcoky.com/kiem-chung/glutathion-12000mg.html</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://bepcoky.com/kiem-chung/combo-glutathion-vitamin-e-c.html</loc><lastmod>2026-11-25</lastmod></url>
@@ -11,11 +15,9 @@
   <url><loc>https://bepcoky.com/kiem-chung/glutathione-warnke-500mg.html</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://bepcoky.com/kiem-chung/manhae-menopause.html</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://bepcoky.com/kiem-chung/kem-danh-rang-perlweiss.html</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://bepcoky.com/lam-dep/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://bepcoky.com/lam-dep/vet-nam-va-lot-mat.html</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://bepcoky.com/lam-dep/da-co-may-lop.html</loc><lastmod>2026-11-27</lastmod></url>
 
-  <url><loc>https://bepcoky.com/kien-thuc/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://bepcoky.com/kien-thuc/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://bepcoky.com/kien-thuc/ruou-methanol.html</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://bepcoky.com/kien-thuc/nha-dam-het-dang.html</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://bepcoky.com/kien-thuc/kim-chi-nha-lam.html</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://bepcoky.com/kien-thuc/whisky-lam-the-nao.html</loc><lastmod>2026-11-26</lastmod></url>
@@ -33,5 +35,4 @@
   <url><loc>https://bepcoky.com/kien-thuc/doc-nhan-chai-whisky.html</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://bepcoky.com/kien-thuc/chuyen-chiec-tap-de.html</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://bepcoky.com/kien-thuc/chao-loi-giua.html</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://bepcoky.com/youtube/</loc><lastmod>2026-11-28</lastmod></url>
 </urlset>

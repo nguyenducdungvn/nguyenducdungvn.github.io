@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bếp Cô Kỹ</title>
-<meta name="description" content="Bếp Cô Kỹ – căn bếp nhỏ ở Hải Phòng của Trần Thị Kỹ: thịt chưng mắm tép, pate, hành phi, tinh dầu phở và chuyện nhà, chuyện bếp, chuyện nội ngoại – và kiến thức bếp kể theo giọng bếp nhà.">
+<meta name="description" content="Bếp Cô Kỹ – món nhà làm theo mẻ nhỏ, không chất bảo quản: thịt chưng mắm tép, kim chi, chả nem, pate, hành phi, tinh dầu phở, đặt qua Zalo – và kho kiến thức bếp: chọn đúng, nấu lành, khỏe đẹp cả nhà.">
 <link rel="canonical" href="https://bepcoky.com/">
 <meta name="theme-color" content="#A8231A">
 <link rel="manifest" href="manifest.webmanifest?v=2">
@@ -34,7 +34,8 @@
    PICTURE: căn bếp vẽ tay, cửa sổ đổi trời theo giờ, nồi phở bốc khói; hũ thịt chưng 3D xoay được
    COLOUR : đỏ ớt nhãn hũ + vàng nghệ huy hiệu + xanh lá trầu; nền trắng ấm, đêm là nâu nước tương
    TYPE   : Oswald (giống chữ trên nhãn) + Be Vietnam Pro; Dancing Script cho thơ & chữ ký
-   LAYOUT : bếp tràn màn đầu → về em → gian hàng → nhật ký → nội ngoại → vườn → sống khỏe → đi → Tết */
+   LAYOUT : bếp tràn màn đầu → về Bếp Cô Kỹ → gian hàng → em làm → nhật ký bếp → kiến thức → cùng Cô Kỹ → Tết → trà sữa
+   03/12/2026: bài cá nhân (chồng con, nội ngoại, vườn, sống khỏe, đi đây đó, bài hát) chuyển sang trang riêng của Cô Kỹ. */
 :root{color-scheme:light dark;
 --bg:light-dark(#fffdf8,#17110e);--ink:light-dark(#2a1a14,#f4eadf);--mute:light-dark(#6d5a50,#bba99c);
 --paper:light-dark(#fff3e1,#22180f);--card:light-dark(#ffffff,#2a1f18);--line:light-dark(#efdcc4,#3d2e24);
@@ -509,9 +510,9 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
 <div class="bep-chuoi"><nav data-nha="chuoi"></nav></div>
 <header>
   <nav class="nav" aria-label="Chính">
-    <a class="logo" href="#top"><img src="favicon.svg?v=3" width="40" height="40" alt="" style="border-radius:10px;flex:none"><span>Bếp Cô Kỹ<small>Trần Thị Kỹ · Hải Phòng</small></span></a>
+    <a class="logo" href="#top"><img src="favicon.svg?v=3" width="40" height="40" alt="" style="border-radius:10px;flex:none"><span>Bếp Cô Kỹ<small>Chọn đúng · Nấu lành · Khỏe đẹp</small></span></a>
     <div class="menu">
-      <a href="#ve-em">Về em</a><a href="#gian-hang">Gian hàng</a><a href="#em-lam">Em làm</a><a href="#nhat-ky">Nhật ký</a><a href="#kien-thuc">Kiến thức</a><a href="#bai-hat">Bài hát</a><a href="#cung-co-ky">Cùng Cô Kỹ</a><a href="#noi-ngoai">Nội ngoại</a><a href="#vuon">Nhà &amp; vườn</a><a href="#song-khoe">Sống khỏe</a><a href="#di-day-di-do">Đi đây đó</a><a href="#moi-tra-sua">Trà sữa</a>
+      <a href="#gian-hang">Gian hàng</a><a href="#kien-thuc">Kiến thức</a><a href="#nhat-ky">Nhật ký bếp</a><a href="#em-lam">Em làm</a><a href="#cung-co-ky">Cùng Cô Kỹ</a><a href="youtube/">YouTube</a><a href="#ve-em">Về Bếp</a><a href="#moi-tra-sua">Trà sữa</a>
     </div>
     <a class="qbtn" href="#huong-dan" aria-label="Hướng dẫn sử dụng trang" title="Hướng dẫn">?</a>
     <a class="btn" href="#dat-hang">Đặt món</a>
@@ -533,7 +534,7 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
     </div>
     <div class="hero-sub">
       <div>
-        <p class="greet" id="greet">Chào các bác, các mom! Mời vào bếp nhà em chơi ạ.</p>
+        <p class="greet" id="greet">Chào các bác, các mom! Bếp đang đỏ lửa, mời vào ạ.</p>
         <p class="greet2" id="greet2"></p>
         <button class="again" type="button" id="again">Em chào câu khác nhé</button>
         <p class="en-teaser" id="enTeaser" hidden></p>
@@ -580,8 +581,8 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
       <g class="bunting" aria-hidden="true"><path d="M330 8 Q500 46 670 8" stroke="#7a4a20" stroke-width="2" fill="none"/>
         <g class="flags"><path d="M352 15 l14 3 l-9 16z" fill="#c62a1e"/><path d="M388 23 l14 2 l-8 17z" fill="#f2b705"/><path d="M424 29 l14 1 l-6 17z" fill="#2f7a3e"/><path d="M460 32 l14 0 l-7 17z" fill="#f08a24"/><path d="M496 33 l14 0 l-7 17z" fill="#3fbfae"/><path d="M532 32 l14 -1 l-7 17z" fill="#c62a1e"/><path d="M568 29 l14 -2 l-6 17z" fill="#f2b705"/><path d="M604 23 l14 -3 l-5 17z" fill="#2f7a3e"/><path d="M640 15 l13 -4 l-4 17z" fill="#f08a24"/></g></g>
       <g class="fairy" aria-hidden="true"><path d="M684 186 Q825 206 966 186" stroke="#6b4a2a" stroke-width="1.5" fill="none"/><circle cx="700" cy="189" r="3.6" fill="#ffd34d"/><circle cx="730" cy="193" r="3.6" fill="#ff8a6b"/><circle cx="760" cy="196" r="3.6" fill="#8fe39a"/><circle cx="790" cy="198" r="3.6" fill="#ffd34d"/><circle cx="820" cy="199" r="3.6" fill="#7fc8ff"/><circle cx="850" cy="198" r="3.6" fill="#ff8a6b"/><circle cx="880" cy="196" r="3.6" fill="#8fe39a"/><circle cx="910" cy="193" r="3.6" fill="#ffd34d"/><circle cx="940" cy="190" r="3.6" fill="#7fc8ff"/></g>
-      <!-- chậu trầu không: Nhà & vườn -->
-      <g class="hot" data-go="#vuon" tabindex="0" role="link" aria-label="Chậu trầu không – Nhà và vườn">
+      <!-- chậu trầu không: Kiến thức bếp (nguyên liệu, rau, cây gia vị) -->
+      <g class="hot" data-go="#kien-thuc" tabindex="0" role="link" aria-label="Chậu trầu không – Kiến thức bếp">
         <ellipse class="ring" cx="250" cy="200" rx="66" ry="80"/>
         <g class="lift">
           <path d="M226 256 h52 l-8 -42 h-36z" fill="#c8642f"/><rect x="222" y="206" width="60" height="12" rx="4" fill="#a94f22"/>
@@ -593,10 +594,10 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
           <use href="#leaf" transform="translate(258 150) rotate(15) scale(.9)" fill="#2f7a3e"/></g>
         </g>
         <g class="bfly" aria-hidden="true"><g class="wing"><path d="M0 0 C-10 -12 -18 -4 -10 4 C-6 8 -2 4 0 0z" fill="#f2b705"/><path d="M0 0 C10 -12 18 -4 10 4 C6 8 2 4 0 0z" fill="#f08a24"/></g><path d="M0 -4 V6" stroke="#2a1a14" stroke-width="2" stroke-linecap="round"/></g>
-        <g class="tag"><rect x="190" y="12" width="122" height="32" rx="16" fill="#2a1a14"/><text x="251" y="33" text-anchor="middle" fill="#fff" font-size="15" font-family="Be Vietnam Pro">Nhà &amp; vườn</text></g>
+        <g class="tag"><rect x="190" y="12" width="122" height="32" rx="16" fill="#2a1a14"/><text x="251" y="33" text-anchor="middle" fill="#fff" font-size="15" font-family="Be Vietnam Pro">Kiến thức</text></g>
       </g>
-      <!-- khung ảnh: Nội ngoại -->
-      <g class="hot" data-go="#noi-ngoai" tabindex="0" role="link" aria-label="Khung ảnh gia đình – Nội ngoại">
+      <!-- khung ảnh: Về Bếp Cô Kỹ -->
+      <g class="hot" data-go="#ve-em" tabindex="0" role="link" aria-label="Khung ảnh – Về Bếp Cô Kỹ">
         <rect class="ring" x="356" y="40" width="148" height="168" rx="8"/>
         <g class="lift">
           <rect x="366" y="50" width="128" height="148" rx="6" fill="var(--wood2)"/>
@@ -604,10 +605,10 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
           <circle cx="430" cy="106" r="22" fill="#c9a27e"/><path d="M392 186 q38 -60 76 0z" fill="#7a8fb0"/>
           <path d="M430 160 c-6 -8 -18 -2 -12 8 l12 10 l12 -10 c6 -10 -6 -16 -12 -8z" fill="#c62a1e"/>
         </g>
-        <g class="tag"><rect x="370" y="210" width="120" height="32" rx="16" fill="#2a1a14"/><text x="430" y="231" text-anchor="middle" fill="#fff" font-size="15" font-family="Be Vietnam Pro">Nội ngoại</text></g>
+        <g class="tag"><rect x="370" y="210" width="120" height="32" rx="16" fill="#2a1a14"/><text x="430" y="231" text-anchor="middle" fill="#fff" font-size="15" font-family="Be Vietnam Pro">Về Bếp</text></g>
       </g>
-      <!-- nón lá: Đi đây đó -->
-      <g class="hot" data-go="#di-day-di-do" tabindex="0" role="link" aria-label="Nón lá – Đi đây đó">
+      <!-- nón lá: Làm đẹp (Đẹp từ gốc) -->
+      <g class="hot" data-go="#cung-lam-dep" tabindex="0" role="link" aria-label="Nón lá – Làm đẹp">
         <circle class="ring" cx="580" cy="120" r="70"/>
         <g class="lift">
           <circle cx="580" cy="62" r="5" fill="var(--wood2)"/>
@@ -615,7 +616,7 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
           <path d="M580 66 L548 172 M580 66 L612 172 M580 66 L580 178" stroke="#c9a85e" stroke-width="2"/>
           <path d="M530 160 q50 40 100 0" stroke="#3fbfae" stroke-width="5" fill="none"/>
         </g>
-        <g class="tag"><rect x="520" y="194" width="120" height="32" rx="16" fill="#2a1a14"/><text x="580" y="215" text-anchor="middle" fill="#fff" font-size="15" font-family="Be Vietnam Pro">Đi đây đó</text></g>
+        <g class="tag"><rect x="520" y="194" width="120" height="32" rx="16" fill="#2a1a14"/><text x="580" y="215" text-anchor="middle" fill="#fff" font-size="15" font-family="Be Vietnam Pro">Làm đẹp</text></g>
       </g>
       <!-- kệ + hũ: Gian hàng -->
       <rect x="680" y="190" width="290" height="14" rx="4" fill="var(--wood)"/>
@@ -632,8 +633,8 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
       <rect x="-1000" y="408" width="3000" height="20" fill="var(--wood)"/>
       <rect x="-1000" y="428" width="3000" height="132" fill="var(--wood2)"/>
       <g fill="var(--wood)" opacity=".55"><rect x="20" y="444" width="220" height="100" rx="8"/><rect x="260" y="444" width="220" height="100" rx="8"/><rect x="520" y="444" width="220" height="100" rx="8"/><rect x="760" y="444" width="220" height="100" rx="8"/></g>
-      <!-- mâm cơm: Về em -->
-      <g class="hot" data-go="#ve-em" tabindex="0" role="link" aria-label="Mâm cơm – Về em">
+      <!-- mâm cơm: Hôm nay ăn gì? -->
+      <g class="hot" data-go="#cung-an-gi" tabindex="0" role="link" aria-label="Mâm cơm – Hôm nay ăn gì?">
         <ellipse class="ring" cx="170" cy="380" rx="140" ry="44"/>
         <g class="lift">
           <ellipse cx="170" cy="404" rx="130" ry="16" fill="#b33d2a"/>
@@ -642,7 +643,7 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
           <path d="M226 398 q26 -34 52 0z" fill="#fff"/><circle cx="244" cy="380" r="5" fill="#2f7a3e"/><circle cx="258" cy="384" r="5" fill="#f08a24"/>
           <path d="M70 360 L140 394 M74 354 L144 390" stroke="#7a4a20" stroke-width="3" stroke-linecap="round"/>
         </g>
-        <g class="tag"><rect x="110" y="300" width="120" height="32" rx="16" fill="#2a1a14"/><text x="170" y="321" text-anchor="middle" fill="#fff" font-size="15" font-family="Be Vietnam Pro">Về em</text></g>
+        <g class="tag"><rect x="110" y="300" width="120" height="32" rx="16" fill="#2a1a14"/><text x="170" y="321" text-anchor="middle" fill="#fff" font-size="15" font-family="Be Vietnam Pro">Ăn gì?</text></g>
       </g>
       <!-- ly trà sữa: Mời trà sữa -->
       <g class="hot" data-go="#moi-tra-sua" tabindex="0" role="link" aria-label="Ly trà sữa – Mời Cô Kỹ ly trà sữa">
@@ -670,8 +671,8 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
         </g>
         <g class="tag"><rect x="440" y="214" width="120" height="32" rx="16" fill="#2a1a14"/><text x="500" y="235" text-anchor="middle" fill="#fff" font-size="15" font-family="Be Vietnam Pro">Nhật ký bếp</text></g>
       </g>
-      <!-- ấm trà + hộp thuốc: Sống khỏe -->
-      <g class="hot" data-go="#song-khoe" tabindex="0" role="link" aria-label="Ấm trà và hộp thuốc – Sống khỏe">
+      <!-- ấm trà + hộp thuốc: Kiểm chứng thông tin -->
+      <g class="hot" data-go="#cung-thong-tin" tabindex="0" role="link" aria-label="Ấm trà và hộp thuốc – Kiểm chứng thông tin">
         <ellipse class="ring" cx="800" cy="360" rx="110" ry="60"/>
         <g class="lift">
           <path d="M740 404 q-6 -60 40 -64 q46 4 40 64z" fill="#2f7a3e"/><ellipse cx="780" cy="340" rx="16" ry="6" fill="#246230"/><circle cx="780" cy="332" r="6" fill="#246230"/>
@@ -679,7 +680,7 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
           <path d="M744 360 q-22 4 -18 26" stroke="#2f7a3e" stroke-width="6" fill="none"/>
           <rect x="850" y="370" width="60" height="34" rx="6" fill="#fff" stroke="var(--line)" stroke-width="2"/><path d="M880 378 v18 M871 387 h18" stroke="#c62a1e" stroke-width="5"/>
         </g>
-        <g class="tag"><rect x="740" y="270" width="120" height="32" rx="16" fill="#2a1a14"/><text x="800" y="291" text-anchor="middle" fill="#fff" font-size="15" font-family="Be Vietnam Pro">Sống khỏe</text></g>
+        <g class="tag"><rect x="740" y="270" width="120" height="32" rx="16" fill="#2a1a14"/><text x="800" y="291" text-anchor="middle" fill="#fff" font-size="15" font-family="Be Vietnam Pro">Soi tin</text></g>
       </g>
       <!-- bảng Tin mới: bấm → 5 bài mới nhất tỏa ra (tin-moi.js + menu-do-vat.js) -->
       <g class="hot" id="tinMoiBang" data-go="#tin-moi" tabindex="0" role="link" aria-label="Bảng tin trên tường – Tin mới">
@@ -706,7 +707,7 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
     </svg>
     <p class="hint">Bấm vào từng đồ vật trong bếp – các nhánh sẽ tỏa ra, chọn nhánh để ghé · <a href="#huong-dan">Lần đầu ghé thăm?</a></p>
     <div class="chips" aria-label="Các góc trong bếp">
-      <a href="#nhat-ky" id="tin-moi">🔔 Tin mới</a><a href="youtube/">▶ YouTube</a><a href="#gian-hang">Gian hàng</a><a href="#em-lam">Em làm thế nào</a><a href="#nhat-ky">Nhật ký bếp</a><a href="#cung-co-ky">Cùng Cô Kỹ</a><a href="#ve-em">Về em</a><a href="#noi-ngoai">Nội ngoại</a><a href="#vuon">Nhà &amp; vườn</a><a href="#song-khoe">Sống khỏe</a><a href="#di-day-di-do">Đi đây đó</a><a href="#moi-tra-sua">Mời trà sữa</a><a href="#huong-dan">Hướng dẫn</a>
+      <a href="#nhat-ky" id="tin-moi">🔔 Tin mới</a><a href="#gian-hang">Gian hàng</a><a href="#kien-thuc">Kiến thức bếp</a><a href="youtube/">▶ YouTube</a><a href="#em-lam">Em làm thế nào</a><a href="#nhat-ky">Nhật ký bếp</a><a href="#cung-co-ky">Cùng Cô Kỹ</a><a href="#ve-em">Về Bếp Cô Kỹ</a><a href="#moi-tra-sua">Mời trà sữa</a><a href="#huong-dan">Hướng dẫn</a>
     </div>
     <div class="reel" aria-label="Ảnh thật từ bếp nhà em – bấm để đọc chuyện"><div class="reel-track" id="reel"></div></div>
   </div>
@@ -725,31 +726,27 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
 <section class="band" id="ve-em">
   <div class="wrap about">
     <div class="photos">
-      <img src="img/fb/250226a-01.jpg" alt="Cô Kỹ mặc áo dài bật nhảy trên bãi biển" loading="lazy">
       <img src="img/fb/270126a-02.jpg" alt="Cô Kỹ cười tươi cầm hũ thịt chưng mắm tép" loading="lazy">
-      <img src="img/fb/090426-01.jpg" alt="Cô Kỹ mặc áo dài chấm bi bên cây đu đủ trong vườn" loading="lazy">
+      <img src="img/fb/280126-01.jpg" alt="Tháp hũ thịt chưng mắm tép Bếp Cô Kỹ" loading="lazy">
+      <img src="img/fb/260126-02.jpg" alt="Nồi tôm luộc đỏ au trên bếp" loading="lazy">
     </div>
     <div>
-      <h2>Em là Kỹ – “con sen” của ông chủ, “thợ làm” của Bếp Cô Kỹ</h2>
-      <p class="lead">Dân Hải Phòng chính hiệu, U50, cao 1,50 m “giờ độc có 1,49 m” 😜. Con gái út của Bố Mẹ, vợ của ông chủ – lúc là “Hoàng Thượng”, lúc là “Cụ Chí”, lúc là “ông giáo nhà em” – và mẹ của “2 quả bom nổ chậm với 1 quả bom hẹn giờ” ra đời trong vòng 8 năm. Ngày của em bắt đầu và kết thúc ở dưới bếp: ninh, nấu, chưng, phi… rồi lên <a href="https://www.facebook.com/tran.ky.794" target="_blank" rel="noopener">Facebook</a> kể chuyện cho các bác, các mom cười tí cho vận động cơ mồm.</p>
-      <p>Từ sáng đến đêm cứ cho em được ở trong nhà, dưới bếp, “múa may quay cuồng với mấy món đồ hàng” là em thỏa trí tang bồng với niềm đam mê nhỏ bé của em rồi. Món em làm, nhà em ăn trước – ngon, sạch, không chất bảo quản thì em mới dám mời mọi người.</p>
-      <p>Ngày bé em leo trèo hơn khỉ: đánh khăng, bắn bi, chơi cù quay, búng nịt – món nào của con trai em cũng có mặt. Lên cấp 3 mới “thùy mị nết na” được một dạo, giờ thì lại nghịch hơn cả khúc đầu, mặc áo dài vẫn bật nhảy như thường các bác ạ.</p>
+      <h2>Em là Kỹ – người đứng bếp của Bếp Cô Kỹ</h2>
+      <p class="lead">Ngày của em bắt đầu và kết thúc trong bếp: ninh, nấu, chưng, phi. Em tự chọn nguyên liệu, tự làm từng mẻ, tự chịu trách nhiệm từng hũ. Món nào nhà em ăn thấy ngon, sạch, không chất bảo quản, em mới đưa lên gian hàng.</p>
       <p class="hand">“Nhà em ăn như nào em làm cho mọi người y như thế luôn.”</p>
-      <p>Với em, lấy được tiền của các bác không đơn giản đâu: cứ phải cầu kì, cứ phải cẩn thận, cứ phải là ngon nhất mới làm – thì đêm em ngủ mới ngon giấc được. Khách cần gấp thì em buông bát đũa đi giao luôn, bất kể ở đâu.</p>
-      <p class="hand">“Chỉ cần mình làm nghề bằng cái tâm thì món ăn quê sẽ tự tìm được đường đến với những người thương nó.”</p>
-      <p>Tết Bính Ngọ 2026 là tròn 3 năm Bếp Cô Kỹ. Những người đặt lần đầu vì tin, quay lại nhiều lần vì ngon – em biết ơn từng đơn hàng, từng lời góp ý. Mẻ nào lỡ tay mặn, em nói thật và xin lỗi, rồi làm mẻ khác nhạt hơn.</p>
-      <p class="hand">“Sống thật vui, thật tử tế – như Bố Mẹ đã sống và dạy chúng con.”</p>
-      <ul class="facts"><li>Hải Phòng</li><li>Vợ · Mẹ ba con · Con gái út</li><li>3 năm Bếp Cô Kỹ</li><li>Tự tay làm, tự tay đi giao</li><li>Đại lý tỏi đen SNG tại Hải Phòng</li><li>Mê trồng rau, trầu không, nha đam</li><li>Thích đi đây đó</li><li>Làm thơ ứng khẩu</li></ul>
+      <p>Tiền các bác trả là tiền mồ hôi, nên em làm cho xứng: cứ phải cầu kì, cứ phải cẩn thận, cứ phải là ngon nhất mới làm. Em nghĩ trước cho người ăn: hũ để được bao lâu, nhà có trẻ nhỏ thì nêm nhạt, mang đi xa thì đóng thế nào. Cái gì chưa chắc, em hỏi lại trước khi vào bếp.</p>
+      <p class="hand">“Làm nghề bằng cái tâm thì món ngon tự tìm được đường đến với người thương nó.”</p>
+      <p>Tết Bính Ngọ 2026 là tròn 3 năm Bếp Cô Kỹ. Khách đặt lần đầu vì tò mò, quay lại vì ngon – em cảm ơn từng đơn, từng lời góp ý. Mẻ nào chưa đạt, em nói thẳng và làm lại mẻ mới. Đơn giản vậy thôi, chả có bí kíp gì cao siêu đâu quý zị 😜</p>
+      <ul class="facts"><li>3 năm Bếp Cô Kỹ</li><li>Làm theo mẻ nhỏ, không chất bảo quản</li><li>Tự tay làm từ A đến Z</li><li>Gọi lại xác nhận từng đơn</li><li>Đại lý tỏi đen SNG</li><li>Kênh YouTube @bepcoky</li></ul>
     </div>
   </div>
   <div class="wrap journey">
-    <h3>Cô Kỹ trong 30 giây</h3>
+    <h3>Bếp Cô Kỹ trong 30 giây</h3>
     <ol>
-      <li><b>Con gái út của Bố</b><span>Bố nghiêm khắc, kỷ luật, nề nếp – nên giờ cái bếp nhà em lúc nào cũng phải sạch sẽ, gọn gàng.</span></li>
-      <li><b>10 năm trước</b><span>Em làm xôi khúc. Nấu cho nhà ăn trước, ngon thì mới mời người khác.</span></li>
+      <li><b>10 năm trước</b><span>Em làm xôi khúc. Nấu cho nhà ăn trước, ngon thì mới mời người khác – nguyên tắc đó đến giờ vẫn giữ.</span></li>
       <li><b>Bếp Cô Kỹ</b><span>Thịt chưng mắm tép thành món chủ đạo, rồi có thêm kim chi, chả nem tôm, tôm luộc bóc nõn, xôi vò, kimbap, pate, hành phi, tinh dầu phở.</span></li>
       <li><b>Tết Bính Ngọ 2026</b><span>Tròn 3 năm: gần 300 cái nem một ngày, kim chi mẻ 40–50 kg, hơn 10 kg tôm qua 4 công đoạn từ 8 giờ rưỡi sáng đến 4 giờ chiều.</span></li>
-      <li><b>Bây giờ</b><span>Trang này: nơi em kể chuyện bếp, bán món nhà làm và làm cùng chị em đủ thứ việc hay.</span></li>
+      <li><b>Bây giờ</b><span>Trang này: gian hàng món nhà làm và kho kiến thức bếp – chọn đúng, nấu lành, khỏe đẹp cả nhà.</span></li>
     </ol>
   </div>
 </section>
@@ -767,11 +764,11 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
         <span class="badge">Bét seo lơ của Bếp Cô Kỹ</span>
         <h2 style="margin-top:12px">Thịt chưng mắm tép – mở nắp là ăn</h2>
         <p class="lead">Hôm nay ăn cơm với mắm cũng được, nhưng ngày kia nhất định phải có miếng thịt lợn! Hũ thịt chưng mắm tép em chưng từng mẻ, đóng hũ 500g, để sẵn trong tủ – bữa nào bận chỉ cần nồi cơm nóng.</p>
-        <p>Các chị em cứ đi làm kiếm xèng, mấy việc vặt này cứ để em lo nhé ạ!</p>
+        <p>Các bác cứ yên tâm đi làm kiếm xèng, phần bếp núc để em lo ạ!</p>
       </div>
     </div>
     <h3 style="margin-top:34px;font-size:26px" id="dat-hang">Đặt Bếp Cô Kỹ làm</h3>
-    <p style="max-width:70ch;margin:0 0 4px">Em làm một mình, theo từng mẻ nhỏ cho tươi và kỹ. Chị em chọn món, để lại tên và số điện thoại – em sẽ gọi lại xác nhận ngày làm, giá và cách giao, rồi mới vào bếp.</p>
+    <p style="max-width:70ch;margin:0 0 4px">Em tự tay làm theo từng mẻ nhỏ cho tươi và kỹ. Các bác chọn món, để lại tên và số điện thoại – em gọi lại xác nhận ngày làm, giá và cách giao, rồi mới vào bếp. Có ai dị ứng, ăn nhạt, ăn cay hay để biếu, các bác ghi chú để em làm cho đúng.</p>
     <div class="bepnghi" id="bepNghi" role="status" hidden></div>
     <div class="prods" id="prods"></div>
     <form class="order" id="orderForm">
@@ -779,7 +776,7 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
       <div class="ofields">
         <label>Tên của bạn<input name="Tên" autocomplete="name" required></label>
         <label>Số điện thoại để Bếp Cô Kỹ gọi lại<input name="Điện thoại" type="tel" autocomplete="tel" inputmode="tel" required></label>
-        <label>Khu vực nhận hàng<input name="Khu vực" placeholder="VD: Lê Chân, Hải Phòng"></label>
+        <label>Khu vực nhận hàng<input name="Khu vực" placeholder="VD: phường/xã, tỉnh/thành"></label>
         <label>Muốn nhận khoảng ngày<input name="Ngày muốn nhận" type="date"></label>
         <label class="wide">Ghi chú (mặn nhạt, cay, để biếu…)<input name="Ghi chú"></label>
       </div>
@@ -789,22 +786,22 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
         <span class="note" id="copied">Bấm gửi: đơn được sao chép, bạn mở Zalo 0342.668.311 và dán vào. Em sẽ gọi lại xác nhận.</span>
       </div>
     </form>
-    <p class="draft">Giá từng món Bếp Cô Kỹ trao đổi khi gọi lại xác nhận – theo mẻ, theo mùa ạ. Dịp Tết em ngừng nhận đơn đi miền Nam, miền Trung từ 16 tháng Chạp, các tỉnh lân cận từ 18 tháng Chạp, quanh Hải Phòng đến 23 tháng Chạp.</p>
+    <p class="draft">Giá từng món Bếp Cô Kỹ trao đổi khi gọi lại xác nhận – theo mẻ, theo mùa ạ. Dịp Tết em chốt đơn sớm để kịp giao: đi miền Nam, miền Trung đến 16 tháng Chạp, các tỉnh lân cận đến 18 tháng Chạp, giao gần đến 23 tháng Chạp.</p>
   </div>
 </section>
 
 
 <section class="band how" id="em-lam">
   <div class="wrap">
-    <h2>Em làm thế nào – chẳng giấu gì các cụ</h2>
-    <p class="lead">Nhà em làm cái gì bán là ăn cái đó luôn. Còn ai tin em thì nghe em nói, nhìn em làm; 10 người chỉ cần 4–5 người tin là em thấy mình may mắn lắm rồi.</p>
+    <h2>Em làm thế nào – các bác xem tận mắt</h2>
+    <p class="lead">Nhà em làm cái gì bán là ăn cái đó luôn. Các bác không cần tin lời em: cứ nhìn cách em làm, nếm món em nấu, rồi tự quyết.</p>
     <div class="howgrid">
       <figure><img src="img/fb/260126-02.jpg" alt="Nồi tôm luộc đỏ au trên bếp" loading="lazy"><figcaption><b>Hơn 10 kg tôm, 4 công đoạn</b>Bật bếp từ 8 giờ rưỡi sáng, 4 giờ chiều mới xong. Nhà ăn hay khách ăn cũng qua đủ 4 khâu.</figcaption></figure>
       <figure><img src="img/fb/110226b-03.jpg" alt="Hộp chả nem trên cân đồng hồ" loading="lazy"><figcaption><b>Cân đủ, không ăn bớt</b>Hộp nem 16 cái đặt lên cân là 1,1 kg. Kim chi em chỉ cân rau, nước sốt tặng.</figcaption></figure>
-      <figure><img src="img/fb/270326b-01.jpg" alt="Đĩa kim chi cải thảo" loading="lazy"><figcaption><b>Sai thì nhận</b>Mẻ kim chi lỡ tay mặn, em lên Facebook xin lỗi quý zị rồi làm ngay mẻ nhạt hơn. “Bố em làm nông chứ không làm nhà máy nước mắm.” 😜</figcaption></figure>
-      <figure><img src="img/fb/260326a-01.jpg" alt="Xe máy điện chở túi hàng dừng ở vạch sang đường" loading="lazy"><figcaption><b>Tự tay làm, tự tay đi giao</b>Nhiều chị bảo thuê ship cho đỡ vất, nhưng em cứ thích “làm tất ăn cả”. Đang ăn cơm có khách cần gấp là em buông bát đi luôn.</figcaption></figure>
-      <figure><img src="img/fb/230326a-01.jpg" alt="Bát cơm rang với thịt chưng mắm tép" loading="lazy"><figcaption><b>Nhà ăn gì bán nấy</b>Bữa trưa của em là bát cơm với chính thịt chưng mắm tép em bán, ăn xong lại làm tới 1 giờ đêm.</figcaption></figure>
-      <figure><img src="img/fb/100226-01.jpg" alt="Thau nhân chả nem phủ hành phi vàng" loading="lazy"><figcaption><b>Cái gì tự làm được thì tự làm</b>Hành tự phi, gia vị nhà ăn, bánh đa đặt làm riêng cho giòn và nhạt. Tiền nào của nấy mà quý zị.</figcaption></figure>
+      <figure><img src="img/fb/270326b-01.jpg" alt="Đĩa kim chi cải thảo" loading="lazy"><figcaption><b>Sai thì nhận, nhận thì sửa</b>Mẻ kim chi lỡ tay mặn, em báo thẳng với khách và làm ngay mẻ nhạt hơn. Bếp em làm kim chi chứ có làm nhà máy nước mắm đâu 😜</figcaption></figure>
+      <figure><img src="img/fb/260326a-01.jpg" alt="Xe máy điện chở túi hàng dừng ở vạch sang đường" loading="lazy"><figcaption><b>Tự tay làm, tự tay đi giao</b>Từ bếp đến tay khách, em tự lo để hàng đi đúng giờ, đúng nhiệt. Khách cần gấp, em sắp xếp giao sớm nhất có thể.</figcaption></figure>
+      <figure><img src="img/fb/230326a-01.jpg" alt="Bát cơm rang với thịt chưng mắm tép" loading="lazy"><figcaption><b>Nhà ăn gì bán nấy</b>Bữa trưa của em là bát cơm với chính hũ thịt chưng em bán. Món nào em không dám ăn, em không bán.</figcaption></figure>
+      <figure><img src="img/fb/100226-01.jpg" alt="Thau nhân chả nem phủ hành phi vàng" loading="lazy"><figcaption><b>Cái gì tự làm được thì tự làm</b>Hành tự phi, gia vị nhà ăn, bánh đa đặt làm riêng cho giòn và nhạt. Tiền nào của nấy mà quý zị 😉</figcaption></figure>
     </div>
   </div>
 </section>
@@ -820,8 +817,8 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
     </div>
     <div>
       <h2>10 năm trước em làm xôi, 10 năm sau em làm thịt chưng</h2>
-      <p class="lead">Kéo thanh trượt để xem. Cái tay vẫn là cái tay ấy, cái bếp vẫn là cái bếp ấy – chỉ có món là “lên đời” thôi các bác ạ 😜</p>
-      <p>Mỗi món của Bếp Cô Kỹ đều bắt đầu như vậy: nấu cho chồng con ăn trước, cả nhà khen thì em mới dám làm thêm mẻ to mời mọi người. Mua thực phẩm về tự chế biến thì cả nhà đều được thưởng thức, lại “mix topping” đúng khẩu vị nhà mình.</p>
+      <p class="lead">Kéo thanh trượt để xem. Tay nghề thì tích từng mẻ, còn món thì “lên đời” theo năm tháng các bác ạ 😜</p>
+      <p>Mỗi món của Bếp Cô Kỹ đều bắt đầu như vậy: nấu cho nhà ăn trước, thử đi thử lại đến khi đạt mới làm mẻ to mời mọi người. Mua thực phẩm về tự chế biến thì cả nhà đều được thưởng thức, lại “mix topping” đúng khẩu vị nhà mình.</p>
     </div>
   </div>
 </section>
@@ -829,10 +826,10 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
 <section class="band diary" id="nhat-ky">
   <div class="wrap">
     <h2>Nhật ký bếp</h2>
-    <p class="lead" id="diaryLead">Chuyện thật, ảnh thật, từ Facebook của em. Bấm vào để đọc hết.</p>
+    <p class="lead" id="diaryLead">Mẻ hàng thật, ảnh thật, từ Facebook của em. Bấm vào để đọc hết.</p>
     <div class="filters" id="filters" role="group" aria-label="Lọc theo chủ đề"></div>
     <div class="filters years" id="years" role="group" aria-label="Lọc theo năm"></div>
-    <label class="dsearch"><span>Tìm bài</span><input type="search" id="dq" placeholder="VD: kim chi, tôm, Cụ Chí, áo dài…" autocomplete="off"></label>
+    <label class="dsearch"><span>Tìm bài</span><input type="search" id="dq" placeholder="VD: kim chi, tôm, chả nem, xôi vò…" autocomplete="off"></label>
     <div class="posts" id="posts"></div>
     <div style="text-align:center;margin-top:22px"><button class="btn ghost" type="button" id="more">Xem thêm bài</button></div>
   </div>
@@ -841,7 +838,7 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
 <section class="band know" id="kien-thuc">
   <div class="wrap">
     <h2>Kiến thức bếp</h2>
-    <p class="lead">Những điều em đọc, em hỏi, em thử – rồi kể lại bằng giọng bếp nhà. Dụng cụ, an toàn thực phẩm, nguyên liệu; sắp tới em tìm hiểu thêm rượu, bia, nước mắm, gia vị các bác nhé.</p>
+    <p class="lead">Những điều em đọc, em hỏi chuyên gia, em thử trong bếp – rồi kể lại dễ hiểu, có nguồn rõ ràng. Dụng cụ, an toàn thực phẩm, nguyên liệu, rượu – bia; sắp có nước mắm và gia vị các bác nhé.</p>
     <div class="filters" id="ktMuc" role="group" aria-label="Lọc chuyên mục kiến thức"></div>
     <div class="kcards" id="ktList"></div>
     <a class="btn" href="kien-thuc/">Xem tất cả bài kiến thức</a>
@@ -851,7 +848,7 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
 <section class="band cung" id="cung-co-ky">
   <div class="wrap">
     <h2>Cùng Cô Kỹ</h2>
-    <p class="lead">Không chỉ bán món. Chị em vào đây học nấu, học tiếng Anh, làm đẹp, soi quảng cáo thật giả, rủ nhau mua chung – em làm được gì thì em làm cùng mọi người.</p>
+    <p class="lead">Không chỉ bán món. Các bác vào đây học nấu, học tiếng Anh, làm đẹp, soi quảng cáo thật giả, rủ nhau mua chung – việc gì có ích, em làm cùng mọi người.</p>
     <div class="tabs" role="tablist" aria-label="Các góc cùng Cô Kỹ">
       <button role="tab" id="t-nau-an" aria-controls="cung-nau-an" aria-selected="true">Học nấu ăn</button>
       <button role="tab" id="t-ngoai-ngu" aria-controls="cung-ngoai-ngu" aria-selected="false">Học tiếng Anh</button>
@@ -868,8 +865,8 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
       <div class="pgrid">
         <div>
           <h3>Học nấu ăn cùng Cô Kỹ</h3>
-          <p>Em không phải đầu bếp nhà hàng, em là đầu bếp của chồng con. Nên em dạy đúng những món nhà em ăn thật: dễ mua, dễ nấu, ăn với cơm thôi cũng phải đẹp.</p>
-          <ul class="ticks"><li><b>Công thức miễn phí</b> – trong Nhật ký bếp, đọc là làm được.</li><li><b>Lớp nhỏ qua video Zalo</b> – vài chị em một buổi, em nấu, các mom nấu theo, hỏi gì em trả lời ngay.</li><li><b>Cả nhà cùng vào bếp</b> – buổi cuối tuần cho mẹ và con, vừa nấu vừa chơi.</li></ul>
+          <p>Em không dạy món nhà hàng. Em dạy đúng những món bếp nhà ăn thật: dễ mua, dễ nấu, làm đúng thì lần nào cũng ngon – mà ăn với cơm thôi cũng phải đẹp.</p>
+          <ul class="ticks"><li><b>Công thức miễn phí</b> – trong Nhật ký bếp, đọc là làm được.</li><li><b>Lớp nhỏ qua video Zalo</b> – vài người một buổi, em nấu, các mom nấu theo, hỏi gì em trả lời ngay.</li><li><b>Cả nhà cùng vào bếp</b> – buổi cuối tuần cho bố mẹ và các bạn nhỏ, vừa nấu vừa chơi.</li></ul>
           <p class="draft">Lịch lớp và học phí em báo riêng qua Zalo ạ.</p>
         </div>
         <form class="mini" data-kind="Đăng ký học nấu ăn">
@@ -885,7 +882,7 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
 
     <div class="panel" role="tabpanel" id="cung-ngoai-ngu" aria-labelledby="t-ngoai-ngu" hidden>
       <h3>Học tiếng Anh cùng Cô Kỹ</h3>
-      <p>Đi chơi Kuala Lumpur mới thấy: biết vài câu tiếng Anh là đỡ khổ hẳn! Em học lại từ đầu, mỗi ngày vài từ, vừa nấu vừa nhẩm. Mỗi lần các mom mở trang là có <b>5 từ mới</b> – chạm thẻ để xem nghĩa, bấm “Nghe” để nghe đọc, thuộc rồi thì bấm “Thuộc rồi”. Kho có hơn 1.700 từ và câu, mục tiêu cả năm 1.000–2.000 từ.</p>
+      <p>Đọc nhãn hàng nhập, xem công thức nước ngoài, đi đâu cũng tự xoay xở được – vài câu tiếng Anh là đủ dùng. Mỗi ngày vài từ, vừa nấu vừa nhẩm, chả mấy mà thành thạo. Mỗi lần các mom mở trang là có <b>5 từ mới</b> – chạm thẻ để xem nghĩa, bấm “Nghe” để nghe đọc, thuộc rồi thì bấm “Thuộc rồi”. Kho có hơn 1.700 từ và câu, mục tiêu cả năm 1.000–2.000 từ.</p>
       <div class="endaily" id="enDaily" aria-live="polite"></div>
       <h4 class="entopic">Hoặc học theo chủ đề</h4>
       <div class="filters" id="enTopics" role="group" aria-label="Chủ đề"></div>
@@ -896,7 +893,7 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
 
     <div class="panel" role="tabpanel" id="cung-lam-dep" aria-labelledby="t-lam-dep" hidden>
       <h3>Làm đẹp cùng Cô Kỹ</h3>
-      <p>Đẹp kiểu chị em nội trợ: ngủ đủ, ăn lành, cười nhiều, ra đường thì gọn gàng tươm tất. Em không bán mỹ phẩm, em chỉ kể những gì em làm cho mình.</p>
+      <p>Đẹp kiểu người bận rộn: ngủ đủ, ăn lành, cười nhiều, ra đường gọn gàng tươm tất. Em không bán mỹ phẩm – em tìm hiểu kỹ rồi chia sẻ cái đúng, để các bác chọn cho mình.</p>
       <div class="mini appcard" style="margin:14px 0 18px">
         <strong>🌸 Chuyên mục mới: Đẹp từ gốc cùng Cô Kỹ</strong>
         <p>Từ một vết nám nhỏ và mấy lần lột mặt tiền mất tật mang, em học lại từ đầu: da có mấy lớp, nám nằm ở đâu, cái gì làm hại da – rồi mới đến hoạt chất và liệu pháp. Có hình lát cắt da kéo được, khối da 3D tách lớp. <b>Hiểu thì mới an toàn.</b></p>
@@ -904,11 +901,11 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
         <a class="btn" href="lam-dep/">Xem cả chuỗi 31 bài</a>
       </div>
       <div class="tiles">
-        <figure><img src="img/thuong-hai-ngay.jpg" alt="Cô Kỹ mặc đồ đi chơi phố" loading="lazy"><figcaption><b>Mặc gì đi chơi xa</b>Đồ thoải mái, dễ phối, chụp ảnh lên vẫn xinh.</figcaption></figure>
-        <figure><img src="img/di-choi-vom-cay.jpg" alt="Cô Kỹ đi chơi công viên" loading="lazy"><figcaption><b>Đẹp tuổi trung niên</b>Bốc hỏa, mồ hôi đêm – chăm da, chăm tóc thế nào cho nhẹ nhàng.</figcaption></figure>
+        <figure><img src="img/thuong-hai-ngay.jpg" alt="Cô Kỹ mặc đồ gọn gàng dạo phố" loading="lazy"><figcaption><b>Gọn gàng mà vẫn xinh</b>Đồ thoải mái, dễ phối, đi làm hay đi chơi đều ổn.</figcaption></figure>
+        <figure><img src="img/di-choi-vom-cay.jpg" alt="Cô Kỹ dưới vòm cây" loading="lazy"><figcaption><b>Đẹp ở mọi tuổi</b>Mỗi giai đoạn da tóc cần một kiểu chăm – hiểu đúng thì chăm nhẹ nhàng mà hiệu quả.</figcaption></figure>
         <figure><img src="img/ve-que-1.jpg" alt="Cô Kỹ cười tươi" loading="lazy"><figcaption><b>Đẹp từ trong bếp</b>Ăn uống điều độ, cười nhiều – thứ mỹ phẩm rẻ nhất em biết.</figcaption></figure>
       </div>
-      <p class="disc">Chuyện cá nhân em chia sẻ, mỗi người cơ địa một khác; có vấn đề về da, các mom đi khám bác sĩ da liễu nhé.</p>
+      <p class="disc">Kiến thức để tham khảo, mỗi người cơ địa một khác; có vấn đề về da, các mom đi khám bác sĩ da liễu nhé.</p>
     </div>
 
     <div class="panel" role="tabpanel" id="cung-thong-tin" aria-labelledby="t-thong-tin" hidden>
@@ -936,7 +933,7 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
       <h3 style="margin-top:26px">Hồ sơ kiểm chứng</h3>
       <div class="filters" id="vfFilter" role="group" aria-label="Lọc hồ sơ"></div>
       <div class="vfs" id="vfs"></div>
-      <p class="disc">Em tổng hợp từ khuyến cáo y tế, an toàn thực phẩm phổ biến để chị em tham khảo, không thay cho tư vấn của bác sĩ. Muốn tự soi thì dùng <a href="https://soi.bepcoky.com/">ứng dụng Soi cùng Cô Kỹ</a>; thấy tin nào cần em soi kỹ, gửi em ở phiếu dưới, câu hay em làm hồ sơ cho cả nhà cùng đọc.</p>
+      <p class="disc">Em tổng hợp từ khuyến cáo y tế, an toàn thực phẩm phổ biến để các bác tham khảo, không thay cho tư vấn của bác sĩ. Muốn tự soi thì dùng <a href="https://soi.bepcoky.com/">ứng dụng Soi cùng Cô Kỹ</a>; thấy tin nào cần em soi kỹ, gửi em ở phiếu dưới, câu hay em làm hồ sơ cho cả nhà cùng đọc.</p>
       <form class="mini" data-kind="Tin cần kiểm chứng" style="margin-top:12px">
         <label>Tin / quảng cáo bạn muốn em soi (dán chữ hoặc link)<textarea name="Nội dung" rows="3"></textarea></label>
         <button class="btn" type="submit">Tạo tin nhắn gửi Zalo</button>
@@ -946,9 +943,9 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
 
     <div class="panel" role="tabpanel" id="cung-mua-chung" aria-labelledby="t-mua-chung" hidden>
       <h3>Mua chung cùng Cô Kỹ</h3>
-      <p>Mua lẻ thì đắt, mua nhiều thì một mình dùng không hết. Em đứng ra gom, chị em góp, đủ số là chốt – giá tốt hơn, hàng em tự xem tận nơi.</p>
+      <p>Mua lẻ thì đắt, mua nhiều thì một mình dùng không hết. Em đứng ra gom, các bác góp, đủ số là chốt – giá tốt hơn, hàng em tự xem tận nơi.</p>
       <div class="deals" id="deals"></div>
-      <p class="draft">Ba kèo trên là ví dụ minh họa, chị Kỹ sẽ mở kèo thật.</p>
+      <p class="draft">Ba kèo trên là ví dụ minh họa – kèo thật em báo qua Zalo.</p>
     </div>
 
     <div class="panel" role="tabpanel" id="cung-do-dung" aria-labelledby="t-do-dung" hidden>
@@ -959,7 +956,7 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
 
     <div class="panel" role="tabpanel" id="cung-gioi-thieu" aria-labelledby="t-gioi-thieu" hidden>
       <h3>Đồ Cô Kỹ muốn giới thiệu</h3>
-      <div class="aff"><b>Em nói trước cho rõ:</b> đây là những món em dùng thấy hay nên giới thiệu. Link trong bài là link tiếp thị liên kết Shopee – chị em mua qua link thì em nhận một khoản hoa hồng nhỏ từ Shopee, giá chị em trả không đổi. Em không nhận tiền để khen; thấy không hợp em sẽ nói thẳng. Hàng do người bán trên Shopee giao và bảo hành, chị em xem kỹ đánh giá trước khi mua nhé.</div>
+      <div class="aff"><b>Em nói trước cho rõ:</b> đây là những món em dùng thấy hay nên giới thiệu. Link trong bài là link tiếp thị liên kết Shopee – các bác mua qua link thì em nhận một khoản hoa hồng nhỏ từ Shopee, giá chị em trả không đổi. Em không nhận tiền để khen; thấy không hợp em sẽ nói thẳng. Hàng do người bán trên Shopee giao và bảo hành, chị em xem kỹ đánh giá trước khi mua nhé.</div>
       <div class="reviews" id="reviews"></div>
       <p class="draft">Các bài hiện có là bài mẫu – chị Kỹ viết lại theo trải nghiệm thật và gắn link Shopee của mình.</p>
     </div>
@@ -968,7 +965,7 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
       <div class="pgrid">
         <div>
           <h3>Hôm nay ăn gì?</h3>
-          <p>Câu hỏi khó nhất của chị em nội trợ! Bấm nút, để nồi cơm nhà em quyết giúp – toàn món nhà em hay nấu.</p>
+          <p>Câu hỏi khó nhất trong ngày! Bấm nút, để nồi cơm quyết giúp – toàn món dễ nấu, ăn là mê.</p>
           <button class="btn" type="button" id="spin">Quay món</button>
         </div>
         <div class="pick" id="pick" aria-live="polite"><span class="hand">Bấm “Quay món” đi các mom…</span></div>
@@ -979,7 +976,7 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
       <div class="pgrid">
         <div>
           <h3>Hỏi Cô Kỹ</h3>
-          <p>Hỏi món, hỏi cách nấu, hỏi chuyện trồng cây, chuyện nhà – em biết gì trả lời nấy, không biết em hỏi giúp. Câu hay em sẽ đưa lên Nhật ký cho cả nhà cùng đọc (giấu tên người hỏi).</p>
+          <p>Hỏi món, hỏi cách nấu, hỏi cách chọn và bảo quản thực phẩm – em biết gì trả lời nấy, không biết em hỏi giúp. Câu hay em sẽ đưa lên Nhật ký cho cả nhà cùng đọc (giấu tên người hỏi).</p>
         </div>
         <form class="mini" data-kind="Hỏi Cô Kỹ">
           <label>Câu hỏi của bạn<textarea name="Câu hỏi" rows="4"></textarea></label>
@@ -993,103 +990,12 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
 
 
 
-<section class="band" id="noi-ngoai">
-  <div class="wrap family">
-    <div>
-      <h2>Hai bên nội ngoại – nơi em lớn lên và nơi em thuộc về</h2>
-      <p class="lead">Bảy năm năm tháng từ ngày Bố đi xa, tháng nào em cũng về một, hai lần. Tháng nào lỡ không về được thì y rằng em lại mơ thấy Bố.</p>
-      <div class="strip">
-        <img src="img/ve-que-3.jpg" alt="Về quê thăm Bố Mẹ" loading="lazy">
-        <img src="img/ve-que-1.jpg" alt="Vườn quê" loading="lazy">
-        <img src="img/ve-que-2.jpg" alt="Cô Kỹ về quê, cầm nón lá giữa vườn" loading="lazy">
-      </div>
-    </div>
-    <div class="letter">
-      <p>Lần này Bố về trong giấc mơ của con, Bố quét dọn sân vườn với dáng vẻ thật khỏe mạnh và nhanh nhẹn. Vẫn dáng người ấy, tác phong ấy, tính cẩn thận sạch sẽ, nghiêm khắc kỷ luật, nề nếp ấy đã tôi luyện con gái út của Bố từ một cô bé nhút nhát, tự ti năm nào trở thành người mạnh mẽ, kiên cường không chịu khuất phục trước mọi bão giông của cuộc đời hôm nay.</p>
-      <p><strong>Bố Mẹ yên tâm nhé! Con sẽ sống thật vui, thật tử tế như những gì Bố Mẹ đã sống và dạy bảo chúng con.</strong></p>
-      <p class="poem">Tháng mười một gió se lòng,<br>Nhớ cha vất vả, tấm lòng bao la.<br>Dù cho cha đã đi xa,<br>Trong con bóng dáng vẫn là núi cao.</p>
-    </div>
-  </div>
-</section>
-
-<section class="band garden" id="vuon">
-  <div class="wrap gwrap">
-    <div>
-      <h2>Nhà &amp; vườn: cây trầu không, lũ chuột và trái tim mềm</h2>
-      <p class="lead">Ông chủ đặt bẫy, dính một em chuột. Con trai quét sân thấy thế liền gọi video cho mẹ…</p>
-      <div class="chat">
-        <p class="kid">Nhưng nó vẫn còn sống mẹ ạ. Nó bị kẹp một bên chân thôi nên vẫn giãy giụa.</p>
-        <p class="me">Ôi thế con tháo kẹp mang ra cuối vườn thả nó ra đi nhé. Tí bố xuống con đừng nói gì với Bố nhé! 🫢</p>
-        <p class="kid">Vâng, nó chạy rồi nhưng chắc đau quá không chạy được nhanh thôi ạ.</p>
-        <p class="n">Nghe khúc này em thấy nhói lòng, cổ họng nghẹn lại, nước mắt lã chã rơi…</p>
-        <p class="me">Mấy hôm sau lũ chuột đào gần bật gốc cây trầu không em quý nhất. Ông chủ bảo mùa đông rồi, mang ít giẻ ra cho nó nằm ấm. Em đi lần mò quần áo cũ thật – rồi mới chững lại hỏi: anh nói thật hay nói đểu đấy? 🤣</p>
-      </div>
-      <p>Giàn trầu không trước nhà là chồng em trồng cho em ngắm mỗi ngày. Nhiều người hỏi mua trước Tết em không bán, ai cần ăn trầu, ngâm chân tay thì em cho. Mồng tơi em trồng từ năm 2019 đến giờ vẫn duy trì, còn kinh nghiệm “xương máu”: mỗi rau xà lách là sâu không ăn 😂</p>
-    </div>
-    <div class="gpics">
-      <img src="img/fb/190426-01.jpg" alt="Chùm cà chua chín đỏ trên sân thượng" loading="lazy">
-      <img src="img/fb/160226-01.jpg" alt="Cây nha đam trổ ngồng hoa" loading="lazy">
-      <img src="img/fb/230226-01.jpg" alt="Luống xà lách và hành trên sân thượng" loading="lazy">
-      <img src="img/vuon-nha.jpg" alt="Góc vườn nhà Cô Kỹ" loading="lazy">
-    </div>
-  </div>
-</section>
-
-<section class="band" id="song-khoe">
-  <div class="wrap health">
-    <img src="img/song-chung-voi-thuoc.jpg" alt="Vỉ thuốc trên tay trong chuyến đi" loading="lazy">
-    <div>
-      <h2>Sống khỏe kiểu em: nhìn ngoài “ương ương” thế thôi chứ trong xanh lắm</h2>
-      <p class="lead">Bác sĩ bảo: nhìn người năng lượng tươi rói thế này mà sao lắm bệnh thế? Em kể thật những gì em trải qua, để chị em nào giống em thì có bạn đồng hành.</p>
-      <div class="cards">
-        <div class="hc"><h3>Hơn chục năm “sống chung với lũ” viêm xoang trán</h3><p>Sáng bước xuống giường là hắt hơi 5–7 cái một lượt. Em sợ bệnh nên chớm gì là đi khám ngay – và em sẽ ghi lại những gì đã thử.</p></div>
-        <div class="hc"><h3>Mất mùi sau Covid</h3><p>Tháng 6 em bị Covid gần 20 ngày, sau đó mất mùi hẳn. Chị em nào từng bị và đã khám ở đâu, kể em nghe với ạ.</p></div>
-        <div class="hc"><h3>Bốc hỏa, tính khí như Trương Phi</h3><p>Đêm bật điều hòa mà vẫn ướt sũng mồ hôi. Có lẽ nào lần này em già thật? Góc này dành cho chị em tuổi “trung niên rực rỡ”.</p></div>
-      </div>
-      <p class="disc">Đây là chuyện cá nhân em chia sẻ, không thay cho lời khuyên của bác sĩ. Có triệu chứng, các mom đi khám sớm nhé.</p>
-    </div>
-  </div>
-</section>
-
-<section class="band travel" id="di-day-di-do">
+<section class="band" id="tet">
   <div class="wrap">
-    <div style="display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap">
-      <div><h2>Đi đây đó – đi để thương nhà hơn</h2><p class="lead" style="margin:0">Có tháng được ông chủ “cắp” đi công tác cùng, có tháng cả nhà rủ nhau đi chơi. Không được ngắm hoa dã quỳ thì ta đi ngắm đồ ăn vậy 😜</p></div>
-      <div class="railnav"><button type="button" id="prev" aria-label="Ảnh trước">‹</button><button type="button" id="next" aria-label="Ảnh sau">›</button></div>
-    </div>
-    <div class="rail" id="rail" tabindex="0" aria-label="Ảnh chuyến đi"></div>
-  </div>
-</section>
-
-<section class="band songs" id="bai-hat">
-  <div class="wrap">
-    <h2>Những bài hát về em</h2>
-    <p class="lead">Ông chủ nhà em mê làm nhạc lắm các bác ạ. Có bài trêu vợ, có bài thương vợ, có bài lấy luôn câu em viết trên Facebook làm lời 😜 Các bác bấm vào ảnh là nghe ngay trên trang.</p>
-    <div class="filters" id="bhNhom" role="group" aria-label="Lọc nhóm bài hát"></div>
-    <div class="sg" id="bhList"></div>
-    <p class="mute-s">Nhạc trên kênh YouTube <b>Nguyen Duc Dung</b>. Video chỉ tải khi bấm vào ảnh.</p>
-  </div>
-</section>
-
-<section class="band" id="triet-ly">
-  <div class="wrap">
-    <h2>Những điều em tin</h2>
-    <div class="quotes">
-      <div class="q"><p>Nhà em ăn như nào em làm cho mọi người y như thế luôn.</p><small>– khẩu hiệu làm hàng</small></div>
-      <div class="q"><p>Một trái tim biết ơn là một trái tim hạnh phúc.</p><small>– 26/06/2026</small></div>
-      <div class="q"><p>Chỉ cần mình làm nghề bằng cái tâm thì món ăn quê sẽ tự tìm được đường đến với những người thương nó.</p><small>– thư cảm ơn khách, Tết Bính Ngọ</small></div>
-      <div class="q"><p>Đừng nghe những gì họ nói, hãy nhìn những gì họ làm và sống.</p><small>– 26/01/2026, ngày luộc 10 kg tôm</small></div>
-      <div class="q"><p>Nơi này luôn là nơi để thở chứ không phải nơi để gồng.</p><small>– về nhà, 25/02/2026</small></div>
-      <div class="q"><p>Trời sinh bản tính dịu hiền, để che bớt vẻ thiếu tiền bên trong 😂</p><small>– thơ tự trào, Tết con Ngựa</small></div>
-      <div class="q"><p>Ăn với cơm thôi cũng phải đẹp.</p><small>– chuyện đĩa trứng rán lá</small></div>
-      <div class="q"><p>Cuộc đời bao khúc bể dâu, tặng nhau chữ Tín bắc cầu Phúc duyên.</p><small>– cách em làm hàng</small></div>
-      <div class="q"><p>Mua về tự nấu thì cả nhà đều được thưởng thức.</p><small>– lý do em mê vào bếp</small></div>
-      <div class="q"><p>Chăm bạn ấy thật tốt để bạn ấy lớn khỏe mạnh, còn lấy vợ cho mẹ có con dâu, bế cháu 😂</p><small>– làm mẹ</small></div>
-    </div>
     <div class="tet">
       <div>
         <h2 style="margin:0 0 6px">Còn bao lâu nữa là giao thừa các bác nhỉ?</h2>
-        <p style="margin:0 0 14px;color:#ffe9e2">Ăn để lấy sức giảm cân đón Tết nào các chị em ơi 😂 Hũ thịt chưng làm quà Tết, đặt sớm để em lên lịch chưng nhé.</p>
+        <p style="margin:0 0 14px;color:#ffe9e2">Ăn để lấy sức giảm cân đón Tết nào các bác ơi 😂 Hũ thịt chưng làm quà Tết, đặt sớm để em lên lịch chưng nhé.</p>
         <a class="btn" style="background:var(--gold);color:#3a2300" href="#dat-hang">Đặt quà Tết sớm</a>
       </div>
       <div class="count" id="count" aria-live="polite"></div>
@@ -1112,8 +1018,8 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
         <button type="button" role="radio" aria-checked="false" data-v="50000">Ly to<br><b>50.000đ</b></button>
       </div>
       <div class="step-app">
-        <p class="step"><b>2</b> Bấm vào app ngân hàng chị em đang dùng</p>
-        <p class="tnote">App tự mở lên – nhiều app điền sẵn luôn số tài khoản, số tiền <b id="teaTien">35.000đ</b> và lời nhắn, chị em chỉ việc xác nhận.</p>
+        <p class="step"><b>2</b> Bấm vào app ngân hàng các bác đang dùng</p>
+        <p class="tnote">App tự mở lên – nhiều app điền sẵn luôn số tài khoản, số tiền <b id="teaTien">35.000đ</b> và lời nhắn, các bác chỉ việc xác nhận.</p>
         <div class="banks" id="teaBanks" aria-label="Chọn app ngân hàng"></div>
         <p class="teaok" id="teaOk" role="status" hidden></p>
       </div>
@@ -1128,7 +1034,7 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
           </div>
         </div>
       </details>
-      <p class="tthanks">Chuyển xong không cần báo em đâu ạ – tên chị em hiện trong sao kê, em ghi sổ hết 📒</p>
+      <p class="tthanks">Chuyển xong không cần báo em đâu ạ – tên các bác hiện trong sao kê, em ghi sổ hết 📒</p>
     </div>
   </div>
 </section>
@@ -1139,10 +1045,10 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
     <div class="hgrid">
       <div>
         <h3>Trang này là gì</h3>
-        <p>Đây là trang của em, Trần Thị Kỹ, một người nội trợ ở Hải Phòng. Em kể chuyện bếp, chuyện nhà, nhận làm vài món nhà làm theo mẻ nhỏ, và cùng chị em học nấu ăn, học tiếng Anh, soi quảng cáo trên mạng. Mọi bài viết là trải nghiệm thật của em, không phải lời khuyên của chuyên gia.</p>
+        <p>Đây là Bếp Cô Kỹ của em, Trần Thị Kỹ. Em nhận làm món nhà làm theo mẻ nhỏ, chia sẻ kiến thức bếp có nguồn rõ ràng, và cùng các bác học nấu ăn, học tiếng Anh, soi quảng cáo trên mạng. Mọi bài viết là trải nghiệm thật của em, không phải lời khuyên của chuyên gia.</p>
         <h3>Dùng trang thế nào</h3>
         <ul class="ticks">
-          <li><b>Căn bếp đầu trang:</b> bấm vào từng đồ vật (hũ thịt chưng, nồi phở, chậu trầu không…), các nhánh liên quan tỏa ra thành vòng tròn quanh đồ vật; nút vàng “Vào góc…” đưa các bác tới phần đó. Bấm ra ngoài hoặc phím Esc để đóng. Trên điện thoại, dùng hàng nút tròn ngay dưới căn bếp.</li>
+          <li><b>Căn bếp đầu trang:</b> bấm vào từng đồ vật (hũ thịt chưng, nồi phở, chồng sách…), các nhánh liên quan tỏa ra thành vòng tròn quanh đồ vật; nút vàng “Vào góc…” đưa các bác tới phần đó. Bấm ra ngoài hoặc phím Esc để đóng. Trên điện thoại, dùng hàng nút tròn ngay dưới căn bếp.</li>
           <li><b>Đặt Bếp Cô Kỹ làm:</b> bấm + ở món muốn đặt rồi bấm “Chọn xong ↓” để xuống ngay phần gửi đơn, điền tên và số điện thoại, bấm “Gửi đơn qua Zalo”. Đơn được sao chép, bạn mở Zalo và dán vào; em gọi lại xác nhận rồi mới làm. Trang không thu tiền.</li>
           <li><b>Nhật ký bếp:</b> lọc theo chủ đề hoặc theo năm, bấm vào bài để đọc hết.</li>
           <li><b>Kênh YouTube:</b> em có kênh <a href="https://www.youtube.com/@bepcoky" target="_blank" rel="noopener">Bếp Cô Kỹ · @bepcoky</a> – Thứ Hai Nấu lành, Thứ Tư Chọn đúng, Thứ Sáu Mâm cơm cả nhà, Chủ nhật Bí mật của… <a href="youtube/">Xem lịch và đăng ký</a>.</li>
@@ -1167,7 +1073,7 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
     </div>
     <div class="legal" id="mien-tru">
       <h3>Miễn trừ trách nhiệm</h3>
-      <p>Nội dung trên Bếp Cô Kỹ là kinh nghiệm nấu ăn và sinh hoạt gia đình, không thay cho tư vấn của bác sĩ hay chuyên gia dinh dưỡng.</p>
+      <p>Nội dung trên Bếp Cô Kỹ là kinh nghiệm nấu ăn và kiến thức bếp, không thay cho tư vấn của bác sĩ hay chuyên gia dinh dưỡng.</p>
       <ul>
         <li><b>Dị ứng:</b> món ăn có thể chứa hoặc lẫn tôm, cua, cá, trứng, sữa, đậu phộng, các loại hạt, đậu nành, lúa mì, vừng (mè). Bạn tự kiểm tra theo tình trạng của mình và người ăn cùng.</li>
         <li><b>An toàn thực phẩm:</b> nấu chín kỹ thịt, cá, trứng; bảo quản lạnh đúng cách; thức ăn để ngoài lâu thì bỏ. Cẩn thận hơn với trẻ nhỏ, phụ nữ mang thai, người cao tuổi, người suy giảm miễn dịch.</li>
@@ -1183,10 +1089,10 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
 
 <footer>
   <div class="wrap">
-    <div><strong style="font:700 24px Oswald">Bếp Cô Kỹ</strong><p>Món nhà làm từ căn bếp nhỏ ở Hải Phòng. Uy tín – Chất lượng – 100% không chất bảo quản.</p></div>
+    <div><strong style="font:700 24px Oswald">Bếp Cô Kỹ</strong><p>Món nhà làm theo mẻ nhỏ. Uy tín – Chất lượng – 100% không chất bảo quản.</p></div>
     <div><strong>Đặt món</strong><p>Zalo: <a href="https://zalo.me/0342668311" target="_blank" rel="noopener">0342.668.311</a><br>Facebook: <a href="https://www.facebook.com/tran.ky.794" target="_blank" rel="noopener">Trần Thị Kỹ</a><br>YouTube: <a class="yt-foot" href="https://www.youtube.com/@bepcoky" target="_blank" rel="noopener"><span class="tri" aria-hidden="true"></span>Bếp Cô Kỹ · @bepcoky</a></p></div>
     <div><strong>Nhận thực đơn mỗi tuần</strong><p>Kết bạn Zalo Bếp Cô Kỹ, nhắn “thực đơn” – em gửi món mới mỗi cuối tuần.</p></div>
-    <div><small><b>Quyền riêng tư:</b> trang không dùng cookie quảng cáo, không lưu thông tin bạn nhập; phiếu đặt món chỉ tạo tin nhắn trên máy bạn. Bộ đếm lượt ghé chỉ dùng một mã ngẫu nhiên do trình duyệt tạo, không lưu IP, tên hay email.<br><a href="#kien-thuc">Kiến thức bếp</a> · <a href="#huong-dan">Hướng dẫn</a> · <a href="#cai-dat">Cài lên điện thoại</a> · <a href="#mien-tru">Miễn trừ trách nhiệm</a><br>© <span id="yr">2026</span> Trần Thị Kỹ · bepcoky.com<br><a href="#moi-tra-sua">Mời Cô Kỹ ly trà sữa</a><br>Chị em xem trang của ông chủ tại <a href="https://hlvsuckhoe.com" target="_blank" rel="noopener">hlvsuckhoe.com</a></small></div>
+    <div><small><b>Quyền riêng tư:</b> trang không dùng cookie quảng cáo, không lưu thông tin bạn nhập; phiếu đặt món chỉ tạo tin nhắn trên máy bạn. Bộ đếm lượt ghé chỉ dùng một mã ngẫu nhiên do trình duyệt tạo, không lưu IP, tên hay email.<br><a href="#kien-thuc">Kiến thức bếp</a> · <a href="#huong-dan">Hướng dẫn</a> · <a href="#cai-dat">Cài lên điện thoại</a> · <a href="#mien-tru">Miễn trừ trách nhiệm</a><br>© <span id="yr">2026</span> Trần Thị Kỹ · bepcoky.com<br><a href="#moi-tra-sua">Mời Cô Kỹ ly trà sữa</a></small></div>
   </div>
 </footer>
 
@@ -1196,12 +1102,11 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
   <div class="b"><p class="when" id="dlgD"></p><h3 id="dlgT"></h3><div class="txt" id="dlgB"></div><div id="dlgL" class="row"></div></div>
 </dialog>
 
-<script src="bai-viet.js?v=20261128a"></script>
+<script src="bai-viet.js?v=20261203b"></script>
 <script src="tu-vung.js"></script>
 <script src="tieng-anh.js"></script>
 <script src="gioi-thieu.js"></script>
 <script src="kien-thuc.js"></script>
-<script src="bai-hat.js"></script>
 <script src="lich.js"></script>
 <script src="loi-chao.js"></script>
 <script src="cau-hinh.js"></script>
@@ -1256,8 +1161,8 @@ const P=[
  {id:'tb',n:'Tôm luộc bóc nõn',u:'kg',d:'Tôm sống dãy đành đạch, qua 4 công đoạn: luộc → bóc → bổ sống lưng lấy chỉ đen và dạ dày tôm → đóng hộp. Nhà mình chỉ việc chế biến.',img:'tom-boc-non.jpg'},
  {id:'xv',n:'Xôi vò',u:'suất',d:'Tơi rời, khô dẻo, vàng màu chanh – lên mâm cúng đẹp mắt. Nhận theo dịp, đặt sớm giúp em.',img:'xoi-vo.jpg'},
  {id:'pt',n:'Pate nhà làm',u:'hộp',d:'Mỗi mẻ ninh nấu gần chục cân – hết là hết, mẻ sau em báo.',img:'pate-2.jpg'},
- {id:'hp',n:'Hành phi',u:'túi',d:'Hành tự phi, thơm nức mũi cả xóm. Ai ăn báo em gom đơn làm mẻ mới.',img:'hanh-phi-2.jpg'},
- {id:'dp',n:'Tinh dầu phở Bò – Gà',u:'chai',d:'Cho chị em bận rộn tự nấu bát phở cuối tuần mà không phải lùng mua gia vị lắt nhắt.',img:'tinh-dau-pho.jpg'}];
+ {id:'hp',n:'Hành phi',u:'túi',d:'Hành tự phi, thơm nức mũi cả khu. Các bác báo trước, em gom đủ đơn là làm mẻ mới.',img:'hanh-phi-2.jpg'},
+ {id:'dp',n:'Tinh dầu phở Bò – Gà',u:'chai',d:'Cho nhà bận rộn tự nấu bát phở cuối tuần mà không phải lùng mua gia vị lắt nhắt.',img:'tinh-dau-pho.jpg'}];
 const q={};P.forEach(p=>q[p.id]=0);
 $('#prods').innerHTML=P.map(p=>`<article class="prod"><img src="img/${p.img}" alt="${p.n}" loading="lazy"><div class="b"><h3>${p.n}</h3><p>${p.d}</p><div class="unit">${p.u} · giá trao đổi khi đặt</div><div class="qty"><button type="button" data-id="${p.id}" data-d="-1" aria-label="Bớt ${p.n}">−</button><output id="q-${p.id}">0</output><button type="button" data-id="${p.id}" data-d="1" aria-label="Thêm ${p.n}">+</button><button type="button" class="done" data-xong="${p.id}" aria-label="Chọn xong ${p.n}, chuyển xuống phần gửi đơn">Chọn xong ↓</button></div></div></article>`).join('');
 const msg=$('#msg'),of=$('#orderForm');
@@ -1314,7 +1219,7 @@ st.addEventListener('pointerup',()=>drag=null);st.addEventListener('pointercance
 
 
 /* ===== dải ảnh thật chạy dưới căn bếp ===== */
-{const R=[['fb/030426-01.jpg','Kim chi đóng túi lên đường','kim chi'],['fb/050226-01.jpg','Nem tôm hình cành đào','cành đào'],['fb/280126-01.jpg','Tháp hũ thịt chưng','thịt chưng'],['fb/260126-02.jpg','10 kg tôm, 4 công đoạn','4 khâu'],['fb/250226a-01.jpg','Áo dài vẫn bật nhảy','áo dài'],['fb/050226a-01.jpg','Nhân chả nem','chả nem'],['fb/190426-01.jpg','Cà chua sân thượng','thu hoạch'],['fb/110226b-03.jpg','Hộp nem đủ 1,1 kg','1.1kg'],['fb/090326-02.jpg','Ăn kem giữa biển rét','ăn kem'],['fb/170126-04.jpg','Chè nha đam bếp trưởng nấu','nha đam'],['fb/230426-01.jpg','Cơm nắm phô mai','cơm nắm'],['fb/100326-01.jpg','Hậu 8/3 tung chưởng','tung chưởng'],['fb/160526-01.jpg','Thiếu mỗi chữ U','chữ U'],['fb/230326a-01.jpg','Làm gì bán là ăn cái đó','bán là ăn'],['fb/110326-01.jpg','Kuala Lumpur, 1,49 m','1.49m'],['fb/290426-1-03.jpg','Nha đam trong veo','sữa chua nha đam']];
+{const R=[['fb/030426-01.jpg','Kim chi đóng túi lên đường','kim chi'],['fb/050226-01.jpg','Nem tôm hình cành đào','cành đào'],['fb/280126-01.jpg','Tháp hũ thịt chưng','thịt chưng'],['fb/260126-02.jpg','10 kg tôm, 4 công đoạn','4 khâu'],['fb/050226a-01.jpg','Nhân chả nem','chả nem'],['fb/110226b-03.jpg','Hộp nem đủ 1,1 kg','1.1kg'],['fb/230426-01.jpg','Cơm nắm phô mai','cơm nắm'],['fb/160526-01.jpg','Thiếu mỗi chữ U','chữ U'],['fb/230326a-01.jpg','Làm gì bán là ăn cái đó','bán là ăn'],['fb/290426-1-03.jpg','Sữa chua nha đam','sữa chua nha đam']];
  const rot=[-2,1.5,-1,2,-1.5,1,-2.2,1.8];
  const one=R.map((r,i)=>`<a href="#nhat-ky" data-q="${r[2]}" style="--r:${rot[i%8]}deg"><img src="img/${r[0]}" alt="${r[1]}" loading="lazy"><span>${r[1]}</span></a>`).join('');
  const tr=document.getElementById('reel');tr.innerHTML=one+one.replace(/<a /g,'<a tabindex="-1" aria-hidden="true" ');
@@ -1323,10 +1228,10 @@ st.addEventListener('pointerup',()=>drag=null);st.addEventListener('pointercance
 const cmp=$('#cmp');cmp.querySelector('input').addEventListener('input',e=>cmp.style.setProperty('--p',e.target.value+'%'));
 
 /* ===== nhật ký (đọc từ bai-viet.js) ===== */
-const MUC={bep:'Chuyện bếp',ban:'Bếp bán',nha:'Chuyện nhà',noingoai:'Nội ngoại',vuon:'Nhà & vườn',khoe:'Sống khỏe',di:'Đi đây đó'};
+const MUC={bep:'Chuyện bếp',ban:'Bếp bán'};
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const raw=Array.isArray(window.BAI_VIET)?window.BAI_VIET:[];
-const D=raw.map((p,i)=>({c:p.muc||'nha',t:p.tieuDe||'',img:p.anh||[],x:p.noiDung||'',d:/^\d{4}-\d{2}-\d{2}$/.test(p.ngay||'')?p.ngay:'',src:p.nguon||'',loa:p.loa||'',loaDen:p.loaDen||'',lk:p.link&&p.link.href?p.link:null,i}))
+const D=raw.filter(p=>p.muc==='bep'||p.muc==='ban').map((p,i)=>({c:p.muc,t:p.tieuDe||'',img:p.anh||[],x:p.noiDung||'',d:/^\d{4}-\d{2}-\d{2}$/.test(p.ngay||'')?p.ngay:'',src:p.nguon||'',loa:p.loa||'',loaDen:p.loaDen||'',lk:p.link&&p.link.href?p.link:null,i}))
  .sort((a,b)=>a.d&&b.d?b.d.localeCompare(a.d):a.d?-1:b.d?1:a.i-b.i);
 const fmt=d=>d?d.split('-').reverse().join('/'):'';
 /* mã bài để mở thẳng: bepcoky.com/#bai=261126 (lấy theo tên ảnh, không có ảnh thì theo ngày) */
@@ -1334,7 +1239,7 @@ const fmt=d=>d?d.split('-').reverse().join('/'):'';
 window.CK_BAI=D;
 const when=p=>[p.src?'Đăng trên '+p.src:'',fmt(p.d)].filter(Boolean).join(' · ');
 const years=[...new Set(D.filter(p=>p.d).map(p=>p.d.slice(0,4)))].sort().reverse();
-if(years.length)$('#diaryLead').textContent=`${D.length} bài viết, từ năm ${years[years.length-1]} đến nay – chuyện thật, ảnh thật từ Facebook của em. Bấm vào để đọc hết.`;
+if(years.length)$('#diaryLead').textContent=`${D.length} bài viết, từ năm ${years[years.length-1]} đến nay – chuyện bếp, mẻ hàng, ảnh thật từ Facebook của em. Bấm vào để đọc hết.`;
 const cats=['all',...Object.keys(MUC).filter(k=>D.some(p=>p.c===k))];
 let fc='all',fy='all',shown=8;
 $('#filters').innerHTML=cats.map(k=>`<button type="button" data-f="${k}" aria-pressed="${k==='all'}">${k==='all'?'Tất cả':MUC[k]}</button>`).join('');
@@ -1436,17 +1341,10 @@ const DEAL=[['Gạo quê vụ mới','bao 10kg',20,12],['Hành tím quê để p
 $('#deals').innerHTML=DEAL.map(d=>`<div class="deal"><h3>${d[0]}</h3><p>${d[1]} · cần ${d[2]} người</p><div class="meter"><i style="width:${d[3]/d[2]*100}%"></i></div><p><b>${d[3]}/${d[2]}</b> người đã góp</p><a class="btn" href="https://zalo.me/0342668311" target="_blank" rel="noopener">Góp kèo qua Zalo</a></div>`).join('');
 
 /* ===== hôm nay ăn gì ===== */
-const MON=[['Thịt chưng mắm tép','Nồi cơm nóng là đủ, khỏi nghĩ!'],['Thịt + tôm chưng mắm tép','Ăn lấy sức để giảm cân 😜'],['Trứng rán lá','Ăn với cơm thôi cũng phải đẹp.'],['Phở bò nhà nấu','Có tinh dầu phở, cuối tuần nấu cho chồng con.'],['Phở gà nhà nấu','Nhẹ bụng, thơm nhà.'],['Pizza nồi chiên','Mix topping theo khẩu vị nhà mình.'],['Bánh mì pate','Pate nhà làm, phết dày dày.'],['Trứng luộc','Nhớ canh bếp, kẻo thành trứng nướng 🤣'],['Cơm với mắm','Hôm nay thôi nhé, ngày kia phải có thịt!'],['Cháo trắng tí muối','Mai thôi, ngày kia nhất định phải có miếng thịt lợn.']];
+const MON=[['Thịt chưng mắm tép','Nồi cơm nóng là đủ, khỏi nghĩ!'],['Thịt + tôm chưng mắm tép','Ăn lấy sức để giảm cân 😜'],['Trứng rán lá','Ăn với cơm thôi cũng phải đẹp.'],['Phở bò nhà nấu','Có tinh dầu phở, cuối tuần nấu cho cả nhà.'],['Phở gà nhà nấu','Nhẹ bụng, thơm nhà.'],['Pizza nồi chiên','Mix topping theo khẩu vị nhà mình.'],['Bánh mì pate','Pate nhà làm, phết dày dày.'],['Trứng luộc','Nhớ canh bếp, kẻo thành trứng nướng 🤣'],['Cơm với mắm','Hôm nay thôi nhé, ngày kia phải có thịt!'],['Cháo trắng tí muối','Mai thôi, ngày kia nhất định phải có miếng thịt lợn.']];
 let last=-1;
 $('#spin').addEventListener('click',()=>{let n;do{n=Math.random()*MON.length|0}while(n===last);last=n;const p=$('#pick');p.classList.remove('pop');void p.offsetWidth;p.classList.add('pop');p.innerHTML=`<b>${MON[n][0]}</b><span>${MON[n][1]}</span>`});
 
-/* ===== đi đây đó ===== */
-const TR=[['fb/110326-01.jpg','Kuala Lumpur: trước 1,50 m giờ độc có 1,49 m'],['fb/250226a-02.jpg','Áo dài mà vẫn bật nhảy trên biển'],['fb/090326-01.jpg','Ăn kem giữa biển mùa rét'],['fb/060426-1-01.jpg','Đi chơi phải đội nón nó mới mát'],['fb/300326-01.jpg','Hôm nay anh học toán hình…'],['fb/200326-01.jpg','Quay như chong chóng'],['fb/250226-01.jpg','Tết con Ngựa ở Hải Phòng'],['fb/210626-vung-tau-01.jpg','Vũng Tàu – khi ta yêu cuộc sống'],['thuong-hai-dem.jpg','Thượng Hải về đêm – cuộc đời bao khúc bể dâu'],['thuong-hai-ngay.jpg','Tặng nhau chữ Tín bắc cầu Phúc duyên'],['di-choi-vom-cay.jpg','3 năm sau 🗓⏳👣'],['sap-tet.jpg','Sắp Tết rồi các bác ơi'],['ve-que-2.jpg','Về quê 24/11']];
-const rail=$('#rail');
-rail.innerHTML=TR.map((t,i)=>`<figure class="pol" style="--r:${[-2.5,1.8,-1.2,2.4,-2,1.4,-1.6][i%7]}deg"><img src="img/${t[0]}" alt="${t[1]}" loading="lazy"><figcaption>${t[1]}</figcaption></figure>`).join('');
-const step=d=>rail.scrollBy({left:d*rail.querySelector('.pol').offsetWidth*1.05,behavior:'smooth'});
-$('#prev').addEventListener('click',()=>step(-1));$('#next').addEventListener('click',()=>step(1));
-rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
 
 /* ===== đếm ngược giao thừa ===== */
 const TET=['2027-02-06T00:00:00+07:00','2028-01-26T00:00:00+07:00','2029-02-13T00:00:00+07:00','2030-02-03T00:00:00+07:00'].map(d=>new Date(d));
@@ -1457,15 +1355,6 @@ tickT();setInterval(tickT,30000);
 $('#yr').textContent=new Date().getFullYear();
 
 
-/* ===== bài hát về em ===== */
-{const BH=window.BAI_HAT||[],NH=window.BAI_HAT_NHOM||[],box=$('#bhList'),fb=$('#bhNhom');let cur='all';
- const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
- const ve=()=>{box.innerHTML=BH.filter(x=>cur==='all'||x.n===cur).map(x=>`<article class="song" id="bh-${x.id}"><button class="sv" type="button" data-id="${x.id}" aria-label="Phát bài ${esc(x.t)}"><img src="https://i.ytimg.com/vi/${x.id}/hqdefault.jpg" alt="" loading="lazy"><span class="pl" aria-hidden="true">▶</span></button><div class="b"><h3>${esc(x.t)}</h3>${x.g?`<p>${esc(x.g)}</p>`:''}<a href="https://www.youtube.com/watch?v=${x.id}" target="_blank" rel="noopener">Mở trên YouTube ↗</a></div></article>`).join('')};
- const phat=id=>{const c=document.getElementById('bh-'+id);if(!c)return;const b=c.querySelector('.sv');if(b){const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;f.title=c.querySelector('h3').textContent;f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;b.replaceWith(f)}c.classList.add('on');c.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'})};
- window.phatBaiHat=id=>{if(!BH.some(x=>x.id===id))return;if(!document.getElementById('bh-'+id)){cur='all';fb.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.k==='all'));ve()}phat(id)};
- fb.innerHTML=`<button type="button" data-k="all" aria-pressed="true">Tất cả (${BH.length})</button>`+NH.map(m=>`<button type="button" data-k="${m.k}" aria-pressed="false">${m.ic} ${m.t} (${BH.filter(x=>x.n===m.k).length})</button>`).join('');
- fb.addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(!b)return;cur=b.dataset.k;fb.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));ve()});
- box.addEventListener('click',e=>{const b=e.target.closest('.sv');if(b)phat(b.dataset.id)});ve();}
 /* ===== kiến thức bếp ===== */
 {const KT=window.KIEN_THUC||[],MU=window.KIEN_THUC_MUC||[],box=$('#ktList'),fb=$('#ktMuc');let cur='all';
  const ten=k=>(MU.find(m=>m.k===k)||{}).t||'';
@@ -1495,7 +1384,7 @@ if('serviceWorker' in navigator&&/^https?:/.test(location.protocol)){addEventLis
  addEventListener('appinstalled',()=>{if(b)b.hidden=true;if(ok)ok.hidden=false});}
 </script>
 <script src="tin-moi.js?v=1"></script>
-<script src="menu-do-vat.js?v=3"></script>
+<script src="menu-do-vat.js?v=4"></script>
 <script src="tra-sua.js"></script>
 <script src="giao-dien.js"></script>
 </body>
