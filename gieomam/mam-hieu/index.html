@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Mầm Hiểu – sổ tay hiểu vi chất và sức khoẻ gia đình</title>
-<meta name="description" content="Mầm Hiểu: soi nhãn lọ, xếp lịch uống vi chất, theo dõi xét nghiệm, hồ sơ sức khoẻ, 30 mô phỏng cơ chế, phương trình và bản đồ bệnh. Tổng hợp từ kiến thức kênh Bác sĩ Trần Văn Phúc Official, chỉ để tham khảo.">
+<meta name="description" data-so-mau="Mầm Hiểu: soi nhãn lọ, xếp lịch uống vi chất, theo dõi xét nghiệm, hồ sơ sức khoẻ, {mo_phong} mô phỏng cơ chế, phương trình và bản đồ bệnh. Tổng hợp từ kiến thức kênh Bác sĩ Trần Văn Phúc Official, chỉ để tham khảo." content="Mầm Hiểu: soi nhãn lọ, xếp lịch uống vi chất, theo dõi xét nghiệm, hồ sơ sức khoẻ, 38 mô phỏng cơ chế, phương trình và bản đồ bệnh. Tổng hợp từ kiến thức kênh Bác sĩ Trần Văn Phúc Official, chỉ để tham khảo.">
 <meta name="theme-color" content="#0F8A5F">
 <meta property="og:title" content="Mầm Hiểu – Viên thuốc tốt nhất cho sức khoẻ là hiểu biết">
 <meta property="og:description" content="Một ứng dụng của Gieo Mầm Sức Khỏe. Hiểu và dùng vi chất đúng cách, chỉ để tham khảo, không thay bác sĩ.">
@@ -418,24 +418,38 @@ a.chip{text-decoration:none}
 .lnk.sm,.play.sm{font-size:.82rem}
 @media (max-width:720px){.eqgrid{grid-template-columns:1fr}.eqlist{position:static;flex-direction:row;flex-wrap:wrap;max-height:none}.eqg{width:100%}.eqi{border-color:var(--line)}
 .mxbar{grid-template-columns:100px 1fr 62px}.life:before{left:46px}.life li{grid-template-columns:40px 1fr;gap:12px}.life li:before{left:41px}.life .ly{font-size:.8rem}}
+/* Cẩm nang soi nhãn (Bản 12) */
+.sntoc{gap:6px;margin:8px 0 4px}.sntoc .chip{text-decoration:none}
+.snsteps{padding-left:22px;margin:8px 0}.snsteps li{margin:10px 0}.snsteps li p{margin:4px 0}
+.snsrc{gap:6px;margin:6px 0 2px;flex-wrap:wrap}
+.sntbl td,.sntbl th{vertical-align:top;font-size:14px}.sntbl th.ok{color:var(--g)}.sntbl th.warn{color:var(--o)}.sntbl th.bad{color:var(--r)}
+.snprompt{white-space:pre-wrap;background:var(--chip);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;font-size:14px;margin:6px 0}
+.snlist{margin:6px 0;padding-left:20px}.snlist li{margin:4px 0;font-size:15px}
+.snadd{margin:14px 0 4px;font-size:16px}.snadd.avoid{color:var(--r)}.snadd.warn{color:var(--o)}.snadd.ok{color:var(--g)}
+.sntio2{border-left:4px solid var(--o);margin-top:12px}.sntio2 p{font-size:15px}
+.sntier{display:inline-block;background:var(--g2);color:var(--g);border-radius:999px;padding:3px 10px;font-size:13.5px;font-weight:700}
+.sntag{display:inline-block;border-radius:8px;padding:4px 10px;font-weight:700;font-size:14px;background:var(--g2);color:var(--g)}.sntag.warn{background:var(--y2);color:var(--o)}.sntag.bad{background:var(--r2);color:var(--r)}
+.snbud{display:flex;gap:10px;padding:10px 0;border-bottom:1px dashed var(--line)}.snbud.cur{background:var(--g2);border-radius:10px;padding:10px}.snbud .rn{margin-top:2px}
+#sn-vichat .chips{margin:6px 0 10px}
 </style>
 
 <header class="top"><div class="wrap">
   <div class="brand">
     <svg viewBox="0 0 200 200" aria-hidden="true"><defs><linearGradient id="mhgb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#19A472"/><stop offset="1" stop-color="#0B7550"/></linearGradient></defs><rect width="200" height="200" rx="44" fill="url(#mhgb)"/><path d="M36 108 A66 66 0 0 0 160 150" fill="none" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="5" stroke-linecap="round"/><path d="M100 40 m0 -27 v-9" transform="rotate(-60 100 40)" stroke="#FFD27A" stroke-width="5" stroke-linecap="round"/><path d="M100 40 m0 -27 v-9" transform="rotate(-30 100 40)" stroke="#FFD27A" stroke-width="5" stroke-linecap="round"/><path d="M100 40 m0 -27 v-9" transform="rotate(0 100 40)" stroke="#FFD27A" stroke-width="5" stroke-linecap="round"/><path d="M100 40 m0 -27 v-9" transform="rotate(30 100 40)" stroke="#FFD27A" stroke-width="5" stroke-linecap="round"/><path d="M100 40 m0 -27 v-9" transform="rotate(60 100 40)" stroke="#FFD27A" stroke-width="5" stroke-linecap="round"/><circle cx="100" cy="40" r="16" fill="#FFFFFF"/><path d="M64 32 Q80 62 100 82 Q120 62 136 32" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><path d="M100 82 C100 112 94 138 100 170" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"/><g transform="translate(108 140) rotate(-35)"><rect x="0" y="-9" width="40" height="18" rx="9" fill="#FFFFFF"/><path d="M20 -9 h11 a9 9 0 0 1 0 18 h-11 z" fill="#F2A93B"/></g><path transform="translate(98 160) scale(-1 1) rotate(-18) scale(1.1)" d="M0 0 C6 -14 22 -18 30 -16 C28 -6 18 6 0 0 Z" fill="#8FD9B4"/><path transform="translate(100 97) scale(1.12)" d="M0 16 C-20 2 -16 -14 0 -6 C16 -14 20 2 0 16 Z" fill="#F2A93B" stroke="#FFFFFF" stroke-width="3"/></svg>
-    <div><b>Mầm Hiểu</b><small>Viên thuốc tốt nhất cho sức khoẻ là hiểu biết · một ứng dụng của <a href="https://gieomamsuckhoe.com" target="_blank" rel="noopener" style="color:inherit">Gieo Mầm Sức Khỏe</a> · bản demo</small></div>
+    <div><b>Mầm Hiểu</b><small>Viên thuốc tốt nhất cho sức khoẻ là hiểu biết · một ứng dụng của <a href="https://gieomamsuckhoe.com" target="_blank" rel="noopener" style="color:inherit">Gieo Mầm Sức Khỏe</a> · bản rút gọn</small></div>
   </div>
   <div class="who"><button class="hbtn" data-t="huong-dan" title="Hướng dẫn sử dụng">? Hướng dẫn</button><span id="who">Tôi</span></div>
 </div></header>
 <nav class="tabs" aria-label="Chức năng"><div class="wrap" id="tabs" role="tablist"></div></nav>
 <main class="wrap" id="view"><p class="loading">Đang mở bộ tri thức…</p></main>
 <button id="totop" type="button" aria-label="Về đầu trang" title="Về đầu trang"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 5l-7 7M12 5l7 7M12 5v14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-<footer class="wrap"><p class="disc" id="disc">Mầm Hiểu là ứng dụng do người theo dõi kênh tự biên soạn, tổng hợp từ kiến thức đã phát sóng trên kênh YouTube “Bác sĩ Trần Văn Phúc Official”. Ứng dụng không phải sản phẩm của bác sĩ hay của kênh, không thay việc khám, chẩn đoán hay đơn thuốc. Nhận định đối chiếu y văn là của người biên tập, không phải lời bác sĩ. <a href="#gioi-thieu" data-t="gioi-thieu">Lưu ý và miễn trừ trách nhiệm</a>.</p><p class="disc cfline"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 10h2a2.5 2.5 0 0 1 0 5h-2M8 3c-1 1.5 1 2.5 0 4M12 3c-1 1.5 1 2.5 0 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Thấy Mầm Hiểu có ích cho bạn và gia đình? <a href="#moi-ca-phe" data-t="gioi-thieu" data-scroll="moi-ca-phe">Mời người làm ứng dụng một ly cà phê</a>, chọn mức, bấm ngân hàng là chuyển được ngay. Mỗi ly giúp duy trì máy chủ AI và cập nhật số mới hằng tuần.</span></p><p class="disc copy">Viên thuốc tốt nhất cho sức khoẻ là hiểu biết · © 2026 Nguyễn Đức Dũng · <a href="mailto:nddzungx@gmail.com">nddzungx@gmail.com</a> · <a href="https://gieomamsuckhoe.com" target="_blank" rel="noopener">Gieo Mầm Sức Khỏe</a></p></footer>
+<footer class="wrap"><p class="disc" id="disc">Mầm Hiểu là ứng dụng do người theo dõi kênh tự biên soạn, tổng hợp từ kiến thức đã phát sóng trên kênh YouTube “Bác sĩ Trần Văn Phúc Official”. Ứng dụng không phải sản phẩm của bác sĩ hay của kênh, không thay việc khám, chẩn đoán hay đơn thuốc. Nhận định đối chiếu y văn là của người biên tập, không phải lời bác sĩ. <a href="#gioi-thieu" data-t="gioi-thieu">Lưu ý và miễn trừ trách nhiệm</a>.</p><p class="disc cfline"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 10h2a2.5 2.5 0 0 1 0 5h-2M8 3c-1 1.5 1 2.5 0 4M12 3c-1 1.5 1 2.5 0 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Thấy Mầm Hiểu có ích cho bạn và gia đình? <a href="#moi-ca-phe" data-t="gioi-thieu" data-scroll="moi-ca-phe">Mời người làm ứng dụng một ly cà phê</a>, chọn mức, bấm ngân hàng là chuyển được ngay. Mỗi ly giúp duy trì máy chủ AI và cập nhật số mới hằng tuần.</span></p><p class="disc copy">Viên thuốc tốt nhất cho sức khoẻ là hiểu biết · © 2026 Nguyễn Đức Dũng · <a href="mailto:nddzungx@gmail.com">nddzungx@gmail.com</a> · <a href="https://gieomamsuckhoe.com" target="_blank" rel="noopener">Gieo Mầm Sức Khỏe</a> · <a href="../khan-gia/">Khán giả hỏi – Bác sĩ đáp</a></p></footer>
 <script src="vendor/qrcode.js"></script>
 <script src="vendor/marked.min.js"></script>
 <script src="vendor/purify.min.js"></script>
 <script src="vendor/pdf.min.js"></script>
 <script src="sims.js"></script>
+<script src="sims_tieungoi.js"></script>
 <script src="app.js"></script>
 
 </body>

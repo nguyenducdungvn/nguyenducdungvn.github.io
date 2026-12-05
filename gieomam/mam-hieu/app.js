@@ -1,5 +1,5 @@
 {
-/* ================= Mầm Hiểu – bản demo ================= */
+/* ================= Mầm Hiểu ================= */
 const $ = (s, r = document) => r.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm = s => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
@@ -46,7 +46,7 @@ const GROUPS7 = { 1: 'I Magie', 2: 'II Canxi', 3: 'III D3 (+K2)', 4: 'IV Vitamin
 
 /* ---------- Phụ gia, tá dược ---------- */
 const ADD = [
-  { re: /titanium dioxide|titan dioxide|tio2|e\s?171/i, n: 'Titan dioxit (E171)', lv: 'bad', note: 'Một trong 4 “phản diện” tá dược chương trình nêu (0122). EU cấm làm phụ gia thực phẩm từ 2022 vì không loại trừ được độc tính gen (EFSA 2021).' },
+  { re: /titanium dioxide|titan dioxide|tio2|e\s?171/i, n: 'Titan dioxit (E171)', lv: 'warn', villain: true, note: 'Một trong 4 “phản diện” tá dược chương trình nêu (0122). EU cấm làm phụ gia thực phẩm từ 2022 (EFSA 2021), nhưng vẫn cho phép trong thuốc; Mỹ vẫn cho phép. Có lọ tương đương không TiO₂ thì chọn lọ đó; nếu đây là lọ phù hợp nhất bạn mua được thì vẫn có thể dùng, lợi ích bù vi chất thường lớn hơn (xem Cẩm nang, mục Phụ gia).' },
   { re: /\bbha\b|butylated hydroxyanisole|e\s?320/i, n: 'BHA (E320)', lv: 'bad', note: '“Phản diện” chống oxy hoá tổng hợp (0122); IARC xếp nhóm 2B.' },
   { re: /\bbht\b|butylated hydroxytoluene|e\s?321/i, n: 'BHT (E321)', lv: 'bad', note: '“Phản diện” chống oxy hoá tổng hợp (0122).' },
   { re: /tartrazine|e\s?102|sunset yellow|e\s?110|allura|e\s?129|ponceau|e\s?124|quinoline yellow|e\s?104|carmoisine|e\s?122|fd&c|phẩm màu|artificial colou?r/i, n: 'Phẩm màu tổng hợp', lv: 'bad', note: '“Phản diện” (0122). EU buộc ghi cảnh báo ảnh hưởng hành vi trẻ em với 6 màu nhóm Southampton.' },
@@ -105,7 +105,7 @@ const BUY_TIP = {
   7: 'Omega-3: logo kiểm định tra được, (EPA+DHA) ÷ Total Fat ≥ 0,7, dạng rTG > EE > TG (0122).'
 };
 
-/* ---------- Trạng thái (bản demo lưu trong trình duyệt; bản thật đồng bộ Google Sheet) ---------- */
+/* ---------- Trạng thái (lưu trong trình duyệt; khi kết nối thì đồng bộ Google Sheet) ---------- */
 const KEY = 'hieukhoe.v3';
 const daysAgo = n => { const d = new Date(); d.setDate(d.getDate() - n); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); };
 const seed = () => ({
@@ -228,17 +228,17 @@ const buildSchedule = p => {
 };
 
 /* ---------- Khung tab ---------- */
-const TABS = [['hom-nay', 'Hôm nay'], ['tu', 'Tủ vi chất'], ['soi-nhan', 'Soi nhãn lọ'], ['xet-nghiem', 'Xét nghiệm'], ['hieu-dung', 'Đọc xét nghiệm & hiểu lầm'], ['ho-so', 'Hồ sơ sức khoẻ'], ['thu-vien', 'Thư viện'], ['mo-phong', 'Phòng mô phỏng'], ['chan-dung', 'Chân dung Bs. Phúc'], ['phuong-trinh', 'Phương trình'], ['ban-do', 'Bản đồ bệnh'], ['tra-cuu', 'Tra cứu & nghe lại'], ['lich', 'Lịch & thói quen'], ['ket-noi', 'Kết nối & cài đặt'], ['huong-dan', 'Hướng dẫn sử dụng'], ['gioi-thieu', 'Giới thiệu & mời cà phê']];
-let tab = (location.hash || '').slice(1); if (!TABS.find(t => t[0] === tab)) tab = 'hom-nay';
+const TABS = [['hom-nay', 'Hôm nay'], ['tu', 'Tủ vi chất'], ['soi-nhan', 'Soi nhãn lọ'], ['xet-nghiem', 'Xét nghiệm'], ['hieu-dung', 'Đọc xét nghiệm & hiểu lầm'], ['ho-so', 'Hồ sơ sức khoẻ'], ['thu-vien', 'Thư viện'], ['mo-phong', 'Phòng mô phỏng'], ['chan-dung', 'Chân dung Bs. Phúc'], ['giao-duc', 'Giáo dục'], ['phuong-trinh', 'Phương trình'], ['ban-do', 'Bản đồ bệnh'], ['tra-cuu', 'Tra cứu & nghe lại'], ['lich', 'Lịch & thói quen'], ['ket-noi', 'Kết nối & cài đặt'], ['huong-dan', 'Hướng dẫn sử dụng'], ['gioi-thieu', 'Giới thiệu & mời cà phê']];
+let tab = (location.hash || '').slice(1); if (tab.startsWith('mo-phong/')) { window.__simDeep = decodeURIComponent(tab.slice(9)); tab = 'mo-phong'; } if (!TABS.find(t => t[0] === tab)) tab = 'hom-nay';
 const renderTabs = () => { $('#tabs').innerHTML = TABS.filter(([k]) => !(window.MH_PUBLIC && k === 'thu-vien')).map(([k, n]) => `<button role="tab" data-t="${k}" aria-selected="${k === tab}">${n}</button>`).join(''); };
 const renderPeople = () => { $('#who').textContent = ME().name + (relatives().length ? ' · nhắc ' + relatives().length + ' người thân' : ''); };
 const go = t => { tab = t; try { history.replaceState(null, '', '#' + t); } catch (e) {} renderTabs(); render(); window.scrollTo(0, 0); };
 document.addEventListener('click', e => { const b = e.target.closest('[data-t]'); if (b) go(b.dataset.t); const h = e.target.closest('[data-hdx]'); if (h) { hdView.mode = h.dataset.hdx === 'pyc' ? 'pyc' : 'xn'; go('hieu-dung'); } });
-window.addEventListener('hashchange', () => { const t = location.hash.slice(1); if (TABS.find(x => x[0] === t) && t !== tab) go(t); });
+window.addEventListener('hashchange', () => { const t = location.hash.slice(1); if (t.startsWith('mo-phong/')) { openSim(decodeURIComponent(t.slice(9))); return; } if (TABS.find(x => x[0] === t) && t !== tab) go(t); });
 
 let sample = null, downloads = null;
 let simCleanup = null;
-const render = () => { const v = $('#view'); if (!KB) return; if (simCleanup) { try { simCleanup(); } catch (e) {} simCleanup = null; } ({ 'hom-nay': vToday, 'soi-nhan': vLabel, 'tu': vCabinet, 'xet-nghiem': vLabs, 'lich': vSchedule, 'ho-so': vProfile, 'tra-cuu': vSearch, 'thu-vien': vLibrary, 'mo-phong': vSim, 'ket-noi': vSettings, 'gioi-thieu': vAbout, 'hieu-dung': vHieuDung, 'huong-dan': vGuide, 'chan-dung': vPortrait, 'phuong-trinh': vEquations, 'ban-do': vMatrix })[tab](v); };
+const render = () => { const v = $('#view'); if (!KB) return; if (simCleanup) { try { simCleanup(); } catch (e) {} simCleanup = null; } ({ 'hom-nay': vToday, 'soi-nhan': vLabel, 'tu': vCabinet, 'xet-nghiem': vLabs, 'lich': vSchedule, 'ho-so': vProfile, 'tra-cuu': vSearch, 'thu-vien': vLibrary, 'mo-phong': vSim, 'ket-noi': vSettings, 'gioi-thieu': vAbout, 'hieu-dung': vHieuDung, 'huong-dan': vGuide, 'chan-dung': vPortrait, 'giao-duc': vEducation, 'phuong-trinh': vEquations, 'ban-do': vMatrix })[tab](v); };
 
 /* ================= HÔM NAY ================= */
 const vToday = v => {
@@ -379,13 +379,14 @@ const evalBottle = b => {
   add(badF.length ? 'bad' : midF.length > fr.length / 2 ? 'warn' : 'ok', 'Dạng hoạt động / đồng phân phù hợp', fr.map(x => NUT[x.i.k].n + ': ' + x.msg).join(' · ') || '—');
   const adds = ADD.filter(a => a.re.test(b.other + ' ' + b.name));
   const villains = adds.filter(a => a.lv === 'bad');
-  add(villains.length ? 'bad' : adds.some(a => a.lv === 'warn') ? 'warn' : 'ok', 'Tá dược sạch (không có 4 “phản diện”)', villains.length ? 'Có: ' + villains.map(a => a.n).join(', ') : adds.some(a => a.lv === 'warn') ? 'Không có “phản diện”, có chất nên cân nhắc.' : 'Không thấy titan dioxit, BHA/BHT, phẩm màu, đường hoá học.');
+  const softV = adds.filter(a => a.villain && a.lv === 'warn'), warnA = adds.filter(a => a.lv === 'warn');
+  add(villains.length ? 'bad' : warnA.length ? 'warn' : 'ok', 'Tá dược sạch (không có 4 “phản diện”)', villains.length ? 'Có: ' + villains.map(a => a.n).join(', ') : softV.length ? 'Có ' + softV.map(a => a.n).join(', ') + ': nên cân nhắc, không bắt buộc loại nếu lọ đạt các tiêu chí khác.' : warnA.length ? 'Không có “phản diện”, có chất nên cân nhắc: ' + warnA.map(a => a.n).join(', ') + '.' : 'Không thấy titan dioxit, BHA/BHT, phẩm màu, đường hoá học.');
   const over = b.ing.filter(i => NUT[i.k].ul && unitOk(i) && ulApplies(i) && i.amt > NUT[i.k].ul);
   add(over.length ? 'bad' : 'ok', 'Mỗi khẩu phần không vượt mức trần y văn (UL)', over.length ? over.map(i => NUT[i.k].n + ' ' + i.amt + ' ' + i.unit + ' > UL ' + NUT[i.k].ul + ' ' + NUT[i.k].u).join('; ') : 'Trong mức trần.');
   const fda = /fda approved/i.test(b.claims);
   add(fda ? 'bad' : b.certs ? 'ok' : 'warn', 'Kiểm định độc lập tra được', fda ? '“FDA approved” trên vi chất là dấu hiệu đáng ngờ: FDA không phê duyệt thực phẩm bổ sung.' : b.certs ? 'Có ' + b.certs + ': hãy tra mã trên danh bạ của tổ chức đó.' : 'Không thấy logo USP/NSF/IFOS.');
   const om = b.ing.find(i => i.k === 'omega3');
-  if (om) { const r = om.fat ? (om.epa + om.dha) / om.fat : null; add(r == null ? 'warn' : r >= 0.7 ? 'ok' : 'bad', 'Omega-3: (EPA+DHA) ÷ Total Fat ≥ 0,7', r == null ? 'Thiếu Total Fat để tính.' : 'Tỉ lệ ' + r.toFixed(2).replace('.', ',') + (om.epa >= om.dha ? ' · EPA ≥ DHA' : ' · DHA > EPA') + ' (quy ước của chương trình, 0122).'); }
+  if (om) { const r = om.fat ? (om.epa + om.dha) / om.fat : null; add(r == null ? 'warn' : r >= 0.7 ? 'ok' : r >= 0.3 ? 'warn' : 'bad', 'Omega-3: (EPA+DHA) ÷ tổng, mục tiêu ≥ 0,7', r == null ? 'Thiếu Total Fat / Total Fish Oil để tính. Dùng máy tính omega-3 trong Cẩm nang bên dưới.' : 'Tỉ lệ ' + r.toFixed(2).replace('.', ',') + (r >= 0.7 ? ' (đạt mục tiêu)' : r >= 0.3 ? ' (trên mức tối thiểu 0,3, chưa tới 0,7)' : ' (dưới 0,3)') + (om.epa >= om.dha ? ' · EPA ≥ DHA' : ' · DHA > EPA') + '. Quy ước của chương trình (0091, 0141).'); }
   if (b.ing.some(i => ['d3', 'omega3', 'e', 'a', 'coq10', 'k2'].includes(i.k))) add(b.clear ? 'bad' : 'ok', 'Bao bì chắn sáng', b.clear ? 'Lọ trong suốt: chương trình dặn không mua lọ trong suốt cho D3, dầu.' : 'Không phải lọ trong suốt.');
   const pass = C.filter(c => c.ok === 'ok').length;
   return { C, pass, total: C.length, adds, fr };
@@ -403,7 +404,7 @@ let draft = null;
 const vLabel = v => {
   v.innerHTML = `
   <h1>Soi nhãn lọ vi chất</h1>
-  <p class="lede">Dán chữ trên mặt sau của lọ (bảng Supplement Facts và Other ingredients), hoặc chụp ảnh nhãn để AI đọc. Ứng dụng chấm theo 7 điểm soi nhãn của chương trình (0122, 0141), dò phụ gia nên cân nhắc và so với mức trần y văn.</p>
+  <p class="lede">Dán chữ trên mặt sau của lọ (bảng Supplement Facts và Other ingredients), hoặc chụp ảnh nhãn để AI đọc. Ứng dụng chấm theo 7 điểm soi nhãn của chương trình (0122, 0141), dò phụ gia nên cân nhắc và so với mức trần y văn. Bên dưới là <a href="#cam-nang-soi-nhan" data-snj="sn-buoc">Cẩm nang soi nhãn</a>: các bước kiểm tra, tiêu chí, từng vi chất, phụ gia, máy tính omega-3 và thứ tự mua theo ngân sách.</p>
   <div class="grid2">
    <div class="card">
      <label for="lbtxt">Chữ trên nhãn</label>
@@ -418,7 +419,10 @@ const vLabel = v => {
      <label class="inl"><input type="checkbox" id="lbclear"> Lọ trong suốt (không chắn sáng)</label>
    </div>
    <div id="lbres"><div class="card plain"><h3>Kết quả sẽ hiện ở đây</h3><p class="note">Bấm “Dùng nhãn mẫu” rồi “Chấm nhãn” để xem ví dụ. Chấm xong có nút đưa lọ vào tủ.</p></div></div>
-  </div>`;
+  </div>
+  <div id="sncn"></div>`;
+  snGuide($('#sncn', v));
+  const lj = $('.lede [data-snj]', v); if (lj) lj.onclick = e => { e.preventDefault(); const d = $('#sn-buoc', v); if (d) d.open = true; const h = $('#cam-nang-soi-nhan', v); if (h) h.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
   $('#lbsample').onclick = () => { $('#lbtxt').value = SAMPLE_LABEL; };
   $('#lbgo').onclick = () => { const t = $('#lbtxt').value.trim(); if (!t) { $('#lbstat').textContent = 'Chưa có chữ trên nhãn.'; return; } draft = parseLabel(t); draft.clear = $('#lbclear').checked; showDraft(); };
   $('#lbimg').onchange = async e => {
@@ -451,6 +455,255 @@ const showDraft = () => {
     <label>Ai bắt đầu dùng lọ này</label>${S.people.map(p => `<label class="inl"><input type="checkbox" data-u="${esc(p.id)}" ${p.id === S.active ? 'checked' : ''}> ${esc(p.name)}</label>`).join('')}
     <div class="row" style="margin-top:10px"><button class="btn" id="dadd">Thêm vào tủ</button></div><p class="note">Số viên mỗi ngày được tính trong Tủ vi chất từ lượng cần mỗi ngày mà người dùng nhập; chưa nhập thì theo khẩu phần trên nhãn.</p></div>`);
   $('#dadd').onclick = () => { draft.name = $('#dname').value; draft.count = +$('#dcount').value || draft.count; document.querySelectorAll('[data-u]').forEach(i => { if (i.checked) { const pp = S.people.find(x => x.id === i.dataset.u); pp.use = pp.use || {}; pp.use[draft.id] = { on: true, start: todayKey() }; } }); S.bottles.push(draft); save(); draft = null; go('tu'); };
+};
+
+/* ================= Bản 12: CẨM NANG SOI NHÃN (05/12/2026) =================
+   Nội dung theo quan điểm Bs. Phúc (0122, 0141, 0139, 0142, 0091, 0093…) kèm mốc phút,
+   có đối chiếu y văn. Chỉ để tham khảo. Ghép vào app.js ngay trước "TỦ VI CHẤT". */
+const SN_CLIP = c => { const x = CLIPS.find(k => k.c === c); if (!x || !/^https:\/\//.test(x.u)) return ''; const t = (x.m || '').split(/\s*[–-]\s*/)[0]; return `<a class="play sm" href="${esc(x.u)}" target="_blank" rel="noopener" title="${esc(x.t)}">▶ Số ${esc(+c.slice(0, 4))}, ${esc(t)}</a>`; };
+const SN_SRC = cs => cs && cs.length ? `<div class="row snsrc">${cs.map(SN_CLIP).join('')}</div>` : '';
+
+/* 1. Quy trình kiểm tra một lọ (9 bước) */
+const SN_STEPS = [
+  ['Mặt trước: tìm đúng chữ pháp lý, bỏ qua số to', 'Mặt trước là “lời tỏ tình” của marketing, mặt sau mới là “lời thú tội”. Hàng Mỹ phải có chữ “Dietary Supplement”, hàng châu Âu “Food Supplement”, hàng Việt Nam “Thực phẩm bảo vệ sức khoẻ”. Không có các chữ này thường là hàng nhỏ lẻ, xách tay, thị trường ngách.', ['0142-TD05', '0122-VC04']],
+  ['Khẩu phần (Serving Size)', 'Mọi con số trong bảng tính cho một khẩu phần, không phải một viên. “144 mg magie” có thể là cho 3 viên, tức 48 mg mỗi viên.', ['0122-TO01', '0141-TD03']],
+  ['Hợp chất hay nguyên tố', 'Số lớn là khối lượng cả hợp chất (muối), số nhỏ là nguyên tố. Lượng cần luôn tính theo nguyên tố: 470 mg magie lactat dihydrat chỉ có khoảng 48 mg magie. Nhãn tốt ghi cả hai; tự kiểm tra con số để đánh giá nhà sản xuất (dùng máy tính nguyên tố bên dưới).', ['0141-TD02', '0118-TD01', '0076-TD01']],
+  ['Tên hoá học chuẩn và dạng hoạt chất', 'Hãng tốt ghi tên theo danh pháp quốc tế, cụ thể từng dạng (methylcobalamin, pyridoxal-5-phosphat, magie bisglycinat…). Chỉ ghi “vitamin B6”, “vitamin B12” là dấu hiệu hàng phổ thông. Ghi lẫn chữ và công thức (“Mg L… · 2H₂O”) là dấu hiệu nhà sản xuất kém.', ['0141-TD06', '0139-TD02']],
+  ['Hàng trộn: hữu cơ “độn” vô cơ', 'Đọc kỹ ngoặc đơn “(from …)”. Magie hữu cơ có lẫn magie oxit, magie sulfat; canxi hữu cơ có lẫn canxi cacbonat, vỏ sò, xương mà không ghi hàm lượng từng loại là hàng trộn: giá cao, ngấm kém.', ['0122-VC09', '0122-VC10']],
+  ['Ô tá dược (Other ingredients)', 'Càng ngắn, càng rõ càng tốt. Dò 4 “phản diện”: titan dioxit (E171), BHA/BHT, phẩm màu, đường hoá học (xem mục Phụ gia). Ô tá dược dài dằng dặc thường là hàng cấp thấp.', ['0122-VC05', '0122-VC06', '0140-TD02']],
+  ['Chất “ẩn” và cộng dồn', 'Vitamin D, kẽm, B6, A thường có mặt ở nhiều lọ cùng lúc (viên tổng hợp, viên D3, viên kẽm). Cộng tổng tất cả các lọ rồi so với mức trần. Tab Tủ vi chất làm việc này tự động.', ['0141-VC06']],
+  ['Kiểm định độc lập tra được', 'Logo USP, NSF, IFOS, Informed Choice… chỉ có giá trị khi tra được đúng tên sản phẩm trên danh bạ của chính tổ chức đó (usp.org, nsf.org, nutrasource.ca cho IFOS). “FDA approved” trên vi chất là dấu hiệu đáng ngờ vì FDA không phê duyệt thực phẩm bổ sung. Ký hiệu ® và ™ chỉ là nhãn hiệu thương mại, không phải dấu chất lượng.', ['0122-VC07', '0141-TD07']],
+  ['Nơi bán, bảo quản, số lô', 'Mua ở nhà thuốc đạt chuẩn hoặc website chính hãng; xem số lô, hạn dùng, tem. Vi chất sợ ánh sáng, ẩm, không khí: không mua lọ trong suốt cho D3 và dầu, không mua hàng bày dưới nắng; viên nén không để tủ lạnh.', ['0122-VC04', '0141-TD08']]
+];
+
+/* 2. Bảng tiêu chí đánh giá */
+const SN_CRIT = [
+  ['Nhãn đủ thông tin', 'Có khẩu phần, hàm lượng từng chất, không “proprietary blend”', 'Thiếu một vài hàm lượng', 'Có “hỗn hợp độc quyền” che hàm lượng'],
+  ['Dạng hoạt chất', 'Dạng hữu cơ, chelate, dạng hoạt động ghi rõ', 'Dạng phổ thông nhưng có bằng chứng (cyanocobalamin, axit folic, canxi cacbonat)', 'Dạng kém cho mục đích bổ sung (magie oxit), hoặc hàng trộn không ghi tỉ lệ'],
+  ['Liều so với mức trần', 'Trong mức trần y văn (UL), kể cả khi cộng các lọ', 'Gần UL, cần theo dõi', 'Vượt UL mà không có bác sĩ theo dõi'],
+  ['Tá dược', 'Ngắn, chỉ tá dược cơ bản', 'Có một chất nên cân nhắc (ví dụ TiO₂ ở lớp bao)', 'Nhiều phẩm màu, đường hoá học, dầu hydro hoá'],
+  ['Kiểm định', 'Logo độc lập tra được trên danh bạ', 'Chỉ có GMP, không có logo độc lập', '“FDA approved”, logo lạ không tra được'],
+  ['Hãng', 'Nhóm một: tự sản xuất, có bằng sáng chế, thử nghiệm lâm sàng', 'Nhóm hai: thuê gia công, nhãn rõ ràng', 'Nhóm ba: chỉ dán nhãn, nhãn mơ hồ'],
+  ['Bao bì, bảo quản', 'Lọ tối, kín, có túi hút ẩm', 'Vỉ nhôm, hộp giấy', 'Lọ trong suốt cho D3, dầu cá; bày dưới nắng']
+];
+
+/* 3. Từng vi chất */
+const SN_NUT = [
+  { k: 'magie', h: 'Magie: “vi chất số một”', tier: 'Nên mua hãng nhóm một (0139)', ul: 'Mức trần 350 mg/ngày từ viên (NIH ODS). Bs. Phúc hay nói 400–600 mg: ý kiến lâm sàng, vượt mức trần cần bác sĩ theo dõi. Người suy thận phải hỏi bác sĩ.',
+    forms: [['Magie lactat dihydrat', 'good', 'Loại nền dùng hằng ngày, giá rẻ; hợp chuột rút, mỏi cơ. 470 mg hợp chất ≈ 48 mg magie.'], ['Magie L-threonat', 'good', 'Cho não, giấc ngủ, tâm trạng, kỳ ôn thi. Hàm lượng nguyên tố thấp (2.000 mg ≈ 144 mg magie).'], ['Magie glycinat / bisglycinat, malat, taurat', 'good', 'Magie hữu cơ, dịu dạ dày; glycinat hay dùng cho ngủ, lo âu.'], ['Magie citrat', 'mid', 'Táo bón, làm sạch ruột; theo chương trình dùng từng đợt, không quá khoảng 6 tuần.'], ['Magie oxit', 'bad', 'Ngấm rất ít, chủ yếu nhuận tràng; không dùng để bổ sung.'], ['Magie sulfat', 'bad', 'Còn kém hơn oxit khi uống; hay bị “độn” trong hàng trộn.']],
+    tips: ['Bs. Phúc khuyên có sẵn 4 loại và đổi chỗ theo mục đích: lactat cho cơ, threonat cho não, citrat cho ruột.', 'Chia liều; một phần uống khoảng 40 phút trước ngủ.', 'Đổi sang magie hữu cơ mà đi ngoài phân xanh, phân sống: thường do nhu động ruột thay đổi, giảm liều rồi tăng dần (0141-HD03).'],
+    yv: 'Dạng hữu cơ nhìn chung hấp thu tốt hơn oxit; bằng chứng riêng cho từng dạng (threonat cho trí nhớ, malat cho mệt mỏi) còn ít.', src: ['0122-VC09', '0141-VC01', '0141-VC02', '0141-TD02'] },
+  { k: 'canxi', h: 'Canxi', tier: 'Nhóm hai chọn kỹ vẫn được; có tiền thì nâng lên nhóm một (0139, 0141)', ul: 'Mức trần 2.000–2.500 mg/ngày mọi nguồn; mỗi lần không quá 500 mg nguyên tố.',
+    forms: [['Canxi hữu cơ, canxi cacbonat vô định hình', 'good', 'Loại dùng thường xuyên theo chương trình.'], ['Canxi citrat (21% nguyên tố)', 'good', 'Uống lúc nào cũng được, không cần axit dạ dày; hợp người sỏi thận, người lớn tuổi, người dùng thuốc giảm axit.'], ['Canxi cacbonat (40% nguyên tố)', 'mid', 'Rẻ, nhiều nguyên tố nhưng cần axit dạ dày: uống cùng bữa. Người đầy hơi, trào ngược, táo bón khi uống thì đổi loại.'], ['Vỏ sò, vỏ hàu, san hô, bột xương', 'mid', 'Bản chất là cacbonat hoặc phosphat; chỉ dùng khi có kiểm định kim loại nặng (chì).']],
+    tips: ['Chia liều nhỏ: 9 giờ sáng, 3 giờ chiều, 9 giờ tối (lịch của chương trình).', 'Canxi hữu cơ có lẫn cacbonat mà không ghi tỉ lệ là hàng trộn.', 'Người cơ địa dị ứng chọn sản phẩm cao cấp, ít tá dược.'],
+    yv: 'Y văn: thời điểm trong ngày không quan trọng bằng chia liều ≤ 500 mg. Lo ngại citrat làm tích nhôm chủ yếu ở người suy thận hoặc uống cùng thuốc dạ dày chứa nhôm.', src: ['0122-VC10', '0141-VC04', '0076-TD01', '0088-VC02'] },
+  { k: 'd3', h: 'Vitamin D3 (+K2)', tier: 'Nhóm hai của nước phát triển là được (0139)', ul: 'Mức trần 4.000 UI/ngày. 1 mcg = 40 UI. Mục tiêu 50–70 ng/mL là quan điểm chương trình; y văn coi 20–30 ng/mL là đủ.',
+    forms: [['Cholecalciferol (D3)', 'good', 'Dạng nên chọn.'], ['Ergocalciferol (D2)', 'mid', 'Kém bền, kém hiệu quả hơn D3.'], ['K2 dạng MK-7 (menaquinone-7)', 'good', 'Thời gian bán huỷ dài; chương trình khuyên mua D3 + K2.'], ['K2 dạng MK-4', 'mid', 'Phải uống nhiều lần trong ngày.']],
+    tips: ['Viên nén bền hơn viên dầu; viên dầu ngấm tốt nhưng dễ hỏng, mua về nên để 2–8 °C (theo bác sĩ).', 'Không mua lọ trong suốt; tránh hàng bày dưới nắng.', 'Cộng cả D “ẩn” trong viên tổng hợp, canxi D3.', 'Người dùng thuốc chống đông warfarin không tự dùng K2.'],
+    yv: 'Endocrine Society 2024: người khoẻ dưới 75 tuổi không cần xét nghiệm D thường quy.', src: ['0141-TD05', '0139-TD04', '0099-VC02'] },
+  { k: 'b', h: 'Vitamin tổng hợp và nhóm B', tier: 'Bắt buộc hãng nhóm một, đọc kỹ dạng (0139, 0141)', ul: 'B6: EFSA 2023 đặt mức trần 12 mg/ngày (Mỹ 100 mg); folic acid 1.000 mcg; niacin 35 mg (nicotinamid khác niacin).',
+    forms: [['B1: thiamin pyrophosphat (TPP), benfotiamin', 'good', 'TPP dùng thường; benfotiamin bác sĩ gợi ý cho người mỡ máu (y văn chủ yếu ở biến chứng thần kinh do đái tháo đường).'], ['B2: riboflavin-5-phosphat (R5P), FAD', 'good', ''], ['B3: nicotinamid', 'good', 'Không gây đỏ bừng như niacin.'], ['B5: D-pantothenat', 'good', 'Dạng nào cũng được, ghi rõ D- tốt hơn.'], ['B6: pyridoxal-5-phosphat (P5P)', 'good', 'Người dùng levodopa phải hỏi bác sĩ thần kinh.'], ['B7: D-biotin', 'good', 'Liều cao làm sai xét nghiệm tuyến giáp, tim: ngưng trước khi lấy máu.'], ['B9: 5-MTHF (L-methylfolat)', 'good', 'Axit folic vẫn có nhiều bằng chứng nhất, vẫn hợp lý.'], ['B12: methylcobalamin, adenosylcobalamin', 'good', 'Cyanocobalamin bền, rẻ, nhiều bằng chứng, vẫn dùng được.']],
+    tips: ['Viên tổng hợp nên đủ 13 vitamin; nếu lượng nhóm B trong viên chưa đủ thì mua thêm nhóm B riêng.', 'Chỉ ghi “vitamin B1, B2…” mà không có tên hoá học là hàng phổ thông.', 'Uống buổi sáng.'],
+    yv: 'Dạng hoạt động là lựa chọn hợp lý, không bắt buộc với người khoẻ.', src: ['0141-TD06', '0117-TD01', '0141-VC05', '0128-VC02'] },
+  { k: 'c', h: 'Vitamin C', tier: 'Nhóm hai được, viên rẻ cũng tốt (0139, 0034)', ul: 'Mức trần 2.000 mg/ngày.',
+    forms: [['L-ascorbic acid', 'good', 'Tự nhiên hay tổng hợp đều là một phân tử.'], ['Muối ascorbat (natri, canxi ascorbat)', 'good', 'Dịu dạ dày hơn.'], ['Viên nhai, viên sủi có đường, đường hoá học', 'mid', 'Đường ẩn; viên sủi nhiều natri.']],
+    tips: ['Lọ 5.000 đồng và hộp 398.000 đồng: hoạt chất như nhau, khác là tá dược và đường (0034).', 'Bs. Phúc muốn nhãn ghi đủ “L-ascorbic acid”; nhãn thiếu chữ L không có nghĩa là hàng giả.'],
+    yv: '', src: ['0034-TD01', '0034-TD02', '0141-TD06'] },
+  { k: 'kem', h: 'Kẽm', tier: 'Nên mua hãng nhóm một (0139)', ul: 'Mức trần 40 mg/ngày; thừa kẽm lâu ngày gây thiếu đồng.',
+    forms: [['Kẽm gluconat, picolinat, bisglycinat, citrat', 'good', 'Kẽm hữu cơ chương trình ưu tiên.'], ['Kẽm oxit, kẽm sulfat', 'mid', 'Vô cơ, rẻ; sulfat dễ cồn cào dạ dày.']],
+    tips: ['Có thể dùng theo đợt; cộng kẽm “ẩn” trong viên tổng hợp.', 'Uống cách canxi, sắt khoảng 2 giờ.'],
+    yv: '', src: ['0141-VC06'] },
+  { k: 'omega3', h: 'Omega-3', tier: 'Bắt buộc nhóm một, logo kiểm định (0139, 0141)', ul: 'Liều cao EPA + DHA (trên khoảng 2–3 g/ngày) chỉ dùng khi bác sĩ chỉ định; người dùng thuốc chống đông hỏi bác sĩ.',
+    forms: [['rTG (re-esterified triglyceride)', 'good', 'Vừa tinh chế vừa chuyển về dạng TG: khó ôi, ngấm tốt. Ưu tiên của chương trình.'], ['EE (ethyl ester)', 'mid', 'Đã tinh chế, khó ôi nhưng ngấm kém hơn; nên uống cùng bữa có chất béo.'], ['TG tự nhiên', 'mid', 'Dễ ngấm nhưng tỉ lệ EPA + DHA thường ≤ 0,3, dễ ôi, nhiều tạp chất.']],
+    tips: ['Bốn bước: hãng nhóm một → logo kiểm định độc lập tra được → tính (EPA + DHA) ÷ tổng → dạng rTG.', 'Mỡ máu, gan, tim: chương trình ưu tiên EPA ≥ DHA.', 'Viên có mùi ôi, tanh mạnh là dầu đã oxy hoá.', 'Dùng máy tính omega-3 bên dưới.'],
+    yv: 'Phép chia cho biết độ cô đặc; hiệu quả còn tuỳ tổng EPA + DHA mỗi ngày. Các ngưỡng 0,3 – 0,5 – 0,7 là quy ước của chương trình. Chuẩn ngành còn xét chỉ số oxy hoá (TOTOX) và kim loại nặng.', src: ['0141-TD07', '0091-TD01', '0142-MH03', '0137-VC02'] },
+  { k: 'nangcap', h: 'Nhóm nâng cấp (chỉ khi nền đã đủ)', tier: 'Sau bảy nhóm cơ bản (0133)', ul: '',
+    forms: [['Sắt bisglycinat', 'good', 'Chỉ bổ sung khi xét nghiệm (ferritin, sắt, CRP) cho thấy thiếu; dễ ngộ độc ở trẻ.'], ['CoQ10: ubiquinone / ubiquinol', 'good', 'Ubiquinone đủ nếu ruột khoẻ; ubiquinol cho người lớn tuổi, ruột kém (đừng “ném tiền qua cửa sổ”).'], ['Creatine monohydrate', 'good', 'Đi cùng tập kháng lực; làm creatinin máu tăng nhẹ.'], ['NAC (N-acetyl-L-cystein)', 'good', 'Tên ghi đủ chữ L, nhóm cao cấp, kiểm định độc lập, lọ tối.'], ['NMN, NR', 'mid', 'Thị trường “ma trận”: khảo sát 14/22 sản phẩm dưới 1% so với nhãn. Không cần thiết khi chưa đủ nền.'], ['Silic, bo', 'mid', 'Silic nguồn tự nhiên, bo hữu cơ; dùng theo nhãn, không hiệu quả thì dừng.']],
+    tips: ['Mỗi lần chỉ thêm một thứ, theo dõi 4–8 tuần (lộ trình 12 tuần của chương trình).'],
+    yv: '', src: ['0105-VC05', '0137-VC03', '0136-VC01', '0140-TD06', '0139-TD06', '0133-VC07'] }
+];
+
+/* 4. Phụ gia, tá dược */
+const SN_ADD = [
+  ['avoid', 'Nên tránh khi có lựa chọn khác', [
+    ['Titan dioxit (TiO₂, E171)', 'Chất làm trắng lớp bao viên canxi, magie. Xem khung cân nhắc bên dưới: không phải lúc nào cũng tránh được.'],
+    ['BHA (E320), BHT (E321)', 'Chất chống oxy hoá tổng hợp, hay gặp ở viên vitamin A, D, dầu. Thay thế tốt hơn: tocopherol hỗn hợp, chiết xuất hương thảo.'],
+    ['Phẩm màu tổng hợp (E102, E110, E129, “FD&C”…)', 'Không có tác dụng gì cho sức khoẻ; EU buộc ghi cảnh báo ảnh hưởng hành vi trẻ em với 6 màu nhóm Southampton.'],
+    ['Đường hoá học (sucralose, aspartame, acesulfame K, saccharin)', 'Bs. Phúc: “không phải tránh quá mức” nhưng là dấu hiệu hàng không cao cấp, hay gặp ở kẹo dẻo cho trẻ.'],
+    ['Dầu hydro hoá', 'Có thể chứa chất béo trans.']]],
+  ['warn', 'Cân nhắc', [
+    ['Đường cồn (sorbitol, maltitol, xylitol…)', 'Vẫn có năng lượng; nhiều dễ đầy hơi, nhuận tràng (0018, 0082).'],
+    ['Đường, siro glucose (viên dẻo gummy)', '“Đường ẩn”: vài viên mỗi ngày cộng dồn đáng kể.'],
+    ['Talc, carrageenan (E407), polysorbate 80', 'Còn tranh luận; ưu tiên sản phẩm không dùng nếu giá tương đương.'],
+    ['Đậu nành, lactose, gluten, gelatin cá', 'Chỉ quan trọng với người dị ứng, ăn chay.']]],
+  ['ok', 'Thường vô hại (tá dược kỹ thuật)', [
+    ['Cellulose vi tinh thể (MCC)', '“Xi măng” kết dính viên canxi, magie.'],
+    ['Magie stearat, silic dioxit', '“Dầu nhớt” chống dính khuôn, giữ đúng hàm lượng.'],
+    ['Croscarmellose natri', '“Kíp nổ” giúp viên rã trong dạ dày.'],
+    ['HPMC (vỏ nang thực vật), gelatin, glycerin, lecithin hướng dương', 'Vỏ nang, chất nhũ hoá thông dụng.'],
+    ['Tocopherol hỗn hợp, chiết xuất hương thảo', 'Chống oxy hoá tự nhiên cho dầu, thay cho BHA/BHT.']]]
+];
+
+/* 5. Thứ tự ưu tiên theo ngân sách */
+const SN_BUDGET = [
+  { n: 0, h: 'Chưa có ngân sách', items: ['Ăn đa dạng: rau lá xanh, đậu, hạt (magie); tôm cua cá nhỏ, rau (canxi); cá béo 2 bữa/tuần (omega-3); trứng, gan (B, kẽm).', 'Nắng sáng ngoài trời (nắng không xuyên kính) cho vitamin D.', 'Ngủ đủ, vận động, bớt đường và rượu: “NMN miễn phí” theo lời bác sĩ.'], why: 'Không có tiền thì điều chỉnh lối sống trước (0139); “hiểu biết trước, sản phẩm sau”.', src: ['0139-TD08'] },
+  { n: 1, h: 'Chỉ mua được MỘT lọ', items: ['Vitamin nhóm B dạng hoạt động (hãng nhóm một).'], why: 'Bác sĩ nói nếu chỉ chọn một sản phẩm thì chọn nhóm B, vì canxi còn vay được từ xương, magie và D còn “lay lắt” từ ăn và nắng (0141).', src: ['0141-VC05'] },
+  { n: 2, h: 'Ngân sách hạn chế: bộ khởi đầu', items: ['Magie (lactat dihydrat làm nền; hãng nhóm một).', 'Canxi (hữu cơ hoặc cacbonat vô định hình; nhóm hai chọn kỹ).', 'Vitamin D3 + K2 (nhóm hai của nước phát triển, viên nén).'], why: '“Tam giác vàng” là gợi ý bắt đầu cho người ít tiền (0141, 0093).', src: ['0141-VC05', '0108-VC01'] },
+  { n: 3, h: 'Mở rộng bước 1', items: ['Vitamin tổng hợp và/hoặc nhóm B riêng dạng hoạt động.'], why: 'Sau tam giác vàng phải là nhóm B (0141).', src: ['0141-VC05'] },
+  { n: 4, h: 'Đủ bảy nhóm nền', items: ['Vitamin C (viên L-ascorbic acid rẻ là đủ).', 'Kẽm hữu cơ (có thể theo đợt).', 'Omega-3 (nhóm một, tỉ lệ ≥ 0,3, mục tiêu 0,7, dạng rTG).'], why: 'Bảy nhóm cơ bản, gom thành 18 sản phẩm (0141).', src: ['0141-MH06', '0141-VC06', '0141-TD07'] },
+  { n: 5, h: 'Có điều kiện: nâng chất lượng', items: ['Đổi sang hàng cao cấp theo thứ tự: omega-3 → magie → nhóm B → kẽm → canxi sau cùng.', 'Magie: có đủ 4 loại để đổi theo mục đích. Canxi: thêm canxi citrat.'], why: 'Thứ tự “nâng cấp” ở số 122: omega-3 trước vì mua sai thì uống mà hiệu quả thấp; canxi nâng sau vì dễ mua, có nguồn ăn và vay được từ xương. Số 139: magie, omega-3, nhóm B, kẽm ưu tiên hàng đầu; canxi, D3, C dùng nhóm hai được.', src: ['0122-VC08', '0139-TD04'] },
+  { n: 6, h: 'Nâng cấp theo nhu cầu riêng', items: ['K2 riêng, CoQ10, creatine, NAC, chất xơ, silic – bo; sắt chỉ khi xét nghiệm thiếu.'], why: 'Chỉ khi nền đã đủ (0133), mỗi lần thêm một thứ.', src: ['0137-VC03', '0136-VC01', '0105-VC05'] }
+];
+
+/* 6. Tỉ lệ nguyên tố gần đúng (% khối lượng) */
+const SN_ELEM = [
+  ['Magie lactat dihydrat', 'Mg', 10.2], ['Magie L-threonat', 'Mg', 7.2], ['Magie bisglycinat', 'Mg', 14.1], ['Magie citrat (trimagie)', 'Mg', 16.2], ['Magie malat', 'Mg', 15.5], ['Magie taurat', 'Mg', 8.9], ['Magie oxit', 'Mg', 60.3], ['Magie clorua hexahydrat', 'Mg', 12.0],
+  ['Canxi cacbonat', 'Ca', 40.0], ['Canxi citrat (tetrahydrat)', 'Ca', 21.1], ['Canxi lactat', 'Ca', 13.0], ['Canxi gluconat', 'Ca', 9.3],
+  ['Kẽm gluconat', 'Zn', 14.3], ['Kẽm picolinat', 'Zn', 20.0], ['Kẽm bisglycinat', 'Zn', 27.0], ['Kẽm citrat', 'Zn', 31.0], ['Kẽm sulfat monohydrat', 'Zn', 36.4], ['Kẽm oxit', 'Zn', 80.3],
+  ['Sắt bisglycinat', 'Fe', 20.0], ['Sắt fumarat', 'Fe', 32.9], ['Sắt sulfat heptahydrat', 'Fe', 20.1], ['Sắt gluconat', 'Fe', 12.0]
+];
+
+const snOmegaTier = r => r >= .9 ? ['ok', 'Rất tốt (≥ 0,9)'] : r >= .7 ? ['ok', 'Tốt: đạt mục tiêu 0,7 của chương trình'] : r >= .6 ? ['warn', 'Khá (0,6): bắt đầu cải thiện nhiều bệnh theo bác sĩ'] : r >= .5 ? ['warn', 'Trung bình (0,5)'] : r >= .3 ? ['warn', 'Tối thiểu (0,3): dầu cá tự nhiên tốt nhất chỉ tới mức này'] : ['bad', 'Dưới 0,3: tạp chất và axit béo không quan trọng còn nhiều; uống thử và theo dõi'];
+const fmtVN = (x, d = 2) => (+x).toFixed(d).replace('.', ',');
+
+const snGuide = box => {
+  const PUB = !!window.MH_PUBLIC;
+  box.innerHTML = `
+  <h2 id="cam-nang-soi-nhan" style="margin-top:28px">Cẩm nang soi nhãn: kiểm tra, tìm hiểu và đánh giá</h2>
+  <p class="note">Tổng hợp theo quan điểm Bs. Trần Văn Phúc trên chương trình (chủ yếu các số 122, 141, 139, 142, 91), có ghi chú đối chiếu y văn. Chỉ để tham khảo, không thay lời khuyên của bác sĩ điều trị; người có bệnh nền, đang dùng thuốc, mang thai hãy hỏi bác sĩ trước khi dùng. Bấm ▶ để nghe đúng đoạn bác sĩ nói.</p>
+  <div class="chips sntoc">${[['sn-buoc', '1. Các bước kiểm tra'], ['sn-tieuchi', '2. Tiêu chí đánh giá'], ['sn-tim', '3. Tìm hiểu về hãng'], ['sn-vichat', '4. Từng vi chất, dạng hoạt chất'], ['sn-phugia', '5. Phụ gia nên tránh'], ['sn-omega', '6. Tính % omega-3'], ['sn-nguyento', '7. Đổi hợp chất ra nguyên tố'], ['sn-ngansach', '8. Ưu tiên theo ngân sách']].map(([id, t]) => `<a class="chip sm" href="#${id}" data-snj="${id}">${t}</a>`).join('')}</div>
+
+  <details id="sn-buoc" open><summary>1. Chín bước kiểm tra một lọ vi chất</summary>
+   <ol class="snsteps">${SN_STEPS.map(([h, d, s]) => `<li><b>${esc(h)}</b><p class="note">${esc(d)}</p>${SN_SRC(s)}</li>`).join('')}</ol>
+  </details>
+
+  <details id="sn-tieuchi"><summary>2. Tiêu chí đánh giá: đạt, cân nhắc, loại</summary>
+   <div class="scroll"><table class="sntbl"><thead><tr><th>Tiêu chí</th><th class="ok">✓ Đạt</th><th class="warn">! Cân nhắc</th><th class="bad">✕ Loại</th></tr></thead><tbody>${SN_CRIT.map(r => `<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td></tr>`).join('')}</tbody></table></div>
+   <p class="note">Cách dùng: một ô “Loại” ở các dòng Nhãn, Liều, Kiểm định là đủ để bỏ qua sản phẩm. Ô “Cân nhắc” thì so với sản phẩm khác cùng giá: lọ đạt nhiều tiêu chí quan trọng hơn vẫn đáng mua. Ô chấm nhãn ở trên chấm tự động các tiêu chí này.</p>
+  </details>
+
+  <details id="sn-tim"><summary>3. Tìm hiểu về hãng: ba nhóm và ba câu hỏi</summary>
+   <div class="grid3 snfam">
+    <div class="card plain"><h3>Nhóm một: cao cấp</h3><p class="note">Tự sản xuất, có trang trại nguyên liệu, bằng sáng chế, thử nghiệm lâm sàng. Bán ở nhà thuốc đạt chuẩn, website chính hãng. Nhãn ghi tên hoá học cụ thể, tá dược rất ngắn.</p></div>
+    <div class="card plain"><h3>Nhóm hai: thương mại</h3><p class="note">Thuê nhà máy bên thứ ba gia công. Bán khắp nơi: siêu thị, sàn thương mại điện tử. Có hàng rẻ mà tốt, nhưng phải có kiến thức mới chọn được.</p></div>
+    <div class="card plain"><h3>Nhóm ba: “logistics”</h3><p class="note">Mua nguyên liệu thô về dán nhãn, hay trộn hàng rẻ, tá dược dài, nhãn chung chung. Trôi nổi ở mọi nơi.</p></div>
+   </div>
+   <p><b>Câu hỏi gửi trí tuệ nhân tạo</b> (theo số 122, đã thêm yêu cầu dẫn nguồn):</p>
+   <pre class="snprompt" id="snprompt">Tôi đang muốn mua sản phẩm vi chất của hãng "TÊN HÃNG". Bạn hãy đóng vai bên kiểm định độc lập thứ ba, cấm quảng cáo, và làm rõ ba nội dung sau, mỗi ý kèm đường link nguồn:
+1. Hãng này tự sản xuất (công ty gốc, nhà máy riêng) hay thuê bên thứ ba sản xuất?
+2. Hãng này có bằng sáng chế, công nghệ độc quyền hay nghiên cứu thử nghiệm lâm sàng trên sản phẩm không?
+3. Sản phẩm thuộc phân khúc nào: đại chúng hay tinh khiết cao cấp? Sản phẩm có tên trong danh bạ của USP, NSF hay IFOS không?
+Nếu không tìm được thông tin, hãy nói rõ là không tìm được, không suy đoán.</pre>
+   <div class="row"><button class="btn sm" id="sncopy">Chép câu hỏi</button><span class="note" id="sncopyst"></span></div>
+   <div class="corr"><b>Đối chiếu:</b> trí tuệ nhân tạo có thể bịa; luôn mở đường link để kiểm. Ký hiệu ® và ™ chỉ là nhãn hiệu, không chứng minh chất lượng (Sổ đính chính 0142, nhóm A). Hãng tốt chưa chắc hợp với bạn: còn tuỳ bệnh nền, thuốc đang dùng. Bs. Phúc: “nhóm một chỉ là điều kiện cần, kiến thức mới là điều kiện đủ”.</div>
+   ${SN_SRC(['0122-VC02', '0122-VC03', '0142-TD04', '0139-TD04', '0141-TD04'])}
+  </details>
+
+  <details id="sn-vichat"><summary>4. Từng vi chất: dạng hoạt chất, ứng dụng, mẹo đọc nhãn</summary>
+   <div class="chips" id="snnutchips">${SN_NUT.map((x, i) => `<button class="chip ${i === 0 ? 'on' : ''}" data-snn="${i}">${esc(x.h.split(':')[0])}</button>`).join('')}</div>
+   <div id="snnut"></div>
+  </details>
+
+  <details id="sn-phugia"><summary>5. Phụ gia, tá dược: nên tránh, cân nhắc, vô hại</summary>
+   ${SN_ADD.map(([lv, h, arr]) => `<h3 class="snadd ${lv}">${esc(h)}</h3><ul class="snlist">${arr.map(([a, b]) => `<li><b>${esc(a)}</b>: ${esc(b)}</li>`).join('')}</ul>`).join('')}
+   <div class="card plain sntio2"><h3>Titan dioxit (E171): biết rủi ro, nhưng không cần cực đoan</h3>
+    <p><b>Vì sao bị cảnh báo:</b> năm 2021 EFSA không còn coi E171 là an toàn khi làm phụ gia thực phẩm, vì chưa loại trừ được nguy cơ độc tính gen; EU cấm trong thực phẩm từ 2022, gồm cả thực phẩm bổ sung bán tại EU. Bs. Phúc xếp nó vào 4 “phản diện” của ô tá dược (0122).</p>
+    <p><b>Mặt bên kia:</b> EU vẫn cho phép TiO₂ trong thuốc vì chưa có chất thay thế tương đương (Uỷ ban châu Âu xác nhận lại năm 2025); Mỹ vẫn cho phép trong thực phẩm ở mức ≤ 1% khối lượng. Lượng trong lớp bao một viên rất nhỏ so với tổng phơi nhiễm từ kẹo, bánh, kem đánh răng.</p>
+    <p><b>Cách quyết định:</b> có hai lọ tương đương thì chọn lọ không có TiO₂. Nhưng nếu lọ phù hợp nhất mà bạn mua được (đúng dạng, đủ hàm lượng, có kiểm định, vừa túi tiền) chỉ có TiO₂ ở lớp bao, vẫn có thể dùng: lợi ích của việc bù thiếu vi chất thường lớn hơn nguy cơ từ lượng phụ gia rất nhỏ này. Thuốc bác sĩ kê có TiO₂ thì không tự ý bỏ thuốc.</p>
+    <p class="note">Nguồn: EFSA Journal 2021;19(5):6585; Quy định (EU) 2022/63; EMA và Uỷ ban châu Âu về TiO₂ trong thuốc (2024–2025); FDA 21 CFR 73.575.</p>
+   </div>
+   ${SN_SRC(['0122-VC05', '0122-VC06', '0140-TD02'])}
+  </details>
+
+  <details id="sn-omega"><summary>6. Tính % tinh khiết omega-3 (EPA + DHA ÷ tổng)</summary>
+   <p class="note">Một nhãn omega-3 đầy đủ có năm con số lồng nhau, từ nhỏ đến lớn: <b>DHA</b> &lt; <b>DHA + EPA</b> &lt; <b>tổng omega-3</b> (Total Omega-3) &lt; <b>tổng dầu cá</b> (Total Fish Oil) &lt; <b>tổng chất béo</b> (Total Fat). Lỗi hay gặp nhất là chia cho tổng omega-3: con số đẹp nhưng sai.</p>
+   <div class="grid2">
+    <div class="card">
+     <div class="f2"><div><label for="om-epa">EPA (mg)</label><input id="om-epa" type="number" inputmode="decimal" placeholder="690"></div><div><label for="om-dha">DHA (mg)</label><input id="om-dha" type="number" inputmode="decimal" placeholder="310"></div></div>
+     <div class="f2"><div><label for="om-o3">Tổng omega-3 (không bắt buộc)</label><input id="om-o3" type="number" inputmode="decimal" placeholder="1055"></div><div><label for="om-fo">Total Fish Oil (mg)</label><input id="om-fo" type="number" inputmode="decimal" placeholder="1250"></div></div>
+     <div class="f2"><div><label for="om-fat">Total Fat</label><input id="om-fat" type="number" inputmode="decimal" placeholder="1.5"></div><div><label for="om-fatu">Đơn vị Total Fat</label><select id="om-fatu"><option value="g">g</option><option value="mg">mg</option></select></div></div>
+     <label for="om-org">Nguồn gốc</label><select id="om-org"><option value="us">Mỹ (Dietary Supplement)</option><option value="eu">Châu Âu (Food Supplement)</option><option value="khac">Khác</option></select>
+     <div class="row" style="margin-top:10px"><button class="btn" id="om-go">Tính</button><button class="btn ghost" id="om-ex">Ví dụ của số 142</button></div>
+    </div>
+    <div id="om-res" class="card plain"><h3>Kết quả</h3><p class="note">Nhập số trên nhãn rồi bấm Tính.</p></div>
+   </div>
+   <ul class="snlist">
+    <li><b>Hàng Mỹ:</b> bắt buộc có Total Fat → công thức “phổ biến” (EPA + DHA) ÷ Total Fat. Nếu nhãn có thêm Total Fish Oil thì dùng công thức “chính xác” (EPA + DHA) ÷ Total Fish Oil.</li>
+    <li><b>Hàng châu Âu:</b> dùng (EPA + DHA) ÷ Total Fish Oil; Total Fat chỉ để tham khảo.</li>
+    <li><b>Total Fat được làm tròn</b> (Mỹ theo bậc 0,5 g; châu Âu một số thập phân) nên phép chia cho Total Fat chỉ là tương đối. Total Fat nhỏ hơn hẳn Total Fish Oil là nhãn có vấn đề.</li>
+    <li><b>Thang của chương trình:</b> ≥ 0,3 tối thiểu · 0,5 · 0,6 cải thiện nhiều bệnh · 0,7 mục tiêu cho người Việt · 0,9 rất tốt.</li>
+   </ul>
+   <div class="corr"><b>Đối chiếu:</b> tỉ lệ cho biết độ cô đặc. Hiệu quả còn phụ thuộc tổng EPA + DHA bạn uống mỗi ngày (số viên × EPA + DHA mỗi viên) và độ tươi của dầu. Các ngưỡng là quy ước riêng của chương trình (Sổ đính chính 0091, nhóm C). Quy định ghi nhãn thực tế mềm hơn lời bác sĩ: Mỹ ghi Total Fat khi có lượng đáng kể, EU không bắt buộc ghi Total Fish Oil (0142, nhóm B).</div>
+   ${SN_SRC(['0091-TD02', '0142-MH02', '0142-MH03', '0142-TD06', '0142-TD03', '0093-TD03'])}
+  </details>
+
+  <details id="sn-nguyento"><summary>7. Đổi hợp chất ra nguyên tố</summary>
+   <p class="note">Dùng khi nhãn chỉ ghi khối lượng hợp chất. Tỉ lệ là gần đúng theo công thức hoá học; nhãn đã ghi nguyên tố thì lấy số trên nhãn.</p>
+   <div class="f2"><div><label for="el-f">Dạng trên nhãn</label><select id="el-f">${SN_ELEM.map((e, i) => `<option value="${i}">${esc(e[0])} (~${fmtVN(e[2], 1)}% ${e[1]})</option>`).join('')}</select></div><div><label for="el-mg">Khối lượng hợp chất mỗi viên (mg)</label><input id="el-mg" type="number" inputmode="decimal" value="470"></div></div>
+   <div class="f2"><div><label for="el-n">Số viên mỗi ngày</label><input id="el-n" type="number" value="1" min="1"></div><div><label>&nbsp;</label><div id="el-res" class="alert g" style="margin:0"></div></div></div>
+   ${SN_SRC(['0141-TO01', '0122-TO01'])}
+  </details>
+
+  <details id="sn-ngansach" open><summary>8. Mua gì trước khi tài chính hạn chế, mở rộng ra sao</summary>
+   <p class="note">Kéo thanh để chọn mức ngân sách; danh sách cộng dồn từ trên xuống (riêng mức 1 là lựa chọn khi chỉ mua được một lọ; từ mức 2 trở đi nhóm B vào ở mức 3). Thứ tự “mua gì trước” (0141) khác với thứ tự “nâng hạng chất lượng” (0122): mức 5 nói về việc đổi sang hàng tốt hơn.</p>
+   <label for="bg-r">Mức ngân sách: <b id="bg-l"></b></label><input type="range" id="bg-r" min="0" max="6" value="2" style="width:100%">
+   <div id="bg-out"></div>
+   <div class="corr"><b>Đối chiếu:</b> người ăn uống đủ chất, khoẻ mạnh có thể không cần bổ sung nhiều. Nên xét nghiệm trước khi bổ sung sắt, vitamin D liều cao. Thứ tự trên là quan điểm của chương trình, không phải khuyến cáo của hội chuyên môn.</div>
+  </details>`;
+
+  // nhảy tới mục
+  box.querySelectorAll('[data-snj]').forEach(a => a.onclick = e => { e.preventDefault(); const d = box.querySelector('#' + a.dataset.snj); if (d) { d.open = true; d.scrollIntoView({ behavior: 'smooth', block: 'start' }); } });
+  // câu hỏi AI
+  $('#sncopy', box).onclick = async () => { try { await navigator.clipboard.writeText($('#snprompt', box).textContent); $('#sncopyst', box).textContent = 'Đã chép. Thay TÊN HÃNG rồi dán vào trợ lý AI.'; } catch (e) { $('#sncopyst', box).textContent = 'Không chép được, hãy bôi đen và chép tay.'; } };
+  // từng vi chất
+  const LV = { good: ['ok', '✓'], mid: ['warn', '!'], bad: ['bad', '✕'] };
+  const showNut = i => {
+    const x = SN_NUT[i];
+    $('#snnut', box).innerHTML = `<div class="card plain"><h3>${esc(x.h)}</h3><p><span class="sntier">Theo Bs. Phúc: ${esc(x.tier.charAt(0).toLowerCase() + x.tier.slice(1))}</span></p>
+      <ul class="crit">${x.forms.map(([f, lv, d]) => `<li><span class="ic ${LV[lv][0]}">${LV[lv][1]}</span><div><b>${esc(f)}</b>${d ? `<br><span class="note">${esc(d)}</span>` : ''}</div></li>`).join('')}</ul>
+      ${x.tips.length ? `<h3 style="margin-top:12px">Mẹo đọc nhãn, cách dùng</h3><ul class="snlist">${x.tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}
+      ${x.ul ? `<p class="note"><b>Mức trần, an toàn:</b> ${esc(x.ul)}</p>` : ''}
+      ${x.yv ? `<div class="corr"><b>Đối chiếu y văn:</b> ${esc(x.yv)}</div>` : ''}
+      ${SN_SRC(x.src)}</div>`;
+    box.querySelectorAll('[data-snn]').forEach(b => b.classList.toggle('on', +b.dataset.snn === i));
+  };
+  box.querySelectorAll('[data-snn]').forEach(b => b.onclick = () => showNut(+b.dataset.snn));
+  showNut(0);
+  // omega-3
+  const num = id => { const v = String($(id, box).value).replace(',', '.').trim(); return v === '' ? null : +v; };
+  const omCalc = () => {
+    const epa = num('#om-epa') || 0, dha = num('#om-dha') || 0, o3 = num('#om-o3'), fo = num('#om-fo'); let fat = num('#om-fat'); const org = $('#om-org', box).value;
+    if (fat != null && $('#om-fatu', box).value === 'g') fat *= 1000;
+    const out = $('#om-res', box), s = epa + dha, warn = [];
+    if (!s) { out.innerHTML = '<h3>Kết quả</h3><p class="note">Cần ít nhất EPA hoặc DHA.</p>'; return; }
+    const rows = [];
+    if (fat) rows.push(['(EPA + DHA) ÷ Total Fat', s / fat, org === 'eu' ? 'tham khảo với hàng châu Âu' : 'công thức phổ biến']);
+    if (fo) rows.push(['(EPA + DHA) ÷ Total Fish Oil', s / fo, 'công thức chính xác']);
+    if (!rows.length) { out.innerHTML = '<h3>Kết quả</h3><p class="note">Nhập Total Fat (hàng Mỹ) hoặc Total Fish Oil (hàng châu Âu) để chia. Không chia cho tổng omega-3.</p>'; return; }
+    const main = rows.find(r => /Fish/.test(r[0])) || rows[0];
+    if (o3 != null && o3 < s) warn.push('Tổng omega-3 nhỏ hơn EPA + DHA: có lẽ đã chép nhầm dòng (như ví dụ bạn K. ở số 142).');
+    if (o3 != null && fo && fo < o3) warn.push('Total Fish Oil nhỏ hơn tổng omega-3: kiểm tra lại nhãn.');
+    if (fat && fo && fat < fo * 0.9) warn.push('Total Fat nhỏ hơn hẳn Total Fish Oil: có thể do làm tròn, nếu chênh nhiều là nhãn có vấn đề.');
+    if (org === 'us' && !fat) warn.push('Hàng Mỹ thường phải ghi Total Fat; thiếu là điểm trừ.');
+    if (org === 'eu' && !fo) warn.push('Hàng châu Âu nên có Total Fish Oil; đang tạm chia cho Total Fat.');
+    if (rows.some(r => r[1] > 1)) warn.push('Tỉ lệ vượt 1: chắc chắn có số nhập sai đơn vị (g và mg).');
+    const [lv, txt] = snOmegaTier(main[1]);
+    const wrong = o3 ? `<p class="note">Nếu chia nhầm cho tổng omega-3 sẽ ra ${fmtVN(s / o3)}: con số “đẹp” nhưng không dùng để đánh giá.</p>` : '';
+    out.innerHTML = `<h3>Kết quả</h3>
+      <p style="font-size:30px;margin:4px 0"><b>${fmtVN(main[1])}</b> <span class="note">(${fmtVN(main[1] * 100, 0)}%)</span></p>
+      <p><span class="sntag ${lv}">${esc(txt)}</span></p>
+      <ul class="snlist">${rows.map(r => `<li>${esc(r[0])} = <b>${fmtVN(r[1])}</b> <span class="note">(${esc(r[2])})</span></li>`).join('')}<li>EPA ${epa >= dha ? '≥' : '<'} DHA${epa >= dha ? ': hợp mục tiêu mỡ máu, gan, tim theo chương trình' : ''}.</li><li>EPA + DHA mỗi khẩu phần: <b>${s.toLocaleString('vi-VN')} mg</b>.</li></ul>
+      ${wrong}${warn.map(w => `<div class="corr hi">${esc(w)}</div>`).join('')}`;
+  };
+  $('#om-go', box).onclick = omCalc;
+  $('#om-ex', box).onclick = () => { $('#om-epa', box).value = 690; $('#om-dha', box).value = 310; $('#om-o3', box).value = 1055; $('#om-fo', box).value = 1250; $('#om-fat', box).value = 1.5; $('#om-fatu', box).value = 'g'; $('#om-org', box).value = 'us'; omCalc(); };
+  // nguyên tố
+  const elCalc = () => { const e = SN_ELEM[+$('#el-f', box).value], mg = num('#el-mg') || 0, n = num('#el-n') || 1, per = mg * e[2] / 100; $('#el-res', box).innerHTML = `≈ <b>${fmtVN(per, 0)} mg ${e[1]}</b> mỗi viên · <b>${fmtVN(per * n, 0)} mg</b>/ngày`; };
+  ['#el-f', '#el-mg', '#el-n'].forEach(id => $(id, box).oninput = elCalc); elCalc();
+  // ngân sách
+  const bg = () => { const lv = +$('#bg-r', box).value; $('#bg-l', box).textContent = SN_BUDGET[lv].h;
+    $('#bg-out', box).innerHTML = SN_BUDGET.filter(b => b.n <= lv && (lv === 1 || b.n !== 1)).map(b => `<div class="snbud ${b.n === lv ? 'cur' : ''}"><span class="rn">${b.n}</span><div><b>${esc(b.h)}</b><ul class="snlist">${b.items.map(t => `<li>${esc(t)}</li>`).join('')}</ul><p class="note">${esc(b.why)}</p>${SN_SRC(b.src)}</div></div>`).join(''); };
+  $('#bg-r', box).oninput = bg; bg();
 };
 
 /* ================= TỦ VI CHẤT ================= */
@@ -687,11 +940,11 @@ const buildToc = () => {
 
 /* ================= PHÒNG MÔ PHỎNG ================= */
 const SIMS = () => window.HK_SIMS || [];
-const SIMSHORT = { capdo: 'Năm cấp độ bệnh', goctudo: 'Ba tuyến chống gốc tự do', pellagra: 'Thiếu B3, pellagra', than: 'Thận giữ nước', vitd: 'Vitamin D', canxi: 'Canxi máu', insulin: 'Đường và insulin', tithe: 'Ti thể', tim: 'Tim, điện tâm đồ', mg: 'Magie, kênh ion', lipo: 'Lipoprotein', sot: 'Cơn sốt', sat: 'Bộ tứ sắt', lectin: 'Lectin trong đậu', uric: 'Axit uric, gút', gl: 'GI và GL', diadem: 'Đĩa đệm', goi: 'Khớp gối', nhiptim: 'Nhịp tim khi tập', cortisol: 'Cortisol 24 giờ', thamchieu: 'Khoảng tham chiếu', phu: 'Albumin và phù', daday: 'pH tiêu hoá', nuoc: 'Hai cốc nước', hap: 'Bình nén khí, huyết áp', domo: 'Mỡ đi đâu', lactose: 'Lactose, lactase', tho: 'Hơi thở, nhân xanh', bacua: 'Ba cửa kẽm, đồng, sắt', trung: 'Trứng mới, trứng cũ' };
+const SIMSHORT = { thalas: 'Di truyền thalassemia', soi: 'Sỏi canxi oxalat', mengan: 'Bốn men gan', b12: 'Bốn khâu B12', mgnt: 'Magie nguyên tố', khungan: 'Đồng hồ khung ăn', capdo: 'Năm cấp độ bệnh', goctudo: 'Ba tuyến chống gốc tự do', pellagra: 'Thiếu B3, pellagra', than: 'Thận giữ nước', vitd: 'Vitamin D', canxi: 'Canxi máu', insulin: 'Đường và insulin', tithe: 'Ti thể', tim: 'Tim, điện tâm đồ', mg: 'Magie, kênh ion', lipo: 'Lipoprotein', sot: 'Cơn sốt', sat: 'Bộ tứ sắt', lectin: 'Lectin trong đậu', uric: 'Axit uric, gút', gl: 'GI và GL', diadem: 'Đĩa đệm', goi: 'Khớp gối', nhiptim: 'Nhịp tim khi tập', cortisol: 'Cortisol 24 giờ', thamchieu: 'Khoảng tham chiếu', phu: 'Albumin và phù', daday: 'pH tiêu hoá', nuoc: 'Hai cốc nước', hap: 'Bình nén khí, huyết áp', domo: 'Mỡ đi đâu', lactose: 'Lactose, lactase', tho: 'Hơi thở, nhân xanh', bacua: 'Ba cửa kẽm, đồng, sắt', trung: 'Trứng mới, trứng cũ' };
 const simFor = code => SIMS().find(s => s.codes.includes(code));
-let simView = { id: null };
+let simView = { id: window.__simDeep || null };
 const openSim = id => { simView.id = id; if (tab !== 'mo-phong') go('mo-phong'); else render(); window.scrollTo(0, 0); };
-const SIMICON = { capdo: 'M8 40h32M12 32h24M16 24h16M20 16h8M24 6v6', goctudo: 'M10 24a3 3 0 1 0 .1 0M18 14a3 3 0 1 0 .1 0M18 34a3 3 0 1 0 .1 0M28 8v32M34 8v32M40 8v32', pellagra: 'M10 14h10v10H10zM28 14h10v10H28zM19 30h10v10H19zM15 24l6 6M33 24l-6 6', trung: 'M24 6c-8 0-14 12-14 22a14 14 0 0 0 28 0C38 18 32 6 24 6M16 30h16', nuoc: 'M10 10h12l-2 28h-8zM28 10h12l-2 28h-8M12 20h8M30 26h8', hap: 'M8 34h8l4-16 6 22 4-14h10M30 12a6 6 0 1 0 0.1 0', domo: 'M24 8a5 5 0 1 0 0.1 0M18 18h12l2 14H16zM34 10c4 0 6-3 6-6M38 16c3 0 5-2 5-4', lactose: 'M16 8h16v6l4 6v20H12V20l4-6zM12 26h24', tho: 'M16 12c-6 4-8 14-6 24h10V14M32 12c6 4 8 14 6 24H28V14M24 6v14', bacua: 'M6 14h36M12 14v6M24 14v6M36 14v6M8 22h32v16H8z', sot: 'M20 8a4 4 0 0 1 8 0v20a8 8 0 1 1-8 0zM24 18v14', sat: 'M8 30h28l4-8H12zM14 30a3 3 0 1 0 0 6a3 3 0 1 0 0-6M32 30a3 3 0 1 0 0 6a3 3 0 1 0 0-6M16 22v-6h8v6', lectin: 'M12 22c0-8 6-12 12-12s12 4 12 12-6 14-12 14-12-6-12-14M20 20c2 2 6 2 8 0', uric: 'M8 34c6-4 10-14 16-14s10 10 16 14M14 14l2 4M24 8v6M34 14l-2 4', gl: 'M6 38c8 0 8-26 16-26s8 26 20 26M6 38h36', diadem: 'M24 6v36M16 12h16M14 20h20M16 28h16M18 36h12', goi: 'M18 6v16l-4 4v16M30 6v16l4 4v16M14 24h20', nhiptim: 'M6 26h8l4-10 6 20 4-12 3 2h11', cortisol: 'M6 34c4-20 8-24 12-24s10 16 24 20M6 38h36', thamchieu: 'M6 36c8 0 10-26 18-26s10 26 18 26M16 36v-8M32 36v-8', phu: 'M6 18h36M6 28h36M14 30v6M24 30v8M34 30v6', daday: 'M16 8c0 8-6 10-6 18a12 12 0 0 0 24 0c0-6-4-6-4-12', than: 'M8 30c0-12 8-20 14-20s8 6 6 12-6 8-6 14 4 10 10 10', vitd: 'M24 6v6M24 36v6M6 24h6M36 24h6M11 11l4 4M33 33l4 4M11 37l4-4M33 15l4-4M24 16a8 8 0 1 0 0 16a8 8 0 1 0 0-16', canxi: 'M12 10c4 0 4 6 8 6h8c4 0 4-6 8-6s4 8 0 10c4 2 4 10 0 10s-4-6-8-6h-8c-4 0-4 6-8 6s-4-8 0-10c-4-2-4-10 0-10', insulin: 'M6 34c6 0 8-20 14-20s8 14 12 14 6-8 10-8', tithe: 'M6 24c0-8 8-14 18-14s18 6 18 14-8 14-18 14S6 32 6 24M12 24c2-4 4 4 6 0s4 4 6 0 4 4 6 0 4 4 6 0', tim: 'M24 40S8 30 8 18a8 8 0 0 1 16-2a8 8 0 0 1 16 2c0 12-16 22-16 22M10 24h8l3-6 4 12 3-6h10', mg: 'M24 8a16 16 0 1 0 0 32a16 16 0 1 0 0-32M24 8v6M40 24h-6M24 40v-6M8 24h6', lipo: 'M14 24a6 6 0 1 0 0.1 0M30 20a9 9 0 1 0 0.1 0M40 34a3 3 0 1 0 0.1 0' };
+const SIMICON = { thalas: 'M14 10a4 4 0 1 0 .1 0M34 10a4 4 0 1 0 .1 0M8 24h32M24 24v8M12 32h24v12H12zM24 32v12', soi: 'M16 6c-8 4-10 20-2 30 6 6 16 4 18-4M30 20l4 4-4 4-4-4z', mengan: 'M10 16l14-8 14 8v16l-14 8-14-8zM24 20a4 4 0 1 0 .1 0M38 18h6M38 30h6', b12: 'M6 24h8M18 24h8M30 24h8M14 20v8M26 20v8M38 20v8M42 24h2', mgnt: 'M10 18h28v12H10zM10 18h8v12M8 38h32M8 38l4-4M40 38l-4-4', khungan: 'M24 6a18 18 0 1 0 .1 0M24 14v10l7 5', capdo: 'M8 40h32M12 32h24M16 24h16M20 16h8M24 6v6', goctudo: 'M10 24a3 3 0 1 0 .1 0M18 14a3 3 0 1 0 .1 0M18 34a3 3 0 1 0 .1 0M28 8v32M34 8v32M40 8v32', pellagra: 'M10 14h10v10H10zM28 14h10v10H28zM19 30h10v10H19zM15 24l6 6M33 24l-6 6', trung: 'M24 6c-8 0-14 12-14 22a14 14 0 0 0 28 0C38 18 32 6 24 6M16 30h16', nuoc: 'M10 10h12l-2 28h-8zM28 10h12l-2 28h-8M12 20h8M30 26h8', hap: 'M8 34h8l4-16 6 22 4-14h10M30 12a6 6 0 1 0 0.1 0', domo: 'M24 8a5 5 0 1 0 0.1 0M18 18h12l2 14H16zM34 10c4 0 6-3 6-6M38 16c3 0 5-2 5-4', lactose: 'M16 8h16v6l4 6v20H12V20l4-6zM12 26h24', tho: 'M16 12c-6 4-8 14-6 24h10V14M32 12c6 4 8 14 6 24H28V14M24 6v14', bacua: 'M6 14h36M12 14v6M24 14v6M36 14v6M8 22h32v16H8z', sot: 'M20 8a4 4 0 0 1 8 0v20a8 8 0 1 1-8 0zM24 18v14', sat: 'M8 30h28l4-8H12zM14 30a3 3 0 1 0 0 6a3 3 0 1 0 0-6M32 30a3 3 0 1 0 0 6a3 3 0 1 0 0-6M16 22v-6h8v6', lectin: 'M12 22c0-8 6-12 12-12s12 4 12 12-6 14-12 14-12-6-12-14M20 20c2 2 6 2 8 0', uric: 'M8 34c6-4 10-14 16-14s10 10 16 14M14 14l2 4M24 8v6M34 14l-2 4', gl: 'M6 38c8 0 8-26 16-26s8 26 20 26M6 38h36', diadem: 'M24 6v36M16 12h16M14 20h20M16 28h16M18 36h12', goi: 'M18 6v16l-4 4v16M30 6v16l4 4v16M14 24h20', nhiptim: 'M6 26h8l4-10 6 20 4-12 3 2h11', cortisol: 'M6 34c4-20 8-24 12-24s10 16 24 20M6 38h36', thamchieu: 'M6 36c8 0 10-26 18-26s10 26 18 26M16 36v-8M32 36v-8', phu: 'M6 18h36M6 28h36M14 30v6M24 30v8M34 30v6', daday: 'M16 8c0 8-6 10-6 18a12 12 0 0 0 24 0c0-6-4-6-4-12', than: 'M8 30c0-12 8-20 14-20s8 6 6 12-6 8-6 14 4 10 10 10', vitd: 'M24 6v6M24 36v6M6 24h6M36 24h6M11 11l4 4M33 33l4 4M11 37l4-4M33 15l4-4M24 16a8 8 0 1 0 0 16a8 8 0 1 0 0-16', canxi: 'M12 10c4 0 4 6 8 6h8c4 0 4-6 8-6s4 8 0 10c4 2 4 10 0 10s-4-6-8-6h-8c-4 0-4 6-8 6s-4-8 0-10c-4-2-4-10 0-10', insulin: 'M6 34c6 0 8-20 14-20s8 14 12 14 6-8 10-8', tithe: 'M6 24c0-8 8-14 18-14s18 6 18 14-8 14-18 14S6 32 6 24M12 24c2-4 4 4 6 0s4 4 6 0 4 4 6 0 4 4 6 0', tim: 'M24 40S8 30 8 18a8 8 0 0 1 16-2a8 8 0 0 1 16 2c0 12-16 22-16 22M10 24h8l3-6 4 12 3-6h10', mg: 'M24 8a16 16 0 1 0 0 32a16 16 0 1 0 0-32M24 8v6M40 24h-6M24 40v-6M8 24h6', lipo: 'M14 24a6 6 0 1 0 0.1 0M30 20a9 9 0 1 0 0.1 0M40 34a3 3 0 1 0 0.1 0' };
 const simIcon = id => `<svg viewBox="0 0 48 48" aria-hidden="true" class="simico"><path d="${SIMICON[id] || ''}" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const vSim = async v => {
   const list = SIMS();
@@ -732,13 +985,13 @@ const toB64 = blob => new Promise(r => { const fr = new FileReader(); fr.onload 
 const driveUpload = async (o, st) => {
   const url = S.settings.sheetUrl; if (!/^https:\/\/script\.google\.com\//.test(url)) { st.textContent = 'Chưa có URL Apps Script trong tab Kết nối, nên tệp mới lưu trên máy này.'; return; }
   try { await fetch(url, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ file: { name: o.date + ' ' + o.type + ' - ' + o.name, type: o.mime, data: await toB64(o.blob) } }) }); o.drive = 'đã gửi'; await idb.put(o); st.textContent = 'Đã gửi ' + o.name + ' lên thư mục “Mầm Hiểu – Hồ sơ” trong Drive của bạn.'; }
-  catch (e) { st.textContent = 'Trang demo trên claude.ai không được gửi tệp ra ngoài; bản độc lập sẽ lưu vào Drive. Tệp đang được giữ trên máy này.'; }
+  catch (e) { st.textContent = 'Chưa gửi được tệp lên Drive; tệp đang được giữ trên máy này.'; }
 };
 const fileVault = async box => {
   let files = []; try { files = await idb.all(); } catch (e) { files = S.filesMeta || []; }
   files.sort((a, b) => b.date.localeCompare(a.date));
   box.innerHTML = `<div class="card"><h3>Kho hồ sơ sức khoẻ</h3>
-   <p class="note">Tải lên phiếu xét nghiệm, phim chụp, đơn thuốc, giấy ra viện… Mỗi tệp lưu vào thư mục “Mầm Hiểu – Hồ sơ” trên Google Drive của chính bạn (bản độc lập); bản demo giữ tạm trên máy này.</p>
+   <p class="note">Tải lên phiếu xét nghiệm, phim chụp, đơn thuốc, giấy ra viện… Mỗi tệp lưu vào thư mục “Mầm Hiểu – Hồ sơ” trên Google Drive của chính bạn ; khi chưa kết nối Drive, tệp được giữ tạm trên máy này.</p>
    <div class="f2"><div><label for="vt">Loại hồ sơ</label><select id="vt">${DOCTYPES.map(t => `<option>${t}</option>`).join('')}</select></div><div><label for="vn">Ghi chú</label><input id="vn" placeholder="Bệnh viện, bác sĩ…"></div></div>
    <label class="drop" for="vf"><b>Chọn hoặc chụp tệp</b><span class="note">Ảnh, PDF; chọn được nhiều tệp</span></label><input type="file" id="vf" multiple accept="image/*,application/pdf" class="hide">
    <p class="note" id="vst"></p>
@@ -885,16 +1138,16 @@ const vProfile = v => {
   <div class="pwho" role="tablist" aria-label="Chọn hồ sơ">${S.people.map((x, i) => `<button class="chip ${x === p ? 'on' : ''}" data-who="${esc(x.id)}" aria-selected="${x === p}">${avatarHTML(x, 26)} ${i ? esc(x.name) : 'Hồ sơ của tôi'}</button>`).join('')}<button class="chip ghost" data-t="ket-noi">+ Thêm người thân</button></div>
   <div class="phead"><button class="avabtn" id="avab" title="Bấm để tải ảnh và cắt khung">${avatarHTML(p, 84)}<span class="avaedit">Đổi ảnh</span></button><input type="file" id="avaf" accept="image/*" class="hide">
    <div><h1 style="margin:0">${mine ? 'Hồ sơ sức khoẻ của tôi' : 'Hồ sơ sức khoẻ của ' + esc(p.name)}</h1><p class="note" style="margin:4px 0 0">${esc(p.name)}${p.birth ? ' · sinh ' + esc(p.birth) : ''}${p.sex ? ' · ' + esc(p.sex) : ''}. Bấm vào ảnh tròn để tải ảnh lên và cắt khung.${(S.avatars || {})[p.id] ? ' <button class="btn ghost sm" id="avax">Bỏ ảnh</button>' : ''}</p></div></div>
-  <p class="lede">Hồ sơ theo đúng các mục mà chuyên mục “Sức khoẻ của bạn” thường đọc: thông tin cá nhân, chỉ số cơ thể, xét nghiệm, bệnh sử, lối sống và câu chuyện. Bản nhận xét đi theo khung của chương trình: chỉ số cơ thể → xét nghiệm → Thân – Tâm – Trí và bảy nhóm vi chất.</p>
-  <div class="alert o"><b>Chỉ để tham khảo.</b> Bản nhận xét do ứng dụng tạo từ bộ tri thức tổng hợp, không phải lời Bs. Phúc, không thay khám bệnh, không chẩn đoán, không kê liều, không khuyên bỏ hay đổi thuốc.</div>
+  <p class="lede">Hồ sơ theo đúng các mục mà chuyên mục “Sức khoẻ của bạn” thường đọc: thông tin cá nhân, chỉ số cơ thể, xét nghiệm, bệnh sử, lối sống và câu chuyện. ${window.MH_PUBLIC ? 'Hồ sơ lưu trên máy của bạn để tự theo dõi và xuất ra khi cần gửi bác sĩ.' : 'Bản nhận xét đi theo khung của chương trình: chỉ số cơ thể → xét nghiệm → Thân – Tâm – Trí và bảy nhóm vi chất.'}</p>
+  <div class="alert o"><b>Chỉ để tham khảo.</b> ${window.MH_PUBLIC ? 'Hồ sơ do bạn tự lập, không thay khám bệnh. Ứng dụng không chẩn đoán, không kê liều, không khuyên bỏ hay đổi thuốc.' : 'Bản nhận xét do ứng dụng tạo từ bộ tri thức tổng hợp, không phải lời Bs. Phúc, không thay khám bệnh, không chẩn đoán, không kê liều, không khuyên bỏ hay đổi thuốc.'}</div>
   <div>
    <form class="card" id="pform">
      <div class="row"><button type="button" class="btn ghost sm" id="pfill">Điền hồ sơ mẫu</button><button type="button" class="btn ghost sm" id="ptpl">Tải hồ sơ mẫu (.csv) để điền</button><label class="btn ghost sm" for="pup" style="margin:0;display:inline-flex;align-items:center">Tải hồ sơ đã điền lên</label><input type="file" id="pup" accept=".csv,.json,text/csv" class="hide"></div>
      <p class="note" id="pst">Hồ sơ của ${esc(p.name)}. Tệp mẫu mở được bằng Excel, Google Sheets: điền cột “gia_tri” rồi tải lên. Xét nghiệm đã lưu ở tab Xét nghiệm được điền sẵn.</p>
      ${PF.map(([sec, fs], si) => si === 1 ? `<details open><summary>${sec}</summary>${bodyFigure(f)}<button type="button" class="btn ghost sm" id="bsave">Lưu số đo hôm nay vào lịch sử</button><span class="note" id="bst"></span></details>` : `<details ${si < 2 ? 'open' : ''}><summary>${sec}</summary><div class="f2">${fs.map(([k, n, t]) => t === 'area' ? `<div style="grid-column:1/-1"><label for="f-${k}">${n}</label><textarea id="f-${k}" name="${k}" style="min-height:70px">${esc(f[k] ?? '')}</textarea></div>` : t.startsWith('sel:') ? `<div><label for="f-${k}">${n}</label><select id="f-${k}" name="${k}">${t.slice(4).split('|').map(o => `<option ${f[k] === o ? 'selected' : ''}>${o}</option>`).join('')}</select></div>` : `<div><label for="f-${k}">${n}</label><input id="f-${k}" name="${k}" type="${t}" step="any" value="${esc(f[k] ?? '')}"></div>`).join('')}</div></details>`).join('')}
-     <div class="row" style="margin-top:12px"><button class="btn" type="submit">Chạy tư vấn thử</button></div>
+     <div class="row" style="margin-top:12px"><button class="btn" type="submit">${window.MH_PUBLIC ? 'Lưu hồ sơ' : 'Chạy tư vấn thử'}</button>${window.MH_PUBLIC ? '<span class="note" id="psaved" style="margin-left:8px"></span>' : ''}</div>
    </form>
-   <div id="rep" style="margin-top:16px">${S.reports[p.id] ? S.reports[p.id] : '<div class="card plain"><h3>Bản nhận xét sẽ hiện ở đây</h3><p class="note">Bấm “Điền hồ sơ mẫu” rồi “Chạy tư vấn thử” để xem ví dụ.</p></div>'}</div>
+   <div id="rep" style="margin-top:16px">${window.MH_PUBLIC ? '' : S.reports[p.id] ? S.reports[p.id] : '<div class="card plain"><h3>Bản nhận xét sẽ hiện ở đây</h3><p class="note">Bấm “Điền hồ sơ mẫu” rồi “Chạy tư vấn thử” để xem ví dụ.</p></div>'}</div>
   </div>
   <div id="statusbox" style="margin-top:20px"></div><div id="exportbox" style="margin-top:20px"></div><div id="vault" style="margin-top:20px"></div>
   <div id="anonbox" style="margin-top:20px"></div>`;
@@ -917,8 +1170,8 @@ const vProfile = v => {
   if (!$('#f-h').value && p.h) $('#f-h').value = p.h;
   if (!$('#f-w').value && p.w) $('#f-w').value = p.w;
   bodyKPI();
-  $('#pform').onsubmit = e => { e.preventDefault(); const fd = new FormData(e.target), o = {}; fd.forEach((val, k) => o[k] = val); S.profiles[p.id] = o; const html = localReport(o, p); S.reports[p.id] = html; save(); $('#rep').innerHTML = html; bindReport(o, p); $('#rep').scrollIntoView({ behavior: 'smooth', block: 'start' }); };
-  if (S.reports[p.id]) bindReport(f, p);
+  $('#pform').onsubmit = e => { e.preventDefault(); const fd = new FormData(e.target), o = {}; fd.forEach((val, k) => o[k] = val); S.profiles[p.id] = o; if (window.MH_PUBLIC) { save(); $('#psaved').textContent = 'Đã lưu hồ sơ trên máy này.'; return; } const html = localReport(o, p); S.reports[p.id] = html; save(); $('#rep').innerHTML = html; bindReport(o, p); $('#rep').scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+  if (S.reports[p.id] && !window.MH_PUBLIC) bindReport(f, p);
 };
 
 const parseCSV = t => { const rows = []; let r = [], f = '', q = false; for (let i = 0; i < t.length; i++) { const c = t[i]; if (q) { if (c === '"' && t[i + 1] === '"') { f += '"'; i++; } else if (c === '"') q = false; else f += c; } else if (c === '"') q = true; else if (c === ',') { r.push(f); f = ''; } else if (c === '\n' || c === '\r') { if (c === '\r' && t[i + 1] === '\n') i++; r.push(f); rows.push(r); r = []; f = ''; } else f += c; } if (f || r.length) { r.push(f); rows.push(r); } return rows; };
@@ -1104,7 +1357,7 @@ const vSettings = v => {
   const st = S.settings;
   v.innerHTML = `
   <h1>Kết nối & cài đặt</h1>
-  <p class="lede">Dữ liệu của mỗi người nằm trên Google Sheet của chính họ. AI dùng API key do chủ ứng dụng cấp hoặc key riêng của người dùng. Bản demo này lưu tạm trong trình duyệt.</p>
+  <p class="lede">Dữ liệu của mỗi người nằm trên Google Sheet của chính họ. AI dùng API key do chủ ứng dụng cấp hoặc key riêng của người dùng. Khi chưa kết nối, mọi thứ lưu trong trình duyệt của máy này.</p>
   <div class="grid2">
    <div>
     <div class="card"><h3>Tôi và người thân cần nhắc</h3><p class="note">Dòng đầu là bạn. Người thân có ứng dụng riêng; ở đây chỉ để nhắc họ uống.</p>
@@ -1114,7 +1367,7 @@ const vSettings = v => {
       <button class="btn ghost sm" id="padd" style="margin-top:8px">+ Thêm người thân cần nhắc</button>
     </div>
     <div class="card" style="margin-top:14px"><h3>Trí tuệ nhân tạo (đọc nhãn, phiếu xét nghiệm, hồ sơ)</h3>
-      <label class="inl"><input type="radio" name="ai" value="claude" ${st.ai !== 'key' ? 'checked' : ''}> Claude trong claude.ai (dùng ngay trong bản demo, không cần key)</label>
+      <label class="inl"><input type="radio" name="ai" value="claude" ${st.ai !== 'key' ? 'checked' : ''}> Claude trong claude.ai (chỉ chạy khi mở Mầm Hiểu bên trong claude.ai, không cần key)</label>
       <label class="inl"><input type="radio" name="ai" value="key" ${st.ai === 'key' ? 'checked' : ''}> API Anthropic (bản độc lập trên web, điện thoại)</label>
       <div id="keybox" ${st.ai === 'key' ? '' : 'hidden'}>
         <div class="chips"><button class="chip ${st.keyMode !== 'own' ? 'on' : ''}" data-km="owner">Dùng key của chủ ứng dụng</button><button class="chip ${st.keyMode === 'own' ? 'on' : ''}" data-km="own">Dùng key riêng của tôi</button></div>
@@ -1169,7 +1422,7 @@ const vSettings = v => {
     const url = $('#sheet').value.trim(); if (!/^https:\/\/script\.google\.com\//.test(url)) { $('#syncst').textContent = 'URL phải bắt đầu bằng https://script.google.com/'; return; }
     $('#syncst').textContent = 'Đang gửi…';
     try { for (const [table, rows] of Object.entries(tables())) await fetch(url, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ table, rows, replace: true }) }); $('#syncst').textContent = 'Đã gửi 6 bảng. Mở Sheet để kiểm tra.'; }
-    catch (e) { $('#syncst').textContent = 'Trang demo trên claude.ai không được gửi dữ liệu ra ngoài, nên chưa đồng bộ được. Bản độc lập sẽ đồng bộ bằng URL này; tạm thời dùng “Xuất CSV”.'; }
+    catch (e) { $('#syncst').textContent = 'Chưa gửi được dữ liệu nên chưa đồng bộ. Kiểm tra lại URL; tạm thời dùng “Xuất CSV”.'; }
   };
   $('#csv').onclick = async () => { const t = tables(); for (const [n, rows] of Object.entries(t)) { if (rows.length) await saveFile('hieukhoe-' + n + '.csv', toCSV(rows), $('#syncst')); } };
   $('#reset').onclick = () => { const b = $('#reset'); if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = 'Bấm lần nữa để xoá hết'; return; } S = seed(); save(); renderPeople(); go('hom-nay'); };
@@ -1231,7 +1484,7 @@ const syncQueue = async st => {
   if (!/^https:\/\/script\.google\.com\//.test(url)) { st && (st.textContent = q.length + ' dòng đang chờ. Dán URL Apps Script ở tab Kết nối để đồng bộ.'); return; }
   const by = {}; q.forEach(x => (by[x.table] = by[x.table] || []).push(x.row));
   try { for (const [table, rows] of Object.entries(by)) await fetch(url, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify({ table, rows }) }); S.sheetQueue = []; save(); st && (st.textContent = 'Đã gửi ' + q.length + ' dòng lên Google Sheet.'); }
-  catch (e) { st && (st.textContent = 'Trang demo trên claude.ai không được gửi dữ liệu ra ngoài; ' + q.length + ' dòng vẫn chờ, bản độc lập sẽ tự gửi.'); }
+  catch (e) { st && (st.textContent = 'Chưa gửi được dữ liệu; ' + q.length + ' dòng vẫn chờ, sẽ gửi lại lần sau.'); }
 };
 
 /* ---------- Kho hồ sơ: AI đọc, nhận dạng, lưu số liệu ---------- */
@@ -1263,7 +1516,7 @@ const fileVault2 = async (box, pid) => {
   files = files.filter(f => (f.pid || ME().id) === pid).sort((a, b) => (b.docDate || b.date).localeCompare(a.docDate || a.date));
   const q = (S.sheetQueue || []).length;
   box.innerHTML = `<div class="card"><h3>Kho hồ sơ sức khoẻ</h3>
-   <p class="note">Tải lên phiếu xét nghiệm, phim chụp, đơn thuốc, giấy ra viện. AI đọc và nhận dạng loại giấy, ngày, các chỉ số, thuốc; số liệu ghi vào Google Sheet của bạn (bảng XetNghiem, DonThuoc, HoSoTep), tệp gốc vào thư mục “Mầm Hiểu – Hồ sơ” trên Drive. Bản demo giữ tệp trên máy này và xếp số liệu vào hàng chờ.</p>
+   <p class="note">Tải lên phiếu xét nghiệm, phim chụp, đơn thuốc, giấy ra viện. AI đọc và nhận dạng loại giấy, ngày, các chỉ số, thuốc; số liệu ghi vào Google Sheet của bạn (bảng XetNghiem, DonThuoc, HoSoTep), tệp gốc vào thư mục “Mầm Hiểu – Hồ sơ” trên Drive. Khi chưa kết nối, tệp giữ trên máy này và số liệu xếp vào hàng chờ.</p>
    <div class="vflow"><span><b>1</b> Tải tệp</span><span><b>2</b> AI đọc, nhận dạng</span><span><b>3</b> Số liệu → Google Sheet</span><span><b>4</b> Tệp gốc → Drive</span></div>
    <div class="f2"><div><label for="vt">Loại hồ sơ (AI tự nhận nếu để “Tự nhận dạng”)</label><select id="vt"><option>Tự nhận dạng</option>${DOCTYPES.map(t => `<option>${t}</option>`).join('')}</select></div><div><label for="vn">Ghi chú</label><input id="vn" placeholder="Bệnh viện, bác sĩ…"></div></div>
    <label class="drop" for="vf"><b>Chọn hoặc chụp tệp</b><span class="note">Ảnh, PDF; chọn được nhiều tệp</span></label><input type="file" id="vf" multiple accept="image/*,application/pdf" class="hide">
@@ -1469,7 +1722,7 @@ const vAbout = v => {
      <p>Sổ tay sức khoẻ gia đình giúp bạn hiểu và dùng vi chất đúng cách: soi nhãn lọ, xếp lịch uống, theo dõi xét nghiệm, lưu hồ sơ, và đọc lại kiến thức từ chương trình của Bác sĩ Trần Văn Phúc.</p>
      <p>Mầm Hiểu là một ứng dụng của <a href="https://gieomamsuckhoe.com" target="_blank" rel="noopener">Gieo Mầm Sức Khỏe</a>, theo tinh thần “Gieo – Chăm – Lớn”: mỗi ngày hiểu thêm một chút về cơ thể mình, từ tế bào đến sức khoẻ toàn diện (Thân khỏe · Tâm an · Trí sáng).</p>
      <p class="note">Ứng dụng tổng hợp từ ${KB.episodes.length} số phát sóng công khai, có đối chiếu y văn và sổ đính chính. Ứng dụng không phải sản phẩm chính thức của Bs. Phúc hay chương trình, không thay khám bệnh, không chẩn đoán, không kê liều.</p>
-     <p class="note">Phiên bản demo · bộ tri thức ${esc(KB.version)} · cập nhật ${esc(KB.updated)} · <b>đủ ${KB.stats?.withCard ?? KB.episodes.length}/${KB.episodes.length} số</b> (0001–${esc(KB.episodes[KB.episodes.length - 1].id)}), số mới được bổ sung hằng tuần.</p><p class="note">Người làm ứng dụng: ${OWNER.name} · <a href="mailto:${OWNER.email}">${OWNER.email}</a></p></div>${legalHTML()}
+     <p class="note">${window.MH_PUBLIC ? 'Bản rút gọn' : 'Bản đầy đủ'} · bộ tri thức ${esc(KB.version)} · cập nhật ${esc(KB.updated)} · <b>đủ ${KB.stats?.withCard ?? KB.episodes.length}/${KB.episodes.length} số</b> (0001–${esc(KB.episodes[KB.episodes.length - 1].id)}), số mới được bổ sung hằng tuần.</p><p class="note">Người làm ứng dụng: ${OWNER.name} · <a href="mailto:${OWNER.email}">${OWNER.email}</a></p></div>${legalHTML()}
     ${coffeeCardHTML()}
    </div>
    <div class="card"><div class="row" style="justify-content:space-between"><h3 style="margin:0">Hướng dẫn nhanh</h3><button class="btn sm" data-t="huong-dan">Xem hướng dẫn đầy đủ</button></div>${GUIDE.map(([h, items], i) => `<details ${i === 0 ? 'open' : ''}><summary>${esc(h)}</summary><ol class="simy">${items.map(t => `<li>${esc(t)}</li>`).join('')}</ol></details>`).join('')}</div>
@@ -1598,27 +1851,29 @@ const vHieuDung = async v => {
 };
 
 /* ---------- Hướng dẫn sử dụng (trang riêng) ---------- */
+/* số liệu trong hướng dẫn lấy từ dữ liệu đang nạp, không ghi cứng */
+const soLieu = s => s.replace(/\{(SO|TRICH|MP|PT|YT)\}/g, (_, k) => ({ SO: KB.episodes.length, TRICH: CLIPS.length, MP: SIMS().length, PT: EQS.length, YT: (MX && MX.f) || 21 })[k].toLocaleString('vi-VN'));
 const GUIDE2 = [
   ['bat-dau', 'Bắt đầu trong 3 phút', null, ['Vào “Kết nối & cài đặt”, sửa dòng đầu thành tên, năm sinh, giới, cân nặng của bạn. Thêm người thân nếu muốn nhắc bố mẹ.', 'Vào “Soi nhãn lọ”, chụp nhãn từng lọ đang có; lọ đạt tiêu chí thì bấm thêm vào tủ.', 'Vào “Tủ vi chất”, tích những lọ đang uống; chọn Cách 1 (tự đặt số viên) hoặc Cách 2 (nhập lượng cần, ứng dụng tính số viên).', 'Mở “Hôm nay”: bấm “Đã uống” mỗi lần uống. Bấm “Bật nhắc trên máy này”, hoặc tải lịch .ics ở tab “Lịch & thói quen” để điện thoại tự nhắc.']],
   ['hom-nay', 'Hôm nay', 'hom-nay', ['Mỗi lần uống hiện giờ, số viên, lọ và lượng từng chất; vòng tròn bên phải đếm số viên đã uống.', 'Quá giờ 30 phút chưa uống: hiện “Uống bù bây giờ” hoặc “Bỏ lần này” kèm lời khuyên (gần lần sau, gần giờ ngủ thì nên bỏ, không uống gộp).', 'Uống muộn thì các lần canxi, sắt, kẽm, magie sau đó tự dời giờ để giữ khoảng cách 2–3 giờ; dòng “↻ dời” ghi rõ lý do.', 'Mục “Nhắc người thân” để nhắc bố mẹ khi ở cạnh.']],
   ['tu', 'Tủ vi chất', 'tu', ['Mỗi lọ hiện số tiêu chí đạt, số viên còn, thời gian đã dùng, nhắc đổi loại khi dùng lâu.', 'Bảng tổng lượng: Thừa, Thấp, Cân nhắc hay Chấp nhận so với khuyến nghị theo tuổi, giới và mức trần (UL).', 'Cách 2: nhập lượng cần mỗi ngày, ứng dụng tính ngược số viên ở từng lọ đang có để bạn tích chọn.', 'Cuối trang: lưu ý bảo quản, sử dụng, vận chuyển từng loại.']],
-  ['soi-nhan', 'Soi nhãn lọ', 'soi-nhan', ['Chụp mặt “Supplement Facts” hoặc dán chữ trên nhãn; AI hoặc bộ đọc có sẵn tách hoạt chất, dạng muối, hàm lượng, tá dược.', 'Mười tiêu chí của chương trình (khẩu phần, dạng hoạt động, tá dược “phản diện”, mức trần, kiểm định độc lập, omega-3…) chấm đạt hay chưa.']],
+  ['soi-nhan', 'Soi nhãn lọ', 'soi-nhan', ['Chụp mặt “Supplement Facts” hoặc dán chữ trên nhãn; AI hoặc bộ đọc có sẵn tách hoạt chất, dạng muối, hàm lượng, tá dược.', 'Mười tiêu chí của chương trình (khẩu phần, dạng hoạt động, tá dược “phản diện”, mức trần, kiểm định độc lập, omega-3…) chấm đạt hay chưa.', 'Cẩm nang soi nhãn ở cuối trang: 9 bước kiểm tra, bảng tiêu chí, ba câu hỏi về hãng, từng vi chất và dạng hoạt chất, phụ gia nên tránh, máy tính % omega-3, đổi hợp chất ra nguyên tố, thứ tự mua theo ngân sách.']],
   ['xet-nghiem', 'Xét nghiệm', 'xet-nghiem', ['Chụp hoặc tải phiếu; AI đọc các chỉ số, vẽ biểu đồ theo thời gian, nhắc ngày làm lại và việc cần chuẩn bị.', 'Muốn hiểu từng chỉ số: mở tab “Đọc xét nghiệm & hiểu lầm”.']],
   ['ho-so', 'Hồ sơ sức khoẻ', 'ho-so', ['Mục “Tình trạng của tôi”: ghi cảm nhận, triệu chứng (0–3), cân nặng, huyết áp, giấc ngủ trước khi bắt đầu uống vi chất, rồi 4 tuần một lần; biểu đồ và bảng so sánh trước – gần nhất.', 'Mục “Xuất hồ sơ”: tải Excel 7 trang tính hoặc in, lưu PDF để gửi chương trình, bác sĩ.', 'Chọn “Hồ sơ của tôi” hoặc từng người thân ở hàng trên cùng; bấm vào ảnh tròn để tải ảnh và cắt khung.', 'Điền hồ sơ theo mục của chuyên mục “Sức khoẻ của bạn” rồi bấm “Chạy tư vấn thử” để có bản nhận xét tham khảo.', 'Kho hồ sơ: tải phiếu, đơn thuốc, giấy ra viện; AI nhận dạng và ghi số liệu vào Google Sheet, tệp gốc vào Drive (bản độc lập).', 'Cuối trang: 32 hồ sơ ẩn danh đã được phân tích trên chương trình để tham khảo cách đọc.']],
   ['hieu-dung', 'Đọc xét nghiệm & hiểu lầm', 'hieu-dung', ['Bảy quy tắc đọc phiếu, mười một nhóm xét nghiệm (công thức máu, bộ tứ sắt, đường huyết, mỡ máu, men gan, thận, giáp, vitamin, khoáng chất, viêm, huyết áp), công cụ đọc bộ sắt và đổi đơn vị.', 'Hơn 80 hiểu lầm hay gặp đã được bác sĩ giải đáp, lọc theo chủ đề, có nhãn đối chiếu y văn và nút nghe lại.', 'Phiếu yêu cầu xét nghiệm: chọn bộ tối thiểu theo chương trình, khám định kỳ, vi chất hoặc “theo tủ vi chất của tôi”; in A4, lưu PDF, mở chữ lớn đưa nhân viên xem hoặc chép gửi Zalo. Có sẵn lời dặn chuẩn bị (nhịn ăn, biotin, sắt). Phiếu tự lập, không phải chỉ định của bác sĩ.']],
-  ['thu-vien', 'Thư viện', 'thu-vien', ['Đọc Đối thoại, Cẩm nang, Chuyên đề, phản hồi khán giả, Minh hoạ, Hồ sơ ẩn danh của 142 số; mỗi đoạn có nút ▶ mở đúng giây trên YouTube.', '“Thống kê phát sóng”: biểu đồ thời lượng từng số và phân bố.', '“Chỗ chưa rõ [?]”: nghe lại những đoạn đánh dấu [?], sửa lại hoặc bấm “Đúng rồi” để xoá dấu.']],
-  ['mo-phong', 'Phòng mô phỏng', 'mo-phong', ['30 mô phỏng 2D, 3D theo các hình bác sĩ vẽ trên bảng: trứng mới hay cũ (nhìn vỏ, thả nước, đo lòng đỏ), hai cốc nước, bình nén khí huyết áp, mỡ đi đâu khi giảm cân, lactose, hơi thở và nhân xanh, ba cửa kẽm–đồng–sắt, thận, vitamin D, canxi, insulin, ti thể, tim, magie, lipoprotein, sốt, bộ tứ sắt, lectin, axit uric, GI/GL, đĩa đệm, khớp gối, nhịp tim, cortisol, khoảng tham chiếu, albumin, pH tiêu hoá, bốn cấp độ của bệnh, gốc tự do, bệnh pellagra.', 'Kéo thanh trượt, bấm nút để thấy điều gì thay đổi; mô phỏng 3D kéo để xoay, chụm hai ngón để phóng to.']],
+  ['thu-vien', 'Thư viện', 'thu-vien', ['Đọc Đối thoại, Cẩm nang, Chuyên đề, phản hồi khán giả, Minh hoạ, Hồ sơ ẩn danh của {SO} số; mỗi đoạn có nút ▶ mở đúng giây trên YouTube.', '“Thống kê phát sóng”: biểu đồ thời lượng từng số và phân bố.', '“Chỗ chưa rõ [?]”: nghe lại những đoạn đánh dấu [?], sửa lại hoặc bấm “Đúng rồi” để xoá dấu.']],
+  ['mo-phong', 'Phòng mô phỏng', 'mo-phong', ['{MP} mô phỏng 2D, 3D theo các hình bác sĩ vẽ trên bảng: trứng mới hay cũ (nhìn vỏ, thả nước, đo lòng đỏ), hai cốc nước, bình nén khí huyết áp, mỡ đi đâu khi giảm cân, lactose, hơi thở và nhân xanh, ba cửa kẽm–đồng–sắt, thận, vitamin D, canxi, insulin, ti thể, tim, magie, lipoprotein, sốt, bộ tứ sắt, lectin, axit uric, GI/GL, đĩa đệm, khớp gối, nhịp tim, cortisol, khoảng tham chiếu, albumin, pH tiêu hoá, bốn cấp độ của bệnh, gốc tự do, bệnh pellagra, hai sát thủ vô hình (oxy hoá – viêm mạn – căng thẳng), ngôi nhà omega-3/omega-6.', 'Kéo thanh trượt, bấm nút để thấy điều gì thay đổi; mô phỏng 3D kéo để xoay, chụm hai ngón để phóng to.']],
   ['chan-dung', 'Chân dung Bs. Phúc', 'chan-dung', ['Sáu ngã rẽ nghề nghiệp và tư duy của bác sĩ, so sánh lời giới thiệu ở số 1 với phần tự sự ở số 139–140, và dòng thời gian cuộc đời theo lời bác sĩ kể.', 'Bấm từng ngã rẽ trên sơ đồ để đọc; lọc dòng thời gian theo nhóm; mỗi mục có nút ▶ nghe lời gốc.']],
-  ['phuong-trinh', 'Phương trình', 'phuong-trinh', ['16 công thức, định luật và mô hình toán mà bác sĩ nhắc tới trên chương trình, vẽ thành đồ thị.', 'Kéo thanh trượt để đổi thông số và xem đường cong thay đổi; phần dưới ghi bác sĩ dùng công thức đó để giải thích điều gì.']],
-  ['ban-do', 'Bản đồ bệnh', 'ban-do', ['Ma trận 21 yếu tố bệnh tật: hai yếu tố được bác sĩ nhắc cùng nhau bao nhiêu lần trong các đoạn trích.', 'Bấm tên một yếu tố để xem nó hay đi cùng gì; bấm một ô để xem danh sách đoạn nói về cả hai.']],
-  ['tra-cuu', 'Tra cứu & nghe lại', 'tra-cuu', ['Gõ bệnh, triệu chứng, vi chất; kết quả gồm các số liên quan và 3.185 đoạn trích có nút ▶ nghe đúng giây.', 'Bấm “Đọc” để mở văn bản đoạn đó trong Thư viện.']],
+  ['phuong-trinh', 'Phương trình', 'phuong-trinh', ['{PT} công thức, định luật và mô hình toán mà bác sĩ nhắc tới trên chương trình, vẽ thành đồ thị.', 'Kéo thanh trượt để đổi thông số và xem đường cong thay đổi; phần dưới ghi bác sĩ dùng công thức đó để giải thích điều gì.']],
+  ['ban-do', 'Bản đồ bệnh', 'ban-do', ['Ma trận {YT} yếu tố bệnh tật: hai yếu tố được bác sĩ nhắc cùng nhau bao nhiêu lần trong các đoạn trích.', 'Bấm tên một yếu tố để xem nó hay đi cùng gì; bấm một ô để xem danh sách đoạn nói về cả hai.']],
+  ['tra-cuu', 'Tra cứu & nghe lại', 'tra-cuu', ['Gõ bệnh, triệu chứng, vi chất; kết quả gồm các số liên quan và {TRICH} đoạn trích có nút ▶ nghe đúng giây.', 'Bấm “Đọc” để mở văn bản đoạn đó trong Thư viện.']],
   ['ket-noi', 'Kết nối & cài đặt', 'ket-noi', ['Dùng AI: bản mẫu trên claude.ai, key do chủ ứng dụng cấp (qua máy chủ trung gian) hoặc key bạn tự lấy; có hướng dẫn lấy key và ước tính chi phí.', 'Google Sheet, Drive: dán URL Apps Script theo hướng dẫn để lưu số liệu vào bảng của chính bạn.', 'Sao lưu, xoá dữ liệu trên máy.']],
   ['rieng-tu', 'Dữ liệu và quyền riêng tư', null, ['Dữ liệu nằm trên máy bạn và trên Google Sheet, Drive của chính bạn; chủ ứng dụng không xem được.', 'Khi dùng AI, ảnh và chữ bạn gửi được chuyển tới dịch vụ AI để đọc.', 'Ứng dụng tổng hợp kiến thức từ kênh, không phải lời Bs. Phúc, không thay khám bệnh.']]
 ];
 const vGuide = v => {
   v.innerHTML = `<h1>Hướng dẫn sử dụng</h1>${quoteHTML()}<p class="lede">Mầm Hiểu có ${TABS.length} mục. Đọc phần “Bắt đầu” trước, các phần khác khi cần. Bấm “Mở” để tới đúng mục.</p>
    <nav class="gtoc">${GUIDE2.map(([id, h]) => `<a href="#g-${id}" data-gj="${id}">${esc(h)}</a>`).join('')}</nav>
-   ${GUIDE2.map(([id, h, t, items], i) => `<section class="card gsec" id="g-${id}"><div class="row" style="justify-content:space-between"><h2 style="margin:0">${i + 1}. ${esc(h)}</h2>${t ? `<button class="btn ghost sm" data-t="${t}">Mở ${esc(h)}</button>` : ''}</div><ol class="simy">${items.map(x => `<li>${esc(x)}</li>`).join('')}</ol></section>`).join('')}
+   ${GUIDE2.map(([id, h, t, items], i) => `<section class="card gsec" id="g-${id}"><div class="row" style="justify-content:space-between"><h2 style="margin:0">${i + 1}. ${esc(h)}</h2>${t ? `<button class="btn ghost sm" data-t="${t}">Mở ${esc(h)}</button>` : ''}</div><ol class="simy">${items.map(x => `<li>${esc(soLieu(x))}</li>`).join('')}</ol></section>`).join('')}
    <p class="note">Còn thắc mắc? Xem tab “Giới thiệu” hoặc gửi góp ý cho người làm ứng dụng.</p>`;
   v.querySelectorAll('[data-gj]').forEach(a => a.onclick = e => { e.preventDefault(); $('#g-' + a.dataset.gj, v).scrollIntoView({ behavior: 'smooth', block: 'start' }); });
 };
@@ -1764,7 +2019,7 @@ const LEGAL = [
   ['Phiếu và báo cáo do bạn tự lập', 'Phiếu yêu cầu xét nghiệm, bản nhận xét thử, hồ sơ xuất ra Excel hoặc PDF là tài liệu người dùng tự chuẩn bị, không phải chỉ định hay kết luận y khoa.'],
   ['Khi nào phải đi khám ngay', 'Đau ngực, khó thở, yếu liệt, nói khó, lú lẫn, co giật, nôn ra máu, đi ngoài phân đen, sốt cao kéo dài, phản ứng dị ứng nặng… hãy gọi 115 hoặc đến cơ sở y tế gần nhất, không chờ tra cứu.'],
   ['Thực phẩm bảo vệ sức khoẻ không phải là thuốc', 'Không có tác dụng thay thế thuốc chữa bệnh. Phụ nữ có thai, cho con bú, trẻ em, người bệnh gan, thận, tim mạch hoặc đang dùng thuốc cần hỏi bác sĩ trước khi dùng.'],
-  ['Dữ liệu của bạn ở lại với bạn', 'Bản demo lưu trên trình duyệt của máy này; bản đồng bộ ghi vào Google Sheet và Drive của chính bạn. Người làm ứng dụng không thu thập hồ sơ sức khoẻ. Khi gửi hồ sơ cho chương trình hay bác sĩ, bạn tự quyết định gửi gì.'],
+  ['Dữ liệu của bạn ở lại với bạn', 'Mầm Hiểu lưu trên trình duyệt của máy này; bản đồng bộ ghi vào Google Sheet và Drive của chính bạn. Người làm ứng dụng không thu thập hồ sơ sức khoẻ. Khi gửi hồ sơ cho chương trình hay bác sĩ, bạn tự quyết định gửi gì.'],
   ['Video và trích dẫn', 'Ứng dụng dẫn link về đúng giây trên YouTube thay vì sao chép video. Bản quyền video, hình ảnh và lời nói thuộc chương trình và bác sĩ.']
 ];
 const legalHTML = () => `<div class="card" id="mien-tru"><h3>Lưu ý và miễn trừ trách nhiệm</h3><ol class="legal">${LEGAL.map(([t, d]) => `<li><b>${t}.</b> ${d}</li>`).join('')}</ol>
@@ -2147,6 +2402,93 @@ const vMatrix = async v => {
   v.querySelectorAll('[data-mxa]').forEach(b => b.onclick = () => { mxView.a = b.dataset.mxa; mxView.b = null; vMatrix(v); });
   v.querySelectorAll('[data-mxc]').forEach(b => b.onclick = () => { const [a, c] = b.dataset.mxc.split('|'); mxView.a = a; mxView.b = c; vMatrix(v).then(() => $('#mxcell')?.scrollIntoView({ block: 'start', behavior: 'smooth' })); });
 };
+
+/* ================= Bản 13: GIÁO DỤC QUA LỜI BS. PHÚC (05/12/2026) =================
+   Chữ trên trang là lời người biên tập tóm lại từ các đoạn bác sĩ kể; bấm ▶ để nghe đúng lời gốc. */
+(() => { if (document.getElementById('edu-css')) return; const s = document.createElement('style'); s.id = 'edu-css'; s.textContent = `
+.edugrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(17em,1fr));gap:12px;margin:10px 0}
+.educ{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--panel)}
+.educ h4{margin:0 0 4px;font-size:16px}.educ p{margin:4px 0;font-size:15px}
+.educ .flag{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--g);border-radius:20px;padding:1px 9px;margin-bottom:4px}
+.edunote{border-left:4px solid var(--o);padding:6px 10px;margin:6px 0;font-size:14px;background:var(--chip);border-radius:0 10px 10px 0}
+.eduidea{margin:0;padding-left:20px}.eduidea li{margin:10px 0}.eduidea li p{margin:3px 0}
+.edutoc{gap:6px;margin:6px 0 10px}.edutoc .chip{text-decoration:none}`; document.head.appendChild(s); })();
+
+const EDU_LIFECAT = { hoc: ['Cậu học trò', '#c98a2b'], gs: ['Gia sư thời sinh viên', '#3a7bd5'], lop: ['Đứng lớp', '#0F8A5F'], nha: ['Dạy con, dạy cháu', '#8e44ad'], ythay: ['Thầy của bác sĩ trẻ', '#c0392b'] };
+/* [mốc, nhóm, tiêu đề, tóm tắt của người biên tập, mã đoạn] */
+const EDU_LIFE = [
+  ['Cấp 1', 'hoc', 'Lời cô giáo và cái giá của “học sinh giỏi nhất trường”', 'Một câu khen của cô giáo cấp một khiến cậu bé phấn đấu suốt những năm phổ thông, trở thành học sinh giỏi nhất trường; nhưng ông kể tuổi thơ đã phải trả giá vì quá căng thẳng, nếu được quay lại sẽ sống là chính mình nhiều hơn.', '0013-CD02'],
+  ['1985', 'hoc', 'Chiếc cặp nhựa phần thưởng học sinh giỏi toán', 'Phần thưởng học sinh giỏi toán thành phố năm 1985 là một chiếc cặp nhựa, quý đến mức không dám dùng.', '0062-CD02'],
+  ['Phổ thông', 'hoc', 'Đêm chép sách và chuyến đạp xe trong mưa rét', 'Mượn thầy cuốn sách toán có nguyên lý Dirichlet, cậu học trò thức gần trắng đêm chép cho xong rồi đạp xe trong mưa rét để trả đúng hẹn: bài học giữ chữ tín với thầy.', '0099-CD01'],
+  ['Lớp 10', 'hoc', 'Học lớp 10 đã dạy ôn thi đại học cho anh chị', 'Các anh chị lớp 11, 12 trong xã đến nhà nhờ cậu học trò lớp 10 dạy ôn thi đại học. Từ đó ông rút ra: một trong những cách học tốt nhất là đi dạy người khác, và khi hỏi thi thì hỏi điều mình chưa biết.', '0088-CD02'],
+  ['Sinh viên Y', 'gs', 'Đi gia sư để kiếm sống: bài văn tả mẹ', 'Ông nói mình “không thích làm thầy” nhưng ra Hà Nội học Y phải đi gia sư để sống. Cậu học trò ghét môn văn được hướng dẫn tả mẹ qua hình ảnh con sông Hồng bên nhà: giáo dục phải xuất phát từ đời sống thật.', '0075-VH02'],
+  ['Sinh viên Y', 'gs', 'Dạy trung tâm ôn thi đại học, “dạy toán hay mà làm thơ cũng hay”', 'Một học trò cũ viết rằng thời sinh viên ông dạy toán rất hay, lại giỏi văn; ông đáp các môn ấy bổ trợ cho nghề y, và “thiếu kiến thức cũng là một căn bệnh”.', '0039-KG01'],
+  ['Sinh viên Y', 'gs', 'Ba câu chuyện cho hai học trò nhà giàu', 'Gia sư cho hai cháu nhà giàu, ông dạy bằng ba câu chuyện: chép sách trả thầy, anh em nhà Wright nhìn đàn ngỗng bay, con đại bàng lớn lên trong chuồng gà.', '0099-VH01'],
+  ['Sinh viên Y', 'gs', 'Chiếc máy tính “bằng một ngôi nhà”', 'Thấy người gia sư trẻ đọc tiểu sử Bill Gates khi chờ học trò giải bài, ông chủ nhà tặng một chiếc máy tính có ổ cứng, đáng giá gần bằng một ngôi nhà ở Hà Nội thời đó.', '0099-CD02'],
+  ['Năm thứ tư', 'lop', 'Đứng lớp giúp ở vùng núi: 103 cái quần, mỗi cái 97 nghìn', 'Đứng lớp thay cô giáo vùng cao, ông bắt đầu từ bài toán tính tiền hàng cho mẹ để học sinh lớp 7 tự tìm ra hằng đẳng thức a² − b² = (a + b)(a − b) và nhẩm 103 × 97.', '0075-TO01'],
+  ['Năm thứ tư', 'lop', 'Con suối dẫn tới con sông Ngàn Phố', 'Học sinh lớp 4 miền núi chưa thấy sông nên không hiểu “con đò”. Ông đi từ con suối các em lội qua mỗi ngày tới dòng sông và chuyến đò đi xa: giáo dục là truyền cảm hứng.', '0075-VH03'],
+  ['Làm bố', 'nha', 'Bài văn tả “con mèo sắt”', 'Đứa con nuôi ở thành phố chưa từng thấy con mèo nên tả con mèo sắt và bị một điểm vì lạc đề. Ông đặt câu hỏi: sao bắt trẻ tả thứ trẻ chưa được sờ, được chơi cùng?', '0098-CD04'],
+  ['Làm bố', 'nha', 'Ngôi nhà đồ chơi nhỏ và phép cộng không cần dạy', 'Thay vì mua đồ chơi đắt tiền, ông chơi cùng con gái với ngôi nhà nhỏ và vài con thú bằng đầu ngón tay; các phép cộng trong phạm vi 10 đến qua câu chuyện sinh nhật, mua quà.', '0098-CD05'],
+  ['Nghề y', 'ythay', 'Lớp chẩn đoán hình ảnh: không “há miệng chờ sung”', 'Dạy bác sĩ trẻ, ông rất nghiêm: giao ban bằng ca khó hôm trước, trình bày từ mô học tới điều trị, tự tìm tài liệu mới và kiểm tra độ tin cậy của nguồn.', '0117-CD02'],
+  ['Nghề y', 'ythay', 'Dạy – học và ba chữ T: tay, tâm, trí', 'Mỗi bài học có ba mục tiêu: tay (làm được gì), tâm (chia sẻ được gì với người khác), trí (rút ra điều gì cho mình); đọc xong thì viết tay lại để nhớ lâu.', '0135-VH01']
+];
+/* giáo dục ở các nước qua lời kể */
+const EDU_WORLD = [
+  { f: 'Thuỵ Điển', t: 'Buổi học đầu tiên của lớp 1', d: 'Ông xin dự buổi học đầu năm của lớp 1: một giáo sư kể chuyện con chuột đi tìm “thủ phạm” bãi phân rơi trúng đầu, rồi mới dạy chữ, sau đó trao quyền chủ động cho học sinh.', c: ['0075-CD03'] },
+  { f: 'Thuỵ Điển, Đan Mạch', t: 'Lớp 4 học dãy số tự nhiên', d: 'Ông kể một lớp 4 được để thảo luận cả những câu hỏi tưởng như “ngớ ngẩn” về thứ tự các số, đối lập với lối nhồi công thức và chạy theo thành tích mà ông cho là triệt tiêu sáng tạo.', c: ['0085-CD01'] },
+  { f: 'Phương Tây và Đông Á', t: '“Giáo dục hạnh phúc” và chữ dictator', d: 'Ở cùng hai gia đình Thuỵ Điển có con đi học, ông gọi giáo dục Bắc Âu, Hà Lan, Phần Lan… là “giáo dục hạnh phúc”, còn Việt Nam, Trung Quốc, Nhật Bản, Hàn Quốc nặng học thuộc lòng: chữ dictator vừa là đọc chép chính tả, vừa là áp đặt.', c: ['0098-GD01'] },
+  { f: 'Mỹ', t: 'Học trước: lợi thế đảo chiều ở lớp 3, lớp 4', d: 'Ông dẫn một nghiên cứu ở Mỹ (theo lời kể là 175 gia đình): trẻ được dạy chữ, dạy toán sớm từ mẫu giáo lúc đầu vượt trội, nhưng đến lớp 3, lớp 4 thì nhóm được chơi, học đúng tuổi lại vượt lên.', c: ['0098-GD02'], n: 'Bác sĩ không nêu tên nghiên cứu nên người biên tập chưa đối chiếu được con số 175 gia đình. Hiện tượng lợi thế học sớm “phai dần” sau vài năm (fade-out) có được ghi nhận trong nhiều nghiên cứu giáo dục, nhưng mức độ và nguyên nhân vẫn còn tranh luận.' },
+  { f: 'Trung Quốc, Nhật Bản, Hàn Quốc, Singapore', t: 'Học để “cắt cỏ” hay học để thành nhà khoa học', d: 'Ông cho rằng phương Tây dạy dễ nếu chỉ cần học để làm việc phổ thông, nhưng con đường thành nhà khoa học ở đâu cũng rất khó; Trung Quốc, Nhật Bản, Hàn Quốc, Singapore áp lực học rất lớn và trình độ học sinh cao.', c: ['0079-VH01'], n: 'Quan điểm cá nhân về giáo dục. So sánh “toán lớp 11–12 phương Tây bằng lớp 6–7 Việt Nam” là khái quát hoá (ghi chú biên tập của Thư viện).' },
+  { f: 'Nhật Bản', t: 'Truyện tranh “Khi tế bào làm việc” và chiếc ghế trên xe buýt', d: 'Ông giới thiệu bộ truyện tranh giúp học sinh Nhật hiểu hệ miễn dịch, và kể người cao tuổi Nhật thường từ chối ghế được nhường: phải có kiến thức thì mới đổi được văn hoá sống.', c: ['0085-AN01', '0033-VH01'] },
+  { f: 'Các nước phát triển', t: 'Dạy hồi sức tim phổi từ mẫu giáo', d: 'Trong lộ trình đưa máy sốc điện tới cộng đồng, bước đầu tiên ông đề xuất là dạy hồi sức tim phổi, giáo dục “chuỗi sự sống” ngay từ mẫu giáo.', c: ['0077-YT03'] }
+];
+/* những ý giáo dục bác sĩ hay nhắc */
+const EDU_IDEAS = [
+  ['Ba lứa tuổi định hình một con người', 'Trước 7 tuổi cần người mẹ (tình thương), 8–12 tuổi cần người bố (mở ra thế giới), 13–18 tuổi cần cả gia đình và nhà trường định hướng; cha mẹ nên dành đủ thời gian để bữa cơm không thành “ba thứ ngôn ngữ”.', ['0019-GD01', '0019-GD02']],
+  ['Đừng vội gắn mác “học dốt”', 'Ngoài bệnh thực thể thần kinh, học kém trước hết do gia đình chưa hiểu con, rồi đến nhà trường, cuối cùng mới là nội lực của trẻ; hãy tìm nguyên nhân trước khi dán nhãn.', ['0078-HD01']],
+  ['Học từ đời sống thật', 'Tả mẹ qua dòng sông, tả con vật mình được sờ, đi từ con suối tới con đò: kiến thức phải bắt rễ từ trải nghiệm của chính đứa trẻ.', ['0075-VH02', '0098-CD04', '0075-VH03']],
+  ['Trẻ cần được chơi', 'Thế hệ trước học một buổi, chiều về chơi và làm việc nhà; trẻ thành phố nay học cả ngày, thiếu chỗ chơi, áp lực học đường dễ thành trầm cảm.', ['0118-YT01', '0098-GD02']],
+  ['Dạy người khác là cách học tốt nhất', 'Người thầy giỏi lên nhờ hỏi thi học trò; muốn nhớ thì giảng lại cho người khác và viết tay ra giấy.', ['0088-CD02', '0135-VH01']],
+  ['Gia đình và nhà trường: hai tiêu điểm của một hình elip', 'Ông mượn hình elip để nói đứa trẻ chuyển động quanh hai điểm tựa là gia đình và nhà trường; thiếu một tiêu điểm thì quỹ đạo lệch.', ['0091-TO03']],
+  ['Hơi thở, chánh niệm trong trường học', 'Trả lời một bạn lớp 7 muốn học tốt, ông đề xuất dạy thở chậm và sống chú tâm trong trường, thay vì chỉ chạy theo điểm số.', ['0121-YT01', '0121-HD01']],
+  ['Muốn học tốt, trước hết chăm thân thể', 'Ông kể tuổi thơ suy dinh dưỡng của mình, khuyên học sinh ăn uống đúng, bớt calo rỗng, ngủ đủ và đọc mỗi ngày.', ['0135-CD01']],
+  ['Uốn cây từ thuở còn non', 'Thói quen rèn trước khoảng 10 tuổi sẽ thành tự nhiên, sau đó phải ép mới làm; ông lấy ví dụ dạy con trai đi tiểu ngồi từ nhỏ.', ['0021-VH02'], 'tieungoi']
+];
+const EDU_KG = [['Cô giáo sinh hoá đưa bài giảng của bác sĩ vào lớp', '0092-KG01'], ['Giáo viên hoá học dùng nội dung chương trình làm tư liệu', '0097-KG02'], ['Cô giáo nghe mỗi video ba lần để truyền cho học trò', '0115-KG01'], ['Hai cô giáo sinh học 74 tuổi lan toả kiến thức vi chất', '0107-KG02'], ['Hai cô giáo dạy toán gắn đời sống: “1 + 1 = 3”', '0087-KG02'], ['Viên thuốc kiến thức được nhân lên qua cô giáo, chị bán gạo', '0140-KG01']];
+
+const vEducation = v => {
+  v.innerHTML = `<h1>Giáo dục qua lời Bs. Phúc</h1>
+   <p class="lede">Bác sĩ nhiều lần kể chuyện làm gia sư, đứng lớp, dạy con và những lớp học ông thấy ở nước ngoài. Trang này gom các đoạn đó. Chữ trên trang là lời người biên tập tóm lại; bấm ▶ để nghe đúng lời gốc trên YouTube. Đây là trải nghiệm và quan điểm cá nhân của bác sĩ, không phải ý kiến chuyên gia giáo dục.</p>
+   <div class="row edutoc"><a class="chip" href="#edu-thay">Người thầy bất đắc dĩ</a><a class="chip" href="#edu-nuoc">Lớp học ở các nước</a><a class="chip" href="#edu-y">Những ý hay nhắc</a><a class="chip" href="#edu-kg">Thầy cô trong khán giả</a></div>
+   <div class="card" id="edu-thay"><h3>Người thầy bất đắc dĩ</h3><p class="note">“Tôi không thích làm thầy giáo… nhưng dường như số phận cứ bắt tôi phải làm” (số 75). Từ cậu học trò lớp 10 dạy ôn thi cho anh chị, đến gia sư thời sinh viên và người thầy của các bác sĩ trẻ.</p>
+    <div class="chips">${[['', 'Tất cả']].concat(Object.entries(EDU_LIFECAT).map(([k, [n]]) => [k, n])).map(([k, n]) => `<button class="chip ${eduView.cat === k ? 'on' : ''}" data-ec="${k}">${k ? `<i class="dot" style="background:${EDU_LIFECAT[k][1]}"></i>` : ''}${esc(n)}</button>`).join('')}</div>
+    <ol class="life">${EDU_LIFE.filter(x => !eduView.cat || x[1] === eduView.cat).map(([y, c, t, d, code]) => `<li style="--lc:${EDU_LIFECAT[c][1]}"><div class="ly">${esc(y)}</div><div class="lb"><span class="lk">${esc(EDU_LIFECAT[c][0])}</span><b>${esc(t)}</b><p>${esc(d)}</p>${SRC(code)}</div></li>`).join('')}</ol>
+   </div>
+   <div class="card" id="edu-nuoc"><h3>Lớp học ở các nước qua lời kể</h3><p class="note">Những điều bác sĩ tận mắt thấy (Thuỵ Điển, Đan Mạch) hoặc đọc được, đặt cạnh cách học ở Việt Nam.</p>
+    <div class="edugrid">${EDU_WORLD.map(x => `<div class="educ"><span class="flag">${esc(x.f)}</span><h4>${esc(x.t)}</h4><p>${esc(x.d)}</p>${x.n ? `<div class="edunote"><b>Ghi chú biên tập.</b> ${esc(x.n)}</div>` : ''}${SRC(...x.c)}</div>`).join('')}</div>
+   </div>
+   <div class="card" id="edu-y"><h3>Những ý giáo dục bác sĩ hay nhắc</h3>
+    <ol class="eduidea">${EDU_IDEAS.map(([h, d, cs, sim]) => `<li><b>${esc(h)}</b><p>${esc(d)}</p>${SRC(...cs)}${sim ? ` <button class="lnk sm" data-simgo="${sim}">Mô phỏng: ${esc(SIMSHORT[sim] || sim)}</button>` : ''}</li>`).join('')}</ol>
+    <div class="edunote"><b>Ghi chú biên tập.</b> Mục “ba dấu hiệu nên đưa trẻ đi khám tâm lý” (đái dầm kéo dài, đốt phá, tàn ác với động vật, số 19) là lời khuyên thận trọng hợp lý; y văn hiện nay cho rằng bộ ba này không dự báo chắc chắn hành vi bạo lực về sau, nhưng mỗi dấu hiệu, nhất là tàn ác với động vật, vẫn đáng được chuyên gia đánh giá. ${SRC('0019-GD03')}</div>
+   </div>
+   <div class="card" id="edu-kg"><h3>Thầy cô trong khán giả</h3><p class="note">Nhiều thầy cô giáo nghe chương trình và đưa kiến thức vào lớp học (tên đã ẩn).</p>
+    <ul class="eduidea">${EDU_KG.map(([t, c]) => `<li><b>${esc(t)}</b> ${SRC(c)}</li>`).join('')}</ul>
+   </div>`;
+  v.querySelectorAll('[data-ec]').forEach(b => b.onclick = () => { eduView.cat = b.dataset.ec; vEducation(v); });
+  v.querySelectorAll('[data-simgo]').forEach(b => b.onclick = () => openSim(b.dataset.simgo));
+  v.querySelectorAll('.edutoc a').forEach(a => a.onclick = e => { e.preventDefault(); $(a.getAttribute('href'))?.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+  fillSrc(v);
+};
+let eduView = { cat: '' };
+
+/* mô phỏng mới (sims_tieungoi.js) và mục hướng dẫn cho tab Giáo dục */
+Object.assign(SIMSHORT, { tieungoi: 'Đi tiểu đứng hay ngồi' });
+Object.assign(SIMICON, { tieungoi: 'M18 6a4 4 0 1 0 .1 0M18 12v14M18 26h10v14M12 40h22M30 18c4 2 8 2 12 0M36 22v6' });
+(() => {
+  const i = GUIDE2.findIndex(g => g[0] === 'chan-dung'), at = i < 0 ? GUIDE2.length : i + 1;
+  GUIDE2.splice(at, 0, ['giao-duc', 'Giáo dục', 'giao-duc', ['Những lần bác sĩ kể chuyện làm gia sư, đứng lớp miền núi, dạy con, và các lớp học ở Thuỵ Điển, Mỹ, Nhật Bản…; mỗi mục có ▶ nghe đúng mốc phút.', 'Phần “Những ý hay nhắc”: ba lứa tuổi, đừng gắn mác học dốt, học từ đời sống, dạy người khác là cách học tốt nhất.', 'Có ghi chú biên tập ở chỗ bác sĩ dẫn nghiên cứu chưa rõ nguồn.']]);
+  if (window.MH_PUBLIC) { const g = GUIDE2.find(x => x[0] === 'ho-so'); if (g) g[3] = g[3].filter(s => !/tư vấn thử/.test(s)).concat(['Điền hồ sơ theo mục của chuyên mục “Sức khoẻ của bạn” rồi bấm “Lưu hồ sơ”; hồ sơ nằm trên máy của bạn, xuất Excel hoặc PDF khi cần gửi bác sĩ.']); }
+})();
 
 /* ---------- Khởi động ---------- */
 renderTabs(); renderPeople();
