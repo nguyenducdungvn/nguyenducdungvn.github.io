@@ -6,7 +6,6 @@ anh: ruou-bia-mo-dau.svg
 chu_thich_anh: Ba điều em dặn trước khi vào chuỗi bài: thưởng thức, đừng để say, uống rồi không lái xe
 tom_tat: Bài mở đầu chuỗi Rượu – bia của Bếp Cô Kỹ: vì sao một người không thích rượu lại đi tìm hiểu, ba điều em dặn trước, và lộ trình các bài tiếp theo về whisky, rượu vang.
 ngay: 2026-11-26
-link:
 tham_khao: Luật Phòng, chống tác hại của rượu, bia số 44/2019/QH14 (Điều 5); Tổ chức Y tế Thế giới – Văn phòng khu vực châu Âu, thông cáo 04/01/2023 "No level of alcohol consumption is safe for our health"; sách The Pocket Guide To Whisky, Everything You Need to Know About Whisky, The Handbook of Whisky (2012), Whisky: Technology, Production and Marketing, Malt Whisky Yearbook 2019, Oz Clarke's Wine Factfinder and Taste Guide.
 ---
 ☘️📌♻️ Nói trước để các bác khỏi hiểu lầm: **em không thích rượu bia**, và em cũng không muốn người nhà mình uống nhiều. Thế mà chuỗi bài mới của Bếp Cô Kỹ lại là… chuyện rượu 😂

@@ -6,7 +6,6 @@ anh: mieng-rua-chen.svg
 chu_thich_anh: Bảng xếp hạng dụng cụ rửa chén theo tốc độ khô (em vẽ tóm tắt)
 tom_tat: Một khối mút bằng viên xúc xắc có thể chứa hàng chục tỷ vi khuẩn. Dụng cụ tốt nhất là loại khô nhanh nhất giữa hai lần rửa.
 ngay: 2026-11-26
-link: rua-chen-1, rua-cong, rua-chen-2
 tham_khao: Ý tưởng từ bài chia sẻ của anh Dinh Phong Nguyen (facebook.com/aaron.amrak); Cardinale và cộng sự, Scientific Reports (2017); nghiên cứu của Viện Nofima (Na Uy); nhóm Charles Gerba, Đại học Arizona; Viện Đánh giá Rủi ro Liên bang Đức (BfR).
 ---
 Các bác có biết trong bếp nhà mình, chỗ nhiều vi khuẩn nhất thường không phải cái thớt hay thùng rác, mà là **miếng mút rửa chén** không? Em đọc xong mà rùng mình 😱
@@ -60,6 +59,3 @@ Thứ tự em gợi ý: **bàn chải có cán › silicone › mút vàng xanh 
 
 Cách kết hợp dễ làm nhất: bàn chải cho bát đĩa hằng ngày, một miếng mút riêng cho chảo chống dính và **thay mới mỗi tuần**. Bếp sạch thì nhà khỏe, các mom nhỉ 😘
 
-Chị em tham khảo mấy món đồ dưới đây ạ:
-
-{{mua}}

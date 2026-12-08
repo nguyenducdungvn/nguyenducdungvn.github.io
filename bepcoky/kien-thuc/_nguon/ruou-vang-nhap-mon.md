@@ -6,7 +6,6 @@ anh: vang-nhap-mon.svg
 chu_thich_anh: Bốn kiểu vang hay gặp và nhiệt độ uống gợi ý
 tom_tat: Vang làm từ nho lên men. Vang đỏ có chát vì vỏ nho, vang trắng chua thanh, vang hồng nhẹ nhàng, vang sủi để chúc mừng. Vài giống nho hay gặp trên nhãn và mẹo chọn vang đi cùng món ăn.
 ngay: 2026-11-26
-link:
 tham_khao: Oz Clarke's Wine Factfinder and Taste Guide (tr. 12, 18, 24 – vị chát, độ chua, giống nho); kiến thức chung về nhiệt độ phục vụ vang.
 ---
 Rượu vang thì nhà nào cũng hay gặp vào dịp Tết – chai biếu, chai mừng, chai để mời khách. Nhưng vang đỏ có nên để tủ lạnh không, vang trắng ăn với món gì thì nhiều chị em còn lúng túng. Em đọc thêm cuốn sách về vang, kể lại đây cho các chị em dễ nhớ 😂

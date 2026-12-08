@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://bepcoky.com/lam-dep/">
 <meta property="og:title" content="Đẹp từ gốc cùng Cô Kỹ – chuyên mục làm đẹp an toàn">
 <meta property="og:description" content="Chuỗi 31 bài làm đẹp đi từ gốc: hiểu làn da, những thứ làm hại da, chăm da cơ bản, hoạt chất, liệu pháp – hiểu thì mới an toàn, không tiền mất tật mang.">
-<meta property="og:image" content="https://bepcoky.com/img/og/bepcoky.jpg">
+<meta property="og:image" content="https://bepcoky.com/img/og/bepcoky.jpg?v=2">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
@@ -60,6 +60,7 @@ const C=[
 ['Chặng 4 · Hoạt chất',[['Retinoid'],['AHA, BHA'],['Vitamin C, niacinamide'],['Thuốc trị nám: vì sao cần bác sĩ'],['Kem trộn và da nhiễm corticoid']]],
 ['Chặng 5 · Liệu pháp',[['Peel hóa học'],['Laser, ánh sáng xung'],['Lăn kim'],['Tiêm làm đầy, tiêm cơ'],['Spa hay phòng khám da liễu'],['Trước – trong – sau một liệu trình']]],
 ['Chặng 6 · Đẹp từ trong ra',[['Giấc ngủ và nước'],['Vận động, hít thở'],['Thần thái']]]];
-let n=0;document.getElementById('st').innerHTML=C.map(([h,l])=>`<section class="st"><h3>${h}</h3><ol start="${n+1}">${l.map(([t,u])=>{n++;return u?`<li><a href="${u}">${t}</a><span class="badge">Đọc</span></li>`:`<li><span>${t}</span></li>`}).join('')}</ol></section>`).join('');
+let n=0;document.getElementById('st').innerHTML=C.map(([h,l])=>`<section class="st"><h3>${h}</h3><ol start="${n+1}">${l.map(([t,u])=>{n++;return u?`<li><a href="${u}">${t}</a><span class="badge">Đọc</span> <span data-bai-so="ld-${u.replace('.html','')}"></span></li>`:`<li><span>${t}</span></li>`}).join('')}</ol></section>`).join('');
 }</script>
+<script src="../bai-dem.js?v=1" defer></script>
 </body></html>

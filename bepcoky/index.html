@@ -21,7 +21,7 @@
 <meta property="og:url" content="https://bepcoky.com/">
 <meta property="og:title" content="Bếp Cô Kỹ – Ăn với cơm thôi cũng phải đẹp">
 <meta property="og:description" content="Thịt chưng mắm tép không chất bảo quản, pate, hành phi, tinh dầu phở. Đặt qua Zalo 0342.668.311.">
-<meta property="og:image" content="https://bepcoky.com/img/og/bepcoky.jpg">
+<meta property="og:image" content="https://bepcoky.com/img/og/bepcoky.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -320,12 +320,6 @@ p.vd{display:block;border-radius:12px;padding:10px 12px;font-weight:500}
 .vfs{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:12px}
 .vf{background:var(--paper);border-radius:18px;padding:16px}.vf h3{font-size:19px;margin:6px 0}.vf p{margin:6px 0;font-size:15px}
 .gear .has{cursor:pointer}.gear .more{display:block;margin-top:6px;color:var(--red);font-weight:700;font-size:14px}
-.aff{background:#fff6d6;color:#3a2300;border-radius:14px;padding:12px 14px;font-size:14.5px;margin:10px 0}
-.aff.small{font-size:13px;margin:0 0 8px;width:100%}
-.reviews{display:flex;flex-direction:column;gap:14px;margin-top:12px}
-.rv{display:grid;grid-template-columns:200px minmax(0,1fr);gap:16px;background:var(--paper);border-radius:18px;overflow:hidden}
-.rv img{width:100%;height:100%;object-fit:cover;min-height:160px}.rv>div{padding:14px 16px 16px 0}.rv h3{font-size:21px;margin:2px 0 6px}.rv p{margin:0}
-@media(max-width:600px){.rv{grid-template-columns:1fr}.rv img{aspect-ratio:16/9;min-height:0}.rv>div{padding:0 14px 14px}}
 .btn.off{opacity:.6;cursor:default}
 #dlgL:empty{display:none}
 
@@ -717,8 +711,8 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
 <section class="yt-noi" id="kenh-youtube" data-den="2026-12-12" aria-label="Kênh YouTube Bếp Cô Kỹ">
   <div class="wrap yt-in">
     <img src="favicon.svg?v=3" width="64" height="64" alt="" class="yt-logo">
-    <div class="yt-chu"><b>Bếp Cô Kỹ có kênh YouTube rồi các bác ơi!</b><span>Chọn đúng · Nấu lành · Khỏe đẹp cả nhà – trailer “Em là Kỹ – chào các bác” lên sóng 01/12</span></div>
-    <div class="yt-nut"><a class="yt-dk" href="https://www.youtube.com/@bepcoky?sub_confirmation=1" target="_blank" rel="noopener"><span class="tri" aria-hidden="true"></span>Đăng ký kênh</a><a class="yt-doc" href="youtube/">Xem lịch lên sóng →</a></div>
+    <div class="yt-chu"><b>Bếp Cô Kỹ có kênh YouTube rồi các bác ơi!</b><span>Chọn đúng · Nấu lành · Khỏe đẹp cả nhà – video đầu tiên đang được chuẩn bị, đăng ký trước để được báo nhé</span></div>
+    <div class="yt-nut"><a class="yt-dk" href="https://www.youtube.com/@bepcoky?sub_confirmation=1" target="_blank" rel="noopener"><span class="tri" aria-hidden="true"></span>Đăng ký kênh</a><a class="yt-doc" href="youtube/">Về kênh →</a></div>
   </div>
 </section>
 <script>(function(){var k=document.getElementById('kenh-youtube');var d=new Date(),t=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);if(k&&t>k.getAttribute('data-den'))k.hidden=true})();</script>
@@ -856,7 +850,6 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
       <button role="tab" id="t-thong-tin" aria-controls="cung-thong-tin" aria-selected="false">Kiểm chứng thông tin</button>
       <button role="tab" id="t-mua-chung" aria-controls="cung-mua-chung" aria-selected="false">Mua chung</button>
       <button role="tab" id="t-do-dung" aria-controls="cung-do-dung" aria-selected="false">Đồ em dùng</button>
-      <button role="tab" id="t-gioi-thieu" aria-controls="cung-gioi-thieu" aria-selected="false">Em giới thiệu</button>
       <button role="tab" id="t-an-gi" aria-controls="cung-an-gi" aria-selected="false">Hôm nay ăn gì?</button>
       <button role="tab" id="t-hoi" aria-controls="cung-hoi" aria-selected="false">Hỏi Cô Kỹ</button>
     </div>
@@ -929,7 +922,7 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
       </div>
       <h3 style="margin-top:26px">Chậm lại một nhịp trước khi xuống tiền</h3>
       <p>Mỗi bài em soi một món đang được quảng cáo rầm rộ: hứa gì, bên trong có gì, khoa học nói sao, an toàn không, được mất ra sao. Bài đầu tiên là cách em xác thực hàng và giữ hàng không hỏng.</p>
-      <!-- KIEM-CHUNG:BAT-DAU --><div class="cks"><a class="ck" href="kiem-chung/huong-dan-mua-va-bao-quan.html"><b>Mua đồ làm đẹp, thực phẩm chức năng: 7 bước xác thực và cách giữ hàng không hỏng</b><span>7 bước xác thực trước khi chuyển khoản, 6 điểm kiểm khi nhận hàng, và cách cất cho khỏi hỏng.</span></a><a class="ck" href="kiem-chung/glutathion-12000mg.html"><b>&quot;Glutathion 12000mg&quot;: con số to trên hộp, cái gì nằm trong viên?</b><span>Con số 12000mg là cả hộp, lại là bột nguyên liệu 40%. Mỗi viên chỉ khoảng 80mg.</span></a><a class="ck" href="kiem-chung/combo-glutathion-vitamin-e-c.html"><b>Combo 3 hộp &quot;Sáng – Mịn – Đẹp&quot;: khi cộng dồn lại thành quá liều</b><span>Uống đúng hướng dẫn thì vitamin C đã chạm mức trần, vitamin E có thể vượt nhiều lần.</span></a><a class="ck" href="kiem-chung/u-duong-moi-lip-care.html"><b>Hũ ủ môi 5g: dưỡng ẩm thì được, &quot;giảm thâm&quot; thì khoan đã</b><span>Dưỡng ẩm thì được, &quot;giảm thâm&quot; thì khoan đã.</span></a><a class="ck" href="kiem-chung/dau-hoa-anh-thao-nat-form.html"><b>Dầu hoa anh thảo Pháp và combo &quot;trắng da, cân bằng nội tiết&quot;: hàng thật, lời hứa quá tay</b><span>Hàng Pháp thật, nhưng &quot;trắng da, cân bằng nội tiết&quot; là lời người bán.</span></a><a class="ck" href="kiem-chung/neutrogena-calme-curcuma.html"><b>Sữa rửa mặt nghệ Neutrogena xách tay Pháp: đồ tốt, nhưng đừng trả giá cho chữ &quot;nghệ&quot;</b><span>Sữa rửa mặt tốt, đừng trả thêm tiền cho chữ &quot;nghệ&quot;.</span></a><a class="ck" href="kiem-chung/glutathione-warnke-500mg.html"><b>Glutathione Đức &quot;xước vỏ tặng giá lỗ&quot;: hàng minh bạch, lời rao thì không</b><span>Hãng ghi rõ 500mg mỗi viên và không hề hứa trắng da.</span></a><a class="ck" href="kiem-chung/manhae-menopause.html"><b>&quot;Nội tiết tố dòng VIP&quot; in chữ &quot;không hormone&quot;: khi lời rao cãi lại cái hộp</b><span>Người bán gọi &quot;nội tiết tố VIP&quot;, hộp lại in &quot;không hormone&quot;.</span></a><a class="ck" href="kiem-chung/kem-danh-rang-perlweiss.html"><b>Kem đánh răng &quot;trắng hơn 4 tông trong 3 tuần&quot;: đọc kỹ chữ &quot;tới&quot;</b><span>Kem đánh răng chỉ làm sạch ố bề mặt, không đổi màu răng thật.</span></a></div><!-- KIEM-CHUNG:KET-THUC -->
+      <!-- KIEM-CHUNG:BAT-DAU --><div class="cks"><a class="ck" href="kiem-chung/huong-dan-mua-va-bao-quan.html"><b>Mua đồ làm đẹp, thực phẩm chức năng: 7 bước xác thực và cách giữ hàng không hỏng</b><span>7 bước xác thực trước khi chuyển khoản, 6 điểm kiểm khi nhận hàng, và cách cất cho khỏi hỏng.</span><span data-bai-so="kc-huong-dan-mua-va-bao-quan"></span></a><a class="ck" href="kiem-chung/glutathion-12000mg.html"><b>&quot;Glutathion 12000mg&quot;: con số to trên hộp, cái gì nằm trong viên?</b><span>Con số 12000mg là cả hộp, lại là bột nguyên liệu 40%. Mỗi viên chỉ khoảng 80mg.</span><span data-bai-so="kc-glutathion-12000mg"></span></a><a class="ck" href="kiem-chung/combo-glutathion-vitamin-e-c.html"><b>Combo 3 hộp &quot;Sáng – Mịn – Đẹp&quot;: khi cộng dồn lại thành quá liều</b><span>Uống đúng hướng dẫn thì vitamin C đã chạm mức trần, vitamin E có thể vượt nhiều lần.</span><span data-bai-so="kc-combo-glutathion-vitamin-e-c"></span></a><a class="ck" href="kiem-chung/u-duong-moi-lip-care.html"><b>Hũ ủ môi 5g: dưỡng ẩm thì được, &quot;giảm thâm&quot; thì khoan đã</b><span>Dưỡng ẩm thì được, &quot;giảm thâm&quot; thì khoan đã.</span><span data-bai-so="kc-u-duong-moi-lip-care"></span></a><a class="ck" href="kiem-chung/dau-hoa-anh-thao-nat-form.html"><b>Dầu hoa anh thảo Pháp và combo &quot;trắng da, cân bằng nội tiết&quot;: hàng thật, lời hứa quá tay</b><span>Hàng Pháp thật, nhưng &quot;trắng da, cân bằng nội tiết&quot; là lời người bán.</span><span data-bai-so="kc-dau-hoa-anh-thao-nat-form"></span></a><a class="ck" href="kiem-chung/neutrogena-calme-curcuma.html"><b>Sữa rửa mặt nghệ Neutrogena xách tay Pháp: đồ tốt, nhưng đừng trả giá cho chữ &quot;nghệ&quot;</b><span>Sữa rửa mặt tốt, đừng trả thêm tiền cho chữ &quot;nghệ&quot;.</span><span data-bai-so="kc-neutrogena-calme-curcuma"></span></a><a class="ck" href="kiem-chung/glutathione-warnke-500mg.html"><b>Glutathione Đức &quot;xước vỏ tặng giá lỗ&quot;: hàng minh bạch, lời rao thì không</b><span>Hãng ghi rõ 500mg mỗi viên và không hề hứa trắng da.</span><span data-bai-so="kc-glutathione-warnke-500mg"></span></a><a class="ck" href="kiem-chung/manhae-menopause.html"><b>&quot;Nội tiết tố dòng VIP&quot; in chữ &quot;không hormone&quot;: khi lời rao cãi lại cái hộp</b><span>Người bán gọi &quot;nội tiết tố VIP&quot;, hộp lại in &quot;không hormone&quot;.</span><span data-bai-so="kc-manhae-menopause"></span></a><a class="ck" href="kiem-chung/kem-danh-rang-perlweiss.html"><b>Kem đánh răng &quot;trắng hơn 4 tông trong 3 tuần&quot;: đọc kỹ chữ &quot;tới&quot;</b><span>Kem đánh răng chỉ làm sạch ố bề mặt, không đổi màu răng thật.</span><span data-bai-so="kc-kem-danh-rang-perlweiss"></span></a></div><!-- KIEM-CHUNG:KET-THUC -->
       <h3 style="margin-top:26px">Hồ sơ kiểm chứng</h3>
       <div class="filters" id="vfFilter" role="group" aria-label="Lọc hồ sơ"></div>
       <div class="vfs" id="vfs"></div>
@@ -950,15 +943,8 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
 
     <div class="panel" role="tabpanel" id="cung-do-dung" aria-labelledby="t-do-dung" hidden>
       <h3>Đồ Cô Kỹ dùng</h3>
-      <p>Mấy món đồ “chiến” ngày nào cũng qua tay em. Món nào có bài viết, bấm vào để đọc và xem link.</p>
+      <p>Mấy món đồ “chiến” ngày nào cũng qua tay em. Món nào có bài viết, bấm vào để đọc em kể.</p>
       <div class="gear" id="gear"></div>
-    </div>
-
-    <div class="panel" role="tabpanel" id="cung-gioi-thieu" aria-labelledby="t-gioi-thieu" hidden>
-      <h3>Đồ Cô Kỹ muốn giới thiệu</h3>
-      <div class="aff"><b>Em nói trước cho rõ:</b> đây là những món em dùng thấy hay nên giới thiệu. Link trong bài là link tiếp thị liên kết Shopee – các bác mua qua link thì em nhận một khoản hoa hồng nhỏ từ Shopee, giá chị em trả không đổi. Em không nhận tiền để khen; thấy không hợp em sẽ nói thẳng. Hàng do người bán trên Shopee giao và bảo hành, chị em xem kỹ đánh giá trước khi mua nhé.</div>
-      <div class="reviews" id="reviews"></div>
-      <p class="draft">Các bài hiện có là bài mẫu – chị Kỹ viết lại theo trải nghiệm thật và gắn link Shopee của mình.</p>
     </div>
 
     <div class="panel" role="tabpanel" id="cung-an-gi" aria-labelledby="t-an-gi" hidden>
@@ -1051,7 +1037,7 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
           <li><b>Căn bếp đầu trang:</b> bấm vào từng đồ vật (hũ thịt chưng, nồi phở, chồng sách…), các nhánh liên quan tỏa ra thành vòng tròn quanh đồ vật; nút vàng “Vào góc…” đưa các bác tới phần đó. Bấm ra ngoài hoặc phím Esc để đóng. Trên điện thoại, dùng hàng nút tròn ngay dưới căn bếp.</li>
           <li><b>Đặt Bếp Cô Kỹ làm:</b> bấm + ở món muốn đặt rồi bấm “Chọn xong ↓” để xuống ngay phần gửi đơn, điền tên và số điện thoại, bấm “Gửi đơn qua Zalo”. Đơn được sao chép, bạn mở Zalo và dán vào; em gọi lại xác nhận rồi mới làm. Trang không thu tiền.</li>
           <li><b>Nhật ký bếp:</b> lọc theo chủ đề hoặc theo năm, bấm vào bài để đọc hết.</li>
-          <li><b>Kênh YouTube:</b> em có kênh <a href="https://www.youtube.com/@bepcoky" target="_blank" rel="noopener">Bếp Cô Kỹ · @bepcoky</a> – Thứ Hai Nấu lành, Thứ Tư Chọn đúng, Thứ Sáu Mâm cơm cả nhà, Chủ nhật Bí mật của… <a href="youtube/">Xem lịch và đăng ký</a>.</li>
+          <li><b>Kênh YouTube:</b> em có kênh <a href="https://www.youtube.com/@bepcoky" target="_blank" rel="noopener">Bếp Cô Kỹ · @bepcoky</a>, video đầu tiên đang được chuẩn bị. <a href="youtube/">Xem kênh và đăng ký</a>.</li>
           <li><b>Cùng Cô Kỹ:</b> chọn từng ô (Học tiếng Anh, Kiểm chứng thông tin…). Ở Học tiếng Anh, bấm “Nghe” để máy đọc – cần bật âm lượng.</li>
         </ul>
       </div>
@@ -1079,7 +1065,6 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
         <li><b>An toàn thực phẩm:</b> nấu chín kỹ thịt, cá, trứng; bảo quản lạnh đúng cách; thức ăn để ngoài lâu thì bỏ. Cẩn thận hơn với trẻ nhỏ, phụ nữ mang thai, người cao tuổi, người suy giảm miễn dịch.</li>
         <li><b>Người có bệnh</b> (tiểu đường, huyết áp, gout, thận, tim mạch…) hỏi bác sĩ trước khi đổi chế độ ăn.</li>
         <li><b>Sức khỏe, làm đẹp, kiểm chứng thông tin:</b> em tổng hợp và kể theo trải nghiệm cá nhân, có thể chưa đầy đủ; quyết định quan trọng hãy hỏi người có chuyên môn.</li>
-        <li><b>Liên kết tiếp thị:</b> một số link trong mục “Em giới thiệu” là link tiếp thị Shopee; em có thể nhận hoa hồng, giá bạn trả không đổi.</li>
         <li><b>Món nhà làm:</b> giá, khối lượng, cách giao và đổi trả em báo khi gọi xác nhận đơn.</li>
         <li>Ảnh món ăn có thể khác món bạn nấu hoặc nhận.</li>
       </ul>
@@ -1099,17 +1084,18 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
 <dialog id="dlg" aria-labelledby="dlgT">
   <button class="x" type="button" id="dlgX" aria-label="Đóng">×</button>
   <div class="gal" id="dlgG"></div>
-  <div class="b"><p class="when" id="dlgD"></p><h3 id="dlgT"></h3><div class="txt" id="dlgB"></div><div id="dlgL" class="row"></div></div>
+  <div class="b"><p class="when" id="dlgD"></p><h3 id="dlgT"></h3><div class="txt" id="dlgB"></div><div id="dlgDem"></div><div id="dlgL" class="row"></div></div>
 </dialog>
 
-<script src="bai-viet.js?v=20261203b"></script>
+<script src="bai-viet.js?v=20261207c"></script>
 <script src="tu-vung.js"></script>
 <script src="tieng-anh.js"></script>
-<script src="gioi-thieu.js"></script>
-<script src="kien-thuc.js"></script>
+<script src="gioi-thieu.js?v=20261207a"></script>
+<script src="kien-thuc.js?v=20261207c"></script>
 <script src="lich.js"></script>
 <script src="loi-chao.js"></script>
 <script src="cau-hinh.js"></script>
+<script src="bai-dem.js?v=1"></script>
 <script>
 {
 const $=s=>document.querySelector(s);
@@ -1248,7 +1234,7 @@ const posts=$('#posts');
 const bo=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase();
 D.forEach(p=>p.k=bo(p.t+' '+p.x));let dq='';
 const list=()=>D.filter(p=>(fc==='all'||p.c===fc)&&(fy==='all'||p.d.startsWith(fy))&&(!dq||p.k.includes(dq)));
-const render=()=>{const L=list();posts.innerHTML=L.slice(0,shown).map(p=>`<button class="post" type="button" data-i="${D.indexOf(p)}">${p.img[0]?`<img src="img/${esc(p.img[0])}" alt="" loading="lazy">`:`<div class="noimg">${esc(p.t)}</div>`}<div class="b"><span class="when">${esc(MUC[p.c]||'')}${when(p)?' · '+esc(when(p)):''}</span><h3>${esc(p.t)}</h3><p>${esc(p.x.split('\n')[0])}</p><span class="more">Đọc tiếp</span></div></button>`).join('')||'<p>Chưa có bài trong mục này.</p>';
+const render=()=>{const L=list();posts.innerHTML=L.slice(0,shown).map(p=>`<button class="post" type="button" data-i="${D.indexOf(p)}">${p.img[0]?`<img src="img/${esc(p.img[0])}" alt="" loading="lazy">`:`<div class="noimg">${esc(p.t)}</div>`}<div class="b"><span class="when">${esc(MUC[p.c]||'')}${when(p)?' · '+esc(when(p)):''}</span><h3>${esc(p.t)}</h3><p>${esc(p.x.split('\n')[0])}</p><span class="more">Đọc tiếp</span><span data-bai-so="nk-${esc(p.key)}"></span></div></button>`).join('')||'<p>Chưa có bài trong mục này.</p>';if(window.BaiDem)BaiDem.dien(posts);
  $('#more').hidden=L.length<=shown};
 render();
 $('#filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;fc=b.dataset.f;shown=8;$('#filters').querySelectorAll('button').forEach(o=>o.setAttribute('aria-pressed',o===b));render()});
@@ -1256,8 +1242,8 @@ $('#years').addEventListener('click',e=>{const b=e.target.closest('button');if(!
 $('#more').addEventListener('click',()=>{shown+=8;render()});
 $('#dq').addEventListener('input',e=>{dq=bo(e.target.value.trim());shown=8;render()});
 const dlg=$('#dlg');
-const openPost=p=>{if(!p)return;$('#dlgT').textContent=p.t;$('#dlgD').textContent=when(p);$('#dlgB').textContent=p.x;$('#dlgL').innerHTML=(p.lk?`<a class="btn" href="${esc(p.lk.href)}">${esc(p.lk.chu||'Xem tiếp')}</a> `:'')+`<button type="button" class="btn ghost" id="dlgShare">🔗 Chép link bài này</button>`;$('#dlgG').innerHTML=p.img.map(s=>`<img src="img/${esc(s)}" alt="${esc(p.t)}">`).join('');
- $('#dlgShare').onclick=()=>{const u=location.origin+location.pathname+'#bai='+p.key,b=$('#dlgShare');(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>{b.textContent='✓ Đã chép link – dán vào Zalo, Facebook'}).catch(()=>{prompt('Chép link bài:',u)})};
+const openPost=p=>{if(!p)return;$('#dlgT').textContent=p.t;$('#dlgD').textContent=when(p);$('#dlgB').textContent=p.x;$('#dlgL').innerHTML=(p.lk?`<a class="btn" href="${esc(p.lk.href)}">${esc(p.lk.chu||'Xem tiếp')}</a> `:'')+'';$('#dlgG').innerHTML=p.img.map(s=>`<img src="img/${esc(s)}" alt="${esc(p.t)}">`).join('');
+ if(window.BaiDem)BaiDem.gan($('#dlgDem'),{id:'nk-'+p.key,title:p.t,hash:'#bai='+p.key,loi:'Bài hay thì các bác thả tim, gửi cho người thân nhé.'});
  try{dlg.showModal()}catch(err){dlg.setAttribute('open','')}};
 window.moBai=k=>openPost(D.find(p=>p.key===k));
 posts.addEventListener('click',e=>{const b=e.target.closest('.post');if(!b)return;openPost(D[b.dataset.i])});
@@ -1318,14 +1304,11 @@ const drawVF=()=>{$('#vfs').innerHTML=VF.filter(f=>vk==='all'||f.k===vk).map(f=>
 drawVF();
 $('#vfFilter').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;vk=b.dataset.k;$('#vfFilter').querySelectorAll('button').forEach(o=>o.setAttribute('aria-pressed',o===b));drawVF()});
 
-/* ===== Đồ em dùng & giới thiệu ===== */
+/* ===== Đồ em dùng ===== */
 const G=Array.isArray(window.GIOI_THIEU)?window.GIOI_THIEU:[];
-const AFF='Đây là món em dùng thấy hay nên giới thiệu. Link là link tiếp thị liên kết Shopee: mua qua link em nhận hoa hồng nhỏ, giá bạn trả không đổi.';
-const linkBtn=g=>/^https:\/\//.test(g.link||'')?`<a class="btn" href="${esc(g.link)}" target="_blank" rel="noopener sponsored">Xem trên Shopee</a>`:`<span class="btn ghost off" aria-disabled="true">Link Shopee đang cập nhật</span>`;
 $('#gear').innerHTML=G.map((g,i)=>`<figure${g.bai?` class="has" tabindex="0" role="button" data-g="${i}"`:''}><img src="img/${esc(g.anh)}" alt="${esc(g.ten)}" loading="lazy"><figcaption><b>${esc(g.ten)}</b>${esc(g.ngan)}${g.bai?'<span class="more">Đọc bài giới thiệu</span>':''}</figcaption></figure>`).join('');
-$('#reviews').innerHTML=G.map((g,i)=>g.bai?`<article class="rv"><img src="img/${esc(g.anh)}" alt="${esc(g.ten)}" loading="lazy"><div><span class="when">${g.ngay?esc(fmt(g.ngay))+' · ':''}Em giới thiệu</span><h3>${esc(g.ten)}</h3><p>${esc(g.bai.split('\n')[0])}</p><div class="row"><button class="btn ghost" type="button" data-g="${i}">Đọc cả bài</button>${linkBtn(g)}</div></div></article>`:'').join('')||'<p>Chưa có bài giới thiệu.</p>';
-const openG=i=>{const g=G[i];$('#dlgT').textContent=g.ten;$('#dlgD').textContent='Đồ Cô Kỹ giới thiệu';$('#dlgB').textContent=g.bai;$('#dlgG').innerHTML=`<img src="img/${esc(g.anh)}" alt="${esc(g.ten)}">`;$('#dlgL').innerHTML=`<p class="aff small">${AFF}</p>${linkBtn(g)}`;try{dlg.showModal()}catch(err){dlg.setAttribute('open','')}};
-document.addEventListener('click',e=>{const t=e.target.closest('[data-g]');if(t&&(t.closest('#gear')||t.closest('#reviews')))openG(+t.dataset.g)});
+const openG=i=>{const g=G[i];$('#dlgT').textContent=g.ten;$('#dlgD').textContent='Đồ Cô Kỹ giới thiệu';$('#dlgB').textContent=g.bai;$('#dlgG').innerHTML=`<img src="img/${esc(g.anh)}" alt="${esc(g.ten)}">`;$('#dlgL').innerHTML='';if(window.BaiDem)BaiDem.gan($('#dlgDem'),{id:'do-'+BaiDem.id(g.ten),title:g.ten+' – Đồ Cô Kỹ dùng',hash:'#cung-do-dung'});try{dlg.showModal()}catch(err){dlg.setAttribute('open','')}};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-g]');if(t&&t.closest('#gear'))openG(+t.dataset.g)});
 $('#gear').addEventListener('keydown',e=>{const t=e.target.closest('[data-g]');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openG(+t.dataset.g)}});
 
 /* ===== các phiếu → tin nhắn Zalo ===== */
@@ -1359,7 +1342,7 @@ $('#yr').textContent=new Date().getFullYear();
 {const KT=window.KIEN_THUC||[],MU=window.KIEN_THUC_MUC||[],box=$('#ktList'),fb=$('#ktMuc');let cur='all';
  const ten=k=>(MU.find(m=>m.k===k)||{}).t||'';
  const ve=()=>{const ds=KT.filter(x=>cur==='all'||x.muc===cur).slice(0,6);
-  box.innerHTML=ds.map(x=>`<a class="kc" href="kien-thuc/${x.slug}.html">${x.anh?`<img src="img/kien-thuc/${x.anh}" alt="" loading="lazy">`:''}<div class="b"><span class="tg">${ten(x.muc)}</span><h3>${x.tieu_de}</h3><p>${x.tom_tat}</p></div></a>`).join('')};
+  box.innerHTML=ds.map(x=>`<a class="kc" href="kien-thuc/${x.slug}.html">${x.anh?`<img src="img/kien-thuc/${x.anh}" alt="" loading="lazy">`:''}<div class="b"><span class="tg">${ten(x.muc)}</span><h3>${x.tieu_de}</h3><p>${x.tom_tat}</p><span data-bai-so="kt-${x.slug}"></span></div></a>`).join('');if(window.BaiDem)BaiDem.dien(box)};
  fb.innerHTML=`<button type="button" data-k="all" aria-pressed="true">Tất cả (${KT.length})</button>`+MU.map(m=>{const n=KT.filter(x=>x.muc===m.k).length;return n?`<button type="button" data-k="${m.k}" aria-pressed="false">${m.ic} ${m.t} (${n})</button>`:`<button type="button" class="soon" disabled title="Em đang tìm hiểu, sắp có bài">${m.ic} ${m.t} · sắp có</button>`}).join('');
  fb.addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(!b)return;cur=b.dataset.k;fb.querySelectorAll('button[data-k]').forEach(x=>x.setAttribute('aria-pressed',x===b));ve()});ve();}
 

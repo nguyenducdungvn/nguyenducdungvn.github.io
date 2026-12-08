@@ -6,7 +6,6 @@ anh: oc-buou-nhoi.jpg
 chu_thich_anh: Ốc bươu nhồi hấp lá gừng, cọng sả – ảnh minh họa
 tom_tat: Băm để hết dai, giò sống để nhân không rã, nấm hương để ngọt gấp đôi – và hấp chín kỹ vì con ốc nước ngọt không đùa được đâu.
 ngay: 2026-11-26
-link: sa-tuoi
 tham_khao: Ý tưởng từ bài chia sẻ của anh Dinh Phong Nguyen (facebook.com/aaron.amrak); CDC (Mỹ) về giun phổi chuột Angiostrongylus cantonensis; Bảng thành phần thực phẩm Việt Nam.
 ---
 Các bác ơi, ốc ngày xưa là món của nhà nghèo đồng chiêm: cua, cáy, tép, ốc mò ngoài ruộng về là có bữa. Đến lúc ai đó nghĩ ra cho thêm thịt, nấm hương, băm băm nhồi nhồi vào vỏ thì con ốc mới được “lên đời” thành món đãi khách. Mà công thì thôi rồi, ngồi khêu ốc với băm nhân cũng đủ mỏi lưng như em bóc chục cân hành 😂
@@ -48,6 +47,5 @@ Thế nên món ốc nào cũng đi cùng gừng, sả, tiêu, ớt cho “ấm�
 
 Thịt ốc bươu khoảng 11–12 g đạm trong 100 g, rất ít mỡ, lại nhiều canxi hơn thịt lợn thịt bò. Ăn vừa phải thì là món ngon lành mạnh.
 
-Tối nay nhà ai làm ốc nhồi thì nhớ phần em một con nhé 😜 Thiếu sả tươi thì chị em tham khảo ở dưới ạ.
+Tối nay nhà ai làm ốc nhồi thì nhớ phần em một con nhé 😜
 
-{{mua}}

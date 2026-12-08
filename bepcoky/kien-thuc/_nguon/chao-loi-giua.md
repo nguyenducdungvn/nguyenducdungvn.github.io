@@ -6,7 +6,6 @@ anh: chao-loi-giua.jpg
 chu_thich_anh: Chảo nguội đổ dầu, dầu dồn ra viền – chưa chắc đã là chảo hỏng
 tom_tat: Có chảo cong vì sốc nhiệt, có chảo được làm lõm sẵn cho bếp từ. Ba cách thử ngay ở nhà để khỏi vứt oan cái chảo.
 ngay: 2026-11-26
-link: chao
 tham_khao: Ý tưởng từ bài chia sẻ của anh Dinh Phong Nguyen (facebook.com/aaron.amrak); hệ số giãn nở nhiệt của nhôm và thép không gỉ (sổ tay vật liệu).
 ---
 Chị em nào từng gặp cảnh này chưa: đổ tí dầu vào chảo, dầu chạy tuột ra hết viền, giữa chảo khô trơ như sân phơi thóc. Thế là phán luôn: chảo cong rồi, vứt! Khoan đã các mom ơi, có hai trường hợp, mà một trong hai là nhà sản xuất **cố tình** làm thế đấy ạ 😜
@@ -42,6 +41,5 @@ Thế nên nhiều hãng làm sẵn đáy **hơi lõm vào trong** khi còn ngu�
 
 Lần sau thấy dầu chạy ra viền, đun lên đã rồi hẵng kết tội cái chảo nhé các bác 😂
 
-Còn loại chảo dưới đây là chân ái của các chef, nhưng không dành cho người nội trợ thiếu kiên nhẫn đâu ạ – phải chịu khó làm nóng, chịu khó lau dầu thì nó mới chiều mình.
+Còn chảo thép, chảo gang dày là chân ái của các chef, nhưng không dành cho người nội trợ thiếu kiên nhẫn đâu ạ – phải chịu khó làm nóng, chịu khó lau dầu thì nó mới chiều mình.
 
-{{mua}}

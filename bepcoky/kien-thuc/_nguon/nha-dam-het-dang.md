@@ -8,7 +8,6 @@ anh2: nha-dam-hat-luu.jpg
 chu_thich_anh2: Nha đam cắt hạt lựu trong veo – lần này không đắng
 tom_tat: Vị đắng nằm ở lớp nhựa vàng sát vỏ, chất này còn gây đau bụng, tiêu chảy. Bỏ vỏ cho sạch, xả hết nhựa là phần thịt trong veo ăn mát miệng.
 ngay: 2026-11-27
-link:
 tham_khao: Bài Facebook của Cô Kỹ (16/02, 17/01, 24/04/2026); Trung tâm Quốc gia về Sức khỏe Bổ sung và Tích hợp Hoa Kỳ (NCCIH) – trang Aloe Vera; Viện Khoa học Sức khỏe Môi trường Hoa Kỳ (NIEHS) – trang Aloe; quyết định năm 2002 của FDA về thuốc nhuận tràng chứa nhựa lô hội.
 ---
 Cây nha đam nhà em được em gái tặng, càng chăm càng to, to đến mức em phải thay chậu, rồi đến Tết năm nay nó còn ra cả hoa – 46 mùa xuân em mới được tận mắt nhìn thấy nha đam ra hoa đấy các bác ạ 😂 Bẹ nặng quá cây nghiêng siêu vẹo, thế là em “giải thoát” cho nó mấy bẹ để làm sữa chua nha đam ăn cho ngập răng.
@@ -41,3 +40,5 @@ Xong là làm được đủ món: sữa chua nha đam hạt chia như em, chè 
 Còn em thì vẫn kiểu nhà em đấy: ăn món gì là ăn liền cho chán, xong một thời gian dài mới dám ăn lại 😂😂😂
 
 *Kinh nghiệm bếp nhà, không thay tư vấn bác sĩ. Thông tin về nhựa lô hội theo NCCIH và NIEHS (Hoa Kỳ).*
+
+<div class="gieo-mam"><p>🌱 <b>Muốn tìm hiểu kỹ hơn?</b> Các bác muốn tìm hiểu nhiều hơn về sức khỏe – cơ thể cần gì, vì sao lại cần – thì sang trang <a href="https://gieomamsuckhoe.com" target="_blank" rel="noopener">Gieo Mầm Sức Khỏe</a> xem nhé.</p></div>

@@ -78,3 +78,5 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 .logo small{display:block;font:400 12px "Be Vietnam Pro",sans-serif;color:var(--mute)}
 .back{font-size:14.5px;text-decoration:none;padding:8px 12px;border-radius:10px;background:var(--band);color:var(--ink);white-space:nowrap;min-height:40px;display:inline-flex;align-items:center}
 @media(min-width:900px){.nav{top:57px}}
+.gieo-mam{margin:28px 0 0;padding:14px 18px;border-radius:14px;background:light-dark(#e6f4ec,#14261d);border-left:5px solid #0F8A5F}
+.gieo-mam p{margin:0}.gieo-mam a{color:light-dark(#0F8A5F,#5fd3a0);font-weight:700}

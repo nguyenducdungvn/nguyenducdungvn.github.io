@@ -8,7 +8,6 @@ anh2: kim-chi-thung.jpg
 chu_thich_anh2: Một giờ đêm mới xong thùng kim chi này các bác ạ
 tom_tat: Mẻ 40–50 kg, làm đến 2 giờ sáng, có mẻ lỡ tay mặn phải lên xin lỗi quý zị. Kinh nghiệm bếp nhà và mấy điều nên biết khi cất kim chi trong tủ lạnh.
 ngay: 2026-11-27
-link:
 tham_khao: Bài Facebook của Cô Kỹ (01–04/2026); hướng dẫn làm và bảo quản kim chi của Đại học Colorado State (Food Smart Colorado); khuyến cáo bảo quản lạnh 0–4 °C của các nhà sản xuất tủ kim chi.
 ---
 ☘️📌♻️ Nhiều chị em ăn kim chi em Kỹ làm rồi là bảo “mua ngoài không nuốt được”, cứ Tết đến xuân về lại nô nức nhắn em: “làm kim chi đi em thèm lắm rồi”. Em thì nói thật luôn: em làm vì đam mê, nêm nếm theo khẩu vị nhà em chứ **không theo công thức từng gam** nào cả. Thế mà mấy năm nay chị em vẫn trung thành, em quý lắm ạ 🥰

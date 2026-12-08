@@ -75,3 +75,5 @@ Có điểm nào không ổn thì đừng dùng, chụp ảnh và đề nghị �
 - **Mỹ phẩm:** ghi ngày mở nắp lên hộp. Biểu tượng hũ mở nắp ghi "12M" là nên dùng hết trong 12 tháng sau khi mở.
 - **Trẻ em:** cất mọi viên uống, nhất là viên sắt và vitamin dạng kẹo, xa tầm tay trẻ.
 - **Đổi màu, đổi mùi, dính, chảy** thì bỏ, dù chưa hết hạn.
+
+<div class="gieo-mam"><p>🌱 <b>Muốn tìm hiểu kỹ hơn?</b> Phần chọn hãng, đọc nhãn em học từ Bác sĩ Trần Văn Phúc (số 0122, 0141). Các bác muốn xem kỹ hơn thì sang trang <a href="https://gieomamsuckhoe.com/mam-hieu/#tra-cuu" target="_blank" rel="noopener">Gieo Mầm Sức Khỏe</a> – nơi tra cứu các buổi phát sóng của bác sĩ và nhiều kiến thức sức khỏe khác nhé.</p></div>

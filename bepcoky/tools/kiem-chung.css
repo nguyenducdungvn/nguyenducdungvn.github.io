@@ -38,3 +38,5 @@ footer a{color:var(--mute)}
 .app h2{margin:0 0 .3em;font-size:22px}
 .app p{margin:.4em 0}
 @media(max-width:480px){.app{flex-direction:column}}
+.gieo-mam{margin:28px 0 0;padding:14px 18px;border-radius:14px;background:light-dark(#e6f4ec,#14261d);border-left:5px solid #0F8A5F}
+.gieo-mam p{margin:0}.gieo-mam a{color:light-dark(#0F8A5F,#5fd3a0);font-weight:700}

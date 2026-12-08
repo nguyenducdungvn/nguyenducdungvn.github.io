@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Be Vietnam Pro, Arial, sans-serif">
+<rect width="800" height="500" fill="#fff8ec"/>
+<text x="400" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#A8231A">Nấu trứng cách nào bổ nhất?</text>
+<text x="400" y="72" text-anchor="middle" font-size="15" fill="#6d5a50">Xếp từ nên ăn thường xuyên đến nên tránh</text>
+<g font-size="18" fill="#2a1a14">
+<rect x="60" y="92" width="680" height="72" rx="18" fill="#e4f4e0" stroke="#3DBE8B" stroke-width="3"/>
+<text x="84" y="137" font-size="30">🥚</text><text x="130" y="122" font-weight="700">Luộc, hấp, chần chín vừa</text><text x="130" y="148" font-size="15">Không thêm dầu, đạm dễ tiêu, giữ trọn lòng đỏ – ăn hằng ngày</text>
+<rect x="60" y="176" width="680" height="72" rx="18" fill="#fbe3c0" stroke="#F2A93B" stroke-width="3"/>
+<text x="84" y="221" font-size="30">🍳</text><text x="130" y="206" font-weight="700">Bác, ốp, chiên ít dầu, lửa vừa</text><text x="130" y="232" font-size="15">Vẫn tốt – chỉ cần ít dầu, không để cháy cạnh</text>
+<rect x="60" y="260" width="680" height="72" rx="18" fill="#ffe0d8" stroke="#D9472F" stroke-width="3"/>
+<text x="84" y="305" font-size="30">🔥</text><text x="130" y="290" font-weight="700">Rán giòn cháy cạnh, kho đi kho lại</text><text x="130" y="316" font-size="15">Ngấm nhiều dầu, mặn, có phần cháy khét – thỉnh thoảng thôi</text>
+<rect x="60" y="344" width="680" height="72" rx="18" fill="#fff" stroke="#A8231A" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="84" y="389" font-size="30">⚠️</text><text x="130" y="374" font-weight="700" fill="#A8231A">Trứng sống, lòng đào còn chảy</text><text x="130" y="400" font-size="15">Đạm hấp thu kém hơn nhiều, nguy cơ vi khuẩn Salmonella – không nên</text>
+</g>
+<text x="400" y="462" text-anchor="middle" font-size="16" fill="#2a1a14"><tspan font-weight="700">Người khỏe ~1 quả/ngày</tspan> · ăn cả lòng trắng lẫn lòng đỏ · mỡ máu cao hỏi bác sĩ</text>
+</svg>

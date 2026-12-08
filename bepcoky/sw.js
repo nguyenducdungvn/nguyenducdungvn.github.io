@@ -3,10 +3,11 @@
    - Trang, chữ, danh sách bài (html, js, css, json, manifest): lấy MẠNG TRƯỚC → bài mới hiện ngay;
      mất mạng mới dùng bản đã lưu.
    - Ảnh, phông chữ: dùng bản đã lưu cho nhanh, đồng thời tải bản mới về thay.
-   - Không đụng tới địa chỉ ngoài (Zalo, YouTube, máy đếm, Worker bếp nghỉ) và trang quan-ly.
+   - Không đụng tới địa chỉ ngoài (Zalo, YouTube, máy đếm bep-dem và Worker bếp nghỉ ở workers.dev) và trang quan-ly.
+     Lượt xem, tim của bài (bai-dem.js) luôn hỏi thẳng Worker, không bao giờ lấy bản lưu.
    Đổi cách lưu thì tăng PHIEN_BAN. */
-const PHIEN_BAN = 'bepcoky-2026-12-03b';
-const LUU_SAN = ['./', 'index.html', 'bai-viet.js', 'tin-moi.js', 'menu-do-vat.js', 'manifest.webmanifest',
+const PHIEN_BAN = 'bepcoky-2026-12-07e';
+const LUU_SAN = ['./', 'index.html', 'bai-viet.js', 'tin-moi.js', 'menu-do-vat.js', 'bai-dem.js', 'manifest.webmanifest',
   'favicon.svg', 'img/icon-192.png', 'img/icon-512.png', 'img/icon-maskable-512.png', 'img/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {

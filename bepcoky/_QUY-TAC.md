@@ -20,7 +20,8 @@ Tệp này bắt đầu bằng dấu gạch dưới nên không hiện trên tra
 ## Bài viết
 - Nhật ký bếp lấy từ `bai-viet.js` – chỉ `muc` `bep` và `ban`. Bài cũ từ Facebook ghi **đúng ngày đăng gốc** (trường `ngay`), không bịa ngày, không bịa bài.
 - Bài sức khỏe, làm đẹp, kiểm chứng: nói theo trải nghiệm cá nhân hoặc khuyến cáo chính thống, ghi nguồn khi dùng kiến thức người khác.
-- Bài có link mua hàng: ghi rõ là link tiếp thị Shopee, dùng `rel="sponsored noopener"` (trang tự gắn khi điền vào `gioi-thieu.js`).
+- **Bài dựa trên Bs. Trần Văn Phúc hoặc về sức khỏe:** cuối bài có khung trỏ sang Gieo Mầm Sức Khỏe (gieomamsuckhoe.com), xem `giong-van.md` mục 8.
+- **Không làm tiếp thị liên kết (affiliate)** từ 07/12/2026: không gắn link Shopee/Lazada/TikTok tiếp thị, mã giới thiệu hay khung "mua ở đâu" vào bài. Các bài cũ đã gỡ hết (tệp `lien-ket.js` đã xóa).
 - Gửi bản nháp xem trước và được duyệt rồi mới đẩy lên.
 
 ## Đặt món
@@ -33,7 +34,7 @@ Tệp này bắt đầu bằng dấu gạch dưới nên không hiện trên tra
 - Số tài khoản ngân hàng/VietQR (mục Mời trà sữa) chỉ đưa lên khi Cô Kỹ đồng ý.
 
 ## Việc định kỳ
-- Mỗi tuần: xem bài mới đã lên trang, link Zalo/Shopee còn chạy.
+- Mỗi tuần: xem bài mới đã lên trang, link Zalo còn chạy.
 - Mỗi tháng: tải bản sao lưu (Code › Download ZIP).
 - Mỗi năm: xem lại phần Về em, thông tin liên hệ, gia hạn tên miền.
 

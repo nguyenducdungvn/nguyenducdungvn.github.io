@@ -6,7 +6,6 @@ anh: ly-thuong-thuc.svg
 chu_thich_anh: Nhìn – ngửi – nếm – hậu vị: bốn bước của người thưởng thức
 tom_tat: Mùi vị phần lớn nằm ở mũi chứ không ở lưỡi. Ly miệng hẹp, rót ít, ngửi kỹ, nhấp chậm, thêm vài giọt nước để mùi mở ra – và vì sao cho nhiều đá lại ít tan hơn.
 ngay: 2026-11-26
-link:
 tham_khao: The Pocket Guide To Whisky (tr. 17–19); Everything You Need to Know About Whisky; Luật Phòng, chống tác hại của rượu, bia 2019; WHO châu Âu (04/01/2023).
 ---
 Các bác chắc từng thấy người ta uống whisky mà cứ ngửi ngửi như thử nước hoa. Đọc sách xong em mới hiểu: người biết thưởng thức **uống chậm và uống ít hơn** người uống cho say rất nhiều – thế là em ưng ngay cái kiểu uống này 😂

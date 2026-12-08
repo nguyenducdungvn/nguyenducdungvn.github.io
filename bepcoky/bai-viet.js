@@ -20,19 +20,37 @@
    số điện thoại hay thông tin của khách vào đây.
    ========================================================= */
 window.BAI_VIET = [
+{ngay:"2026-12-07", muc:"bep", tieuDe:"Các loại gạo và cách chọn gạo: dẻo hay tơi, trắng hay lứt?", anh:["kien-thuc/hat-gao-bon-lop.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/chon-gao.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Gạo lứt, gạo mầm, gạo trắng hóa ra cùng từ một hạt thóc – chỉ khác nhau ở lớp cám, nơi giữ phần lớn chất xơ và vitamin B1.
+
+Bài mới của em: ba "họ" gạo dẻo – tơi, vì sao gạo càng dẻo đường huyết lên càng nhanh, 6 bước chọn gạo ở chợ, ăn gạo lứt thế nào cho vừa, và vì sao đừng tin mẹo "thử gạo nhựa".
+
+Chọn đúng hạt gạo là cả nhà được lợi cả đời các mom ạ 🥰`},
+
+{ngay:"2026-12-07", muc:"bep", tieuDe:"Quả trứng: chọn quả nào tươi, nấu kiểu nào bổ nhất?", anh:["kien-thuc/nau-trung-cach-nao-bo.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/chon-va-nau-trung.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Trứng gà ta có bổ hơn trứng công nghiệp? Lòng đỏ đỏ au có tốt hơn? Ăn sống mới "giữ chất"?
+
+Em gom bài giảng của Bác sĩ Trần Văn Phúc với tài liệu y khoa thành một bài: chọn trứng bằng mắt, tay và một bát nước; xếp hạng cách nấu từ bổ nhất đến nên tránh; ba món trứng chín vừa ngon mà bổ.
+
+Bật mí trước một câu: trứng nấu chín được hấp thu khoảng 91% lượng đạm, trứng sống chỉ khoảng một nửa. Ăn sống cho bổ là... phí của đấy các bác 😜`},
+
+{ngay:"2026-12-07", muc:"bep", tieuDe:"Cơm nguội để qua đêm đem rang: rang thật nóng vẫn chưa chắc an toàn", anh:["kien-thuc/com-nguoi-qua-dem.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/com-nguoi-qua-dem.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`"Cơm để qua đêm thì cứ rang thật nóng là sạch" – câu này đúng một nửa thôi các bác ạ.
+
+Vi khuẩn trong cơm nguội thì nấu nóng là chết, nhưng độc tố nó tiết ra lúc cơm nằm trên bàn lại chịu được tới 121°C, chảo rang nhà mình không phá nổi.
+
+Em viết hẳn một bài: vì sao lại thế, và 4 bước cất cơm thừa cho đúng – nguội trong 1 giờ, vào tủ lạnh, ăn trong 24 giờ, hâm một lần. Cất đúng thì cơm rang còn tơi và ngon hơn nữa 😜`},
+
 {ngay:"2026-11-28", muc:"bep", tieuDe:"Bếp Cô Kỹ có kênh YouTube rồi các bác ơi!", anh:["youtube-bepcoky-01.webp"], nguon:"Bếp Cô Kỹ",
 link:{href:"youtube/", chu:"▶ Đọc bài và bấm Đăng ký kênh"},
 noiDung:`Các bác ơi, Bếp Cô Kỹ mở kênh YouTube rồi ạ: Bếp Cô Kỹ – @bepcoky 🥰
 
 Chọn đúng · Nấu lành · Khỏe đẹp cả nhà. Kênh Gieo Mầm Sức Khỏe "gieo" hiểu biết về sức khỏe, còn em xin phần "chăm, nuôi lớn" hiểu biết ấy ngay trong căn bếp: đi chợ chọn đúng, soi nhãn, nấu và bảo quản cho lành để cả nhà khỏe từ trong, đẹp ra ngoài.
 
-Mỗi tuần em lên sóng 4 buổi:
-- Thứ Hai – Nấu lành: món nhà làm và vì sao em làm thế
-- Thứ Tư – Chọn đúng: đi chợ, soi nhãn, giải oan đồ bếp
-- Thứ Sáu – Mâm cơm cả nhà: món quê, bữa cơm nhà
-- Chủ nhật – Bí mật của…: chuyện đằng sau một gia vị
-
-01/12 em ra mắt trailer "Em là Kỹ – chào các bác". Các bác bấm Đăng ký kênh và bật chuông giúp em nhé, em cảm ơn nhiều ạ!
+Em đang quay và dựng những video đầu tiên, có video là em báo ngay ở đây. Các bác bấm Đăng ký kênh và bật chuông trước giúp em nhé, em cảm ơn nhiều ạ!
 
 Các bác muốn em làm video món gì, soi nhãn gì, để lại lời nhắn cho em nhé.`},
 

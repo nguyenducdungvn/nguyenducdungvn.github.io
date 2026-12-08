@@ -9,8 +9,8 @@ Chạy:   python3 _cong-cu/dung_kien_thuc.py      (cần: pip install markdown)
 Khối đầu bài:
   slug, tieu_de, muc (dung-cu | an-toan | nguyen-lieu | ruou-bia | nuoc-mam | gia-vi),
   anh, chu_thich_anh, anh2, chu_thich_anh2 (ảnh để trong img/kien-thuc/),
-  tom_tat, ngay (YYYY-MM-DD), link (khóa trong lien-ket.js, cách nhau dấu phẩy), tham_khao.
-Trong thân bài, chỗ ghi {{mua}} là nơi hiện nút Shopee (không ghi thì nút ở cuối bài).
+  tom_tat, ngay (YYYY-MM-DD), tham_khao.
+Từ 07/12/2026 trang không đặt link tiếp thị liên kết (affiliate) nữa: không có khung mua hàng.
 Thêm chuyên mục mới: thêm một dòng vào MUC bên dưới.
 """
 import glob, html, json, os, re, unicodedata
@@ -44,7 +44,6 @@ def doc(p):
             ra.append('')
         ra.append(l)
     meta['than'] = '\n'.join(ra)
-    meta['links'] = [x.strip() for x in meta.get('link', '').split(',') if x.strip()]
     return meta
 
 
@@ -87,8 +86,8 @@ def khung(tieu_de, mo_ta, url, anh_og, than, ve='../'):
 {than}
 </main>
 <footer><div class="wrap"><small>© 2026 Trần Thị Kỹ · bepcoky.com · <a href="{ve}#mien-tru">Miễn trừ trách nhiệm</a> · Zalo <a href="https://zalo.me/0342668311" target="_blank" rel="noopener">0342.668.311</a> · <a href="https://www.facebook.com/tran.ky.794" target="_blank" rel="noopener">Facebook Trần Thị Kỹ</a></small></div></footer>
-<script src="{ve}lien-ket.js"></script>
 <script src="{ve}giao-dien.js"></script>
+<script src="{ve}bai-dem.js?v=1" defer></script>
 </body>
 </html>
 '''
@@ -104,8 +103,7 @@ def dung():
                  key=lambda b: (b['ngay'], b['slug']), reverse=True)
     for b in bai:
         than = markdown.markdown(b['than'], extensions=['sane_lists'])
-        mua = f'<div class="mua" data-links="{e(",".join(b["links"]))}" hidden></div>' if b['links'] else ''
-        than = than.replace('<p>{{mua}}</p>', mua) if '{{mua}}' in than else than + mua
+        than = than.replace('<p>{{mua}}</p>', '')
         # chèn ảnh thứ hai sau đoạn mở đầu
         if b.get('anh2'):
             than = than.replace('</p>', '</p>' + hinh(b['anh2'], b.get('chu_thich_anh2', '')), 1)
@@ -116,13 +114,15 @@ def dung():
 <p class="tag">{e(TEN[b['muc']])}</p>
 <h1>{e(b['tieu_de'])}</h1>
 <p class="meta">Trần Thị Kỹ · {ngay_vn(b['ngay'])}</p>
+<div data-bai-dem="kt-{b['slug']}"></div>
 {hinh(b.get('anh'), b.get('chu_thich_anh', ''))}
 {than}
 <div class="note"><p><b>Em tham khảo:</b> {e(b.get('tham_khao', ''))}</p><p>Kinh nghiệm và kiến thức bếp nhà, em viết lại theo cách hiểu của em – không thay lời khuyên của bác sĩ, chuyên gia dinh dưỡng. Thấy chỗ nào chưa đúng, các bác nhắn em sửa nhé.</p></div>
+<div data-bai-dem="kt-{b['slug']}" data-loi="Bài có ích thì các bác thả tim, gửi cho người thân cùng đọc nhé."></div>
 {f'<div class="more"><h2>Cùng chuyên mục</h2><ul>{khac}</ul></div>' if khac else ''}
 <div class="cta"><a class="btn" href="./">Xem mọi bài kiến thức</a><a class="btn ghost" href="../#dat-hang">Đặt món Cô Kỹ làm</a></div>
 </article>'''
-        anh_og = 'img/kien-thuc/' + b['anh'] if b.get('anh', '').endswith('.jpg') else 'img/og/bepcoky.jpg'
+        anh_og = 'img/kien-thuc/' + b['anh'] if b.get('anh', '').endswith('.jpg') else 'img/og/bepcoky.jpg?v=2'
         open(os.path.join(GOC, 'kien-thuc', b['slug'] + '.html'), 'w', encoding='utf-8').write(
             khung(b['tieu_de'], b['tom_tat'], f'kien-thuc/{b["slug"]}.html', anh_og, noi))
 
@@ -133,7 +133,7 @@ def dung():
         the.append(f'<section id="{k}"><h2>{ic} {e(t)}</h2><p class="lead2">{e(gt)}</p>' + (
             '<div class="cards">' + ''.join(
                 f'<a class="card" href="{x["slug"]}.html">' + (f'<img src="../img/kien-thuc/{e(x["anh"])}" alt="" loading="lazy">' if x.get('anh') else '') +
-                f'<b>{e(x["tieu_de"])}</b><span>{e(x["tom_tat"])}</span></a>' for x in ds) + '</div>'
+                f'<b>{e(x["tieu_de"])}</b><span>{e(x["tom_tat"])}</span><span data-bai-so="kt-{x["slug"]}"></span></a>' for x in ds) + '</div>'
             if ds else '<p class="soon">Em đang tìm hiểu, sắp có bài các bác nhé.</p>') + '</section>')
     chips = ''.join(f'<a href="#{k}">{ic} {e(t)}</a>' for k, t, ic, _ in MUC)
     noi = f'''<p class="crumb"><a href="../">Trang chủ</a> › Kiến thức bếp</p>
@@ -142,7 +142,7 @@ def dung():
 <nav class="chips" aria-label="Chuyên mục">{chips}</nav>
 {''.join(the)}'''
     open(os.path.join(GOC, 'kien-thuc', 'index.html'), 'w', encoding='utf-8').write(
-        khung('Kiến thức bếp', 'Kiến thức bếp nhà kể theo giọng Cô Kỹ: dụng cụ, an toàn thực phẩm, nguyên liệu, rượu bia, nước mắm, gia vị.', 'kien-thuc/', 'img/og/bepcoky.jpg', noi))
+        khung('Kiến thức bếp', 'Kiến thức bếp nhà kể theo giọng Cô Kỹ: dụng cụ, an toàn thực phẩm, nguyên liệu, rượu bia, nước mắm, gia vị.', 'kien-thuc/', 'img/og/bepcoky.jpg?v=2', noi))
 
     # dữ liệu cho trang chủ
     ds = [{k: b.get(k, '') for k in ('slug', 'tieu_de', 'muc', 'anh', 'tom_tat', 'ngay')} for b in bai]

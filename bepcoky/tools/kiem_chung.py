@@ -70,7 +70,7 @@ def trang(b, tat_ca):
 <meta property="og:url" content="{url}">
 <meta property="og:title" content="{t}">
 <meta property="og:description" content="{d}">
-<meta property="og:image" content="{SITE}/img/og/bepcoky.jpg">
+<meta property="og:image" content="{SITE}/img/og/bepcoky.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -87,11 +87,13 @@ def trang(b, tat_ca):
 <p class="tag">Chậm lại một nhịp trước khi xuống tiền</p>
 <h1>{t}</h1>
 <p class="meta">Trần Thị Kỹ · {html.escape(b['ngay'])}</p>
+<div data-bai-dem="kc-{b['slug']}"></div>
 {body}
 <aside class="note">
 <p><b>Lưu ý:</b> Bài viết là trải nghiệm và tìm hiểu của em, tổng hợp từ nhãn sản phẩm, trang bán và tài liệu y khoa công khai, không thay lời khuyên của bác sĩ, dược sĩ. Người đang dùng thuốc, có bệnh, mang thai, cho con bú hỏi bác sĩ trước khi dùng bất cứ sản phẩm nào.</p>
 <p><b>Công khai:</b> em cũng bán hàng nhà làm online, nhưng bài này không nhận tiền hay quà của hãng hoặc người bán nào. Thấy chỗ nào em viết chưa đúng, các mom nhắn em để em sửa.</p>
 </aside>
+<div data-bai-dem="kc-{b['slug']}" data-loi="Thấy có ích thì các mom thả tim, gửi cho người thân trước khi họ xuống tiền nhé."></div>
 <section class="app">
 <img src="/img/soi-icon-192.png" alt="" width="64" height="64">
 <div><h2>Bạn muốn tự kiểm chứng?</h2>
@@ -106,12 +108,13 @@ def trang(b, tat_ca):
 </section>
 </main>
 <footer><div class="wrap"><small>© 2026 Trần Thị Kỹ · bepcoky.com · <a href="/#mien-tru">Miễn trừ trách nhiệm</a> · Zalo <a href="https://zalo.me/0342668311" target="_blank" rel="noopener">0342.668.311</a> · <a href="https://www.facebook.com/tran.ky.794" target="_blank" rel="noopener">Facebook Trần Thị Kỹ</a></small></div></footer>
+<script src="/bai-dem.js?v=1" defer></script>
 </body>
 </html>
 '''
 
 def danh_sach(bai):
-    the = ''.join(f'<a class="ck" href="kiem-chung/{b["slug"]}.html"><b>{html.escape(b["tieu_de"])}</b><span>{html.escape(b["mo_ta"])}</span></a>' for b in bai)
+    the = ''.join(f'<a class="ck" href="kiem-chung/{b["slug"]}.html"><b>{html.escape(b["tieu_de"])}</b><span>{html.escape(b["mo_ta"])}</span><span data-bai-so="kc-{b["slug"]}"></span></a>' for b in bai)
     return f'<!-- KIEM-CHUNG:BAT-DAU --><div class="cks">{the}</div><!-- KIEM-CHUNG:KET-THUC -->'
 
 def main():

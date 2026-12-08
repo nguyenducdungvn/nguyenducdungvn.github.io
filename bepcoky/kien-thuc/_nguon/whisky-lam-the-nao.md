@@ -6,7 +6,6 @@ anh: whisky-quy-trinh.svg
 chu_thich_anh: Sáu bước làm whisky mạch nha, vẽ lại theo cách em hiểu
 tom_tat: Ủ mầm, nghiền, nấu ra nước đường, lên men, chưng cất, ủ thùng gỗ sồi. Vì sao rượu trong thùng mỗi năm vơi đi một ít, và vì sao màu vàng là nhờ cái thùng.
 ngay: 2026-11-26
-link:
 tham_khao: The Pocket Guide To Whisky (tr. 15); Everything You Need to Know About Whisky (tr. 59 – angels' share); Whisky: Technology, Production and Marketing; The Handbook of Whisky (2012).
 ---
 Đọc đến phần làm whisky, em giật mình: **giống nấu rượu gạo nhà mình đến bảy phần** các bác ạ! Cũng ngâm hạt, cũng ủ men, cũng nấu cất. Chỉ khác ở đầu và ở cuối. Em kể theo từng bước như công thức nấu ăn cho dễ hình dung nhé.

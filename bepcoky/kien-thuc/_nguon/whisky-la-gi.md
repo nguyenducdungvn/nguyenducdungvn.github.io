@@ -6,7 +6,6 @@ anh: whisky-ban-do.svg
 chu_thich_anh: Năm "nhà" whisky lớn trên thế giới và kiểu rượu đặc trưng của từng nơi
 tom_tat: Whisky là rượu mạnh chưng cất từ ngũ cốc rồi ủ trong thùng gỗ. Single malt, blended, bourbon, rye khác nhau thế nào; vì sao có chai viết whisky, có chai viết whiskey.
 ngay: 2026-11-26
-link:
 tham_khao: The Pocket Guide To Whisky (tr. 10, 15, 30, 121); Everything You Need to Know About Whisky; The Handbook of Whisky (2012); Luật Phòng, chống tác hại của rượu, bia 2019.
 ---
 Các bác có để ý chai thì in “whisky”, chai lại in “whiskey” không? Không phải in sai chính tả đâu ạ 😂 Em đọc mấy cuốn sách chuyên về whisky rồi gom lại đây, kể theo kiểu nhà bếp cho dễ nhớ.

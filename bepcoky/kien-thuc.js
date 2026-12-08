@@ -2,6 +2,30 @@
 window.KIEN_THUC_MUC = [{"k": "dung-cu", "t": "Dụng cụ bếp", "ic": "🔪"}, {"k": "an-toan", "t": "An toàn thực phẩm", "ic": "🛡️"}, {"k": "nguyen-lieu", "t": "Nguyên liệu & món", "ic": "🥬"}, {"k": "ruou-bia", "t": "Rượu – bia", "ic": "🍶"}, {"k": "nuoc-mam", "t": "Nước mắm", "ic": "🐟"}, {"k": "gia-vi", "t": "Gia vị", "ic": "🌶️"}];
 window.KIEN_THUC = [
 {
+"slug": "com-nguoi-qua-dem",
+"tieu_de": "Cơm nguội để qua đêm đem rang: vì sao “rang thật nóng” vẫn không cứu được, và cất cơm thế nào cho đúng",
+"muc": "an-toan",
+"anh": "com-nguoi-qua-dem.svg",
+"tom_tat": "Thủ phạm là vi khuẩn Bacillus cereus: bào tử sống qua nồi cơm, độc tố chịu nhiệt nên rang lại không phá được. Cất đúng thì cơm nguội vẫn rang ngon, ăn yên tâm.",
+"ngay": "2026-12-07"
+},
+{
+"slug": "chon-va-nau-trung",
+"tieu_de": "Quả trứng: chọn quả nào tươi, nấu kiểu nào bổ nhất – luộc, hấp, rán hay ăn lòng đào?",
+"muc": "nguyen-lieu",
+"anh": "nau-trung-cach-nao-bo.svg",
+"tom_tat": "Trứng tươi thì vỏ ráp, thả nước nằm ngang dưới đáy. Bổ nhất là luộc, hấp, chần chín vừa; trứng sống đạm hấp thu kém hẳn. Không có loại trứng “thần kỳ”.",
+"ngay": "2026-12-07"
+},
+{
+"slug": "chon-gao",
+"tieu_de": "Các loại gạo và cách chọn gạo: hạt dài hay hạt tròn, gạo trắng hay gạo lứt, mua sao cho khỏi nhầm",
+"muc": "nguyen-lieu",
+"anh": "hat-gao-bon-lop.svg",
+"tom_tat": "Gạo lứt, gạo mầm, gạo trắng cùng từ một hạt thóc, khác nhau ở lớp cám. Gạo càng dẻo đường huyết lên càng nhanh. Không có “gạo nhựa” – mua gạo có nhãn rõ nơi sản xuất.",
+"ngay": "2026-12-07"
+},
+{
 "slug": "ruou-methanol",
 "tieu_de": "Rượu không nhãn và methanol: không ngửi, không nếm ra được – chỉ chọn đúng mới tránh được",
 "muc": "ruou-bia",

@@ -6,7 +6,6 @@ anh: vo-gao.svg
 chu_thich_anh: Vo gạo nhẹ tay (hình em vẽ)
 tom_tat: Chuyện bệnh tê phù của nhà giàu Nhật thời Edo, giải Nobel 1929 và lý do các cụ chỉ dặn khuấy nước một hai lần cho trôi bụi.
 ngay: 2026-11-26
-link:
 tham_khao: Ý tưởng từ bài chia sẻ của anh Dinh Phong Nguyen (facebook.com/aaron.amrak); giải Nobel Y học 1929 (Christiaan Eijkman); lịch sử bệnh beriberi trong hải quân Nhật (Takaki Kanehiro).
 ---
 Trên mạng đang có mấy cái clip “giặt gạo”: bóp, chà, kì cọ hạt gạo như giặt áo, thay nước năm sáu lần cho trong veo. Xem mà ngớ người các bác ạ 🤨 Ông bà mình ngày xưa đâu có dạy thế. Các cụ chỉ dặn: đổ nước vào khuấy một hai lần cho trôi bụi, trôi trấu là được, **đừng bóp chà**, kẻo mất hết chất.
@@ -40,3 +39,5 @@ Nói cho công bằng: phần lớn B1 đã mất từ lúc **xay xát** ở nh�
 Không đâu các mom. Nhà mình bây giờ ăn đủ thịt, đậu, rau thì hiếm ai thiếu B1 chỉ vì vo gạo. Rủi ro thật chỉ đến khi bữa ăn gần như chỉ có cơm trắng – đúng cái cảnh của nhà giàu Edo ngày xưa.
 
 Thế nhé, từ nay chị em cứ vo gạo nhẹ tay như các cụ dặn. Gạo nhà mình có phải áo đâu mà giặt 😂😂😂
+
+<div class="gieo-mam"><p>🌱 <b>Muốn tìm hiểu kỹ hơn?</b> Bác sĩ Trần Văn Phúc có hẳn một buổi về vitamin B1 (số 0107) và một buổi về chọn gạo (số 0069). Các bác muốn xem kỹ hơn thì sang trang <a href="https://gieomamsuckhoe.com/mam-hieu/#tra-cuu" target="_blank" rel="noopener">Gieo Mầm Sức Khỏe</a> – nơi tra cứu các buổi phát sóng của bác sĩ và nhiều kiến thức sức khỏe khác nhé.</p></div>

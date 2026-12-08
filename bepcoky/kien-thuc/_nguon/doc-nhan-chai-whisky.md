@@ -6,7 +6,6 @@ anh: nhan-chai-whisky.svg
 chu_thich_anh: Một nhãn chai whisky tưởng tượng, đánh dấu những chỗ nên đọc
 tom_tat: Tuổi ghi trên nhãn là tuổi của phần rượu trẻ nhất trong chai. Single malt, blended, cask strength, độ cồn, non chill-filtered – đọc được là đỡ mua nhầm, đỡ bị lóa vì cái hộp đẹp.
 ngay: 2026-11-26
-link:
 tham_khao: The Pocket Guide To Whisky (tr. 83, 111, 121 – bảng thuật ngữ); The Handbook of Whisky (2012); Everything You Need to Know About Whisky.
 ---
 Tết năm nào em cũng thấy cảnh các bác đứng trước kệ rượu, tay cầm hai hộp, mắt nhìn giá, miệng lẩm bẩm “chai nào hơn chai nào nhỉ?” 😂 Em cũng thế. Từ ngày đọc sách, em biết nhãn chai whisky thật ra **khá thật thà** – miễn mình biết đọc. Em ghi lại đây mấy chỗ nên nhìn.

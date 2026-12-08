@@ -40,3 +40,10 @@ Tóm tắt 3 dòng → cách làm / nội dung chính → lưu ý an toàn → n
 
 ## 7. Nhật ký bếp (`bai-viet.js`)
 Từ 03/12/2026 nhật ký bếp cũng viết theo giọng này (anh Dũng duyệt): giữ ngày đăng, ảnh, giá, sự kiện thật và câu cười về chuyện bếp; bỏ chồng con, tự giễu, than mệt kiểu hạ mình. Bài mới lấy từ Facebook: viết lại theo giọng này trước khi đưa lên; bản nặng chuyện riêng đăng ở Chuyện của Kỹ. Lời Facebook gốc xem lịch sử git trước ngày 03/12/2026.
+
+## 8. Trỏ sang Gieo Mầm Sức Khỏe (từ 07/12/2026, anh Dũng dặn)
+Bài nào dựa trên bài giảng của Bác sĩ Trần Văn Phúc, hoặc chạm chủ đề sức khỏe của trang Gieo Mầm Sức Khỏe (dinh dưỡng, vi chất, an toàn thực phẩm liên quan sức khỏe), thì cuối thân bài thêm khung:
+`<div class="gieo-mam"><p>🌱 <b>Muốn tìm hiểu kỹ hơn?</b> … sang trang <a href="…">Gieo Mầm Sức Khỏe</a> …</p></div>`
+- Dựa trên Bs. Phúc: nêu số buổi, link `https://gieomamsuckhoe.com/mam-hieu/#tra-cuu` (trang tra cứu các buổi phát sóng).
+- Chỉ liên quan sức khỏe: link `https://gieomamsuckhoe.com`.
+- CSS `.gieo-mam` có sẵn trong `_cong-cu/kien-thuc.css` và `tools/kiem-chung.css`. Gieo Mầm không phải trang của Bs. Phúc, đừng viết như vậy.

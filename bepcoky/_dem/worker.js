@@ -14,11 +14,12 @@
  *   POST /ping  {"site":"home","vid":"<mã máy>"}  -> giữ trạng thái "đang xem"
  *   GET  /stats?site=home                          -> chỉ xem số, không đếm
  *
- * Bài viết (từ bản 1.4.0 – 22/11/2026):
- *   POST /post/view {"slug":"ten-bai","vid":"<mã máy>"}            -> {"views":120,"likes":8,"liked":false}
- *        mỗi máy chỉ được tính 1 lượt xem cho mỗi bài (không đếm trùng khi tải lại)
+ * Bài viết (bản 07/12/2026 – mọi bài trên bepcoky.com, xem bai-dem.js):
+ *   POST /post/view {"slug":"kt-vo-gao","vid":"<mã máy>"}          -> {"views":120,"likes":8,"liked":false}
+ *        lượt xem cộng dồn: mỗi máy 1 lượt cho mỗi bài mỗi ngày (tải lại trong ngày không đếm thêm)
  *   POST /post/like {"slug":"ten-bai","vid":"<mã máy>","on":true}  -> bấm thích / bỏ thích
- *   GET  /post/stats?slugs=bai-a,bai-b                             -> số xem, số thích của nhiều bài
+ *   GET  /post/stats?slugs=bai-a,bai-b                             -> {"bai-a":{"views":..,"likes":..},...} (tối đa 100 bài)
+ *   Mã bài: kt-<tên> kiến thức, kc-<tên> kiểm chứng, ld-<tên> làm đẹp, nk-<mã> nhật ký, do-<tên> đồ em dùng.
  *
  * Cần gắn: D1 database với tên biến DB (Settings → Bindings).
  * Tùy chọn: Cron Trigger "0 18 * * *" để dọn dữ liệu cũ mỗi đêm (1 giờ sáng VN).
@@ -75,6 +76,18 @@ async function readStats(db, site, now) {
 }
 
 const SLUG_RE = /^[a-z0-9-]{3,80}$/;
+const VID_RE = /^[a-z0-9]{8,40}$/i;
+
+// Tự tạo bảng cho bài viết nếu chưa có (khỏi phải chạy lại schema.sql khi nâng cấp)
+let daTaoBang = false;
+async function taoBang(db) {
+  if (daTaoBang) return;
+  await db.batch([
+    db.prepare('CREATE TABLE IF NOT EXISTS totals (k TEXT PRIMARY KEY, n INTEGER NOT NULL DEFAULT 0) WITHOUT ROWID'),
+    db.prepare('CREATE TABLE IF NOT EXISTS post_marks (slug TEXT NOT NULL, vid TEXT NOT NULL, kind TEXT NOT NULL, ts INTEGER NOT NULL, PRIMARY KEY (slug, vid, kind)) WITHOUT ROWID')
+  ]);
+  daTaoBang = true;
+}
 
 async function postStats(db, slug, vid) {
   const q = [
@@ -95,7 +108,7 @@ async function readPostBody(request) {
     const slug = String(b.slug || '');
     const vid = String(b.vid || '');
     if (!SLUG_RE.test(slug)) return null;
-    if (!/^[a-z0-9]{8,40}$/i.test(vid)) return null;
+    if (!VID_RE.test(vid)) return null;
     return { slug, vid, on: b.on !== false };
   } catch (e) { return null; }
 }
@@ -106,7 +119,7 @@ async function readBody(request) {
     const site = String(b.site || '');
     const vid = String(b.vid || '');
     if (!SITES.includes(site)) return null;
-    if (!/^[a-z0-9]{8,40}$/i.test(vid)) return null;
+    if (!VID_RE.test(vid)) return null;
     return { site, vid };
   } catch (e) { return null; }
 }
@@ -126,13 +139,20 @@ export default {
         return json(await readStats(env.DB, site, now), origin);
       }
 
-      // ----- Bài viết: lượt xem, lượt thích -----
+      // ----- Bài viết: lượt xem (cộng dồn), lượt thích -----
       if (request.method === 'GET' && url.pathname === '/post/stats') {
-        const slugs = (url.searchParams.get('slugs') || '').split(',').filter((x) => SLUG_RE.test(x)).slice(0, 50);
-        const vid = url.searchParams.get('vid') || '';
-        const ok = /^[a-z0-9]{8,40}$/i.test(vid) ? vid : '';
+        await taoBang(env.DB);
+        const slugs = [...new Set((url.searchParams.get('slugs') || '').split(',').filter((x) => SLUG_RE.test(x)))].slice(0, 100);
         const out = {};
-        for (const sl of slugs) out[sl] = await postStats(env.DB, sl, ok);
+        for (const sl of slugs) out[sl] = { views: 0, likes: 0 };
+        if (slugs.length) {
+          const keys = slugs.flatMap((sl) => ['view:' + sl, 'like:' + sl]);
+          const r = await env.DB.prepare('SELECT k, n FROM totals WHERE k IN (' + keys.map(() => '?').join(',') + ')').bind(...keys).all();
+          for (const row of r.results || []) {
+            const i = row.k.indexOf(':'), loai = row.k.slice(0, i), sl = row.k.slice(i + 1);
+            if (out[sl]) out[sl][loai === 'view' ? 'views' : 'likes'] = Math.max(0, row.n || 0);
+          }
+        }
         return json(out, origin);
       }
 
@@ -140,13 +160,26 @@ export default {
         if (!allowedOrigin(origin)) return json({ error: 'origin' }, origin, 403);
         const b = await readPostBody(request);
         if (!b) return json({ error: 'bad request' }, origin, 400);
+        await taoBang(env.DB);
         const add = 'INSERT INTO totals (k, n) VALUES (?, ?) ON CONFLICT(k) DO UPDATE SET n = MAX(0, n + excluded.n)';
 
         if (url.pathname === '/post/view') {
-          const ins = await env.DB.prepare(
-            "INSERT OR IGNORE INTO post_marks (slug, vid, kind, ts) VALUES (?, ?, 'v', ?)"
-          ).bind(b.slug, b.vid, now).run();
-          if (ins.meta && ins.meta.changes > 0) await env.DB.prepare(add).bind('view:' + b.slug, 1).run();
+          // Cộng dồn: mỗi máy được tính 1 lượt cho mỗi bài trong MỘT NGÀY (giờ VN).
+          // Tải lại trang trong ngày không đếm thêm; hôm sau đọc lại thì tính thêm 1 lượt.
+          const cu = await env.DB.prepare(
+            "SELECT ts FROM post_marks WHERE slug = ? AND vid = ? AND kind = 'v'"
+          ).bind(b.slug, b.vid).first();
+          if (!cu) {
+            await env.DB.batch([
+              env.DB.prepare("INSERT OR IGNORE INTO post_marks (slug, vid, kind, ts) VALUES (?, ?, 'v', ?)").bind(b.slug, b.vid, now),
+              env.DB.prepare(add).bind('view:' + b.slug, 1)
+            ]);
+          } else if (vnDay(cu.ts) !== vnDay(now)) {
+            await env.DB.batch([
+              env.DB.prepare("UPDATE post_marks SET ts = ? WHERE slug = ? AND vid = ? AND kind = 'v'").bind(now, b.slug, b.vid),
+              env.DB.prepare(add).bind('view:' + b.slug, 1)
+            ]);
+          }
         } else if (b.on) {
           const ins = await env.DB.prepare(
             "INSERT OR IGNORE INTO post_marks (slug, vid, kind, ts) VALUES (?, ?, 'l', ?)"
@@ -213,9 +246,12 @@ export default {
   async scheduled(event, env) {
     const now = Date.now();
     const keepFrom = vnDay(now - 2 * 86400 * 1000);
+    await taoBang(env.DB);
     await env.DB.batch([
       env.DB.prepare('DELETE FROM visits WHERE day < ?').bind(keepFrom),
-      env.DB.prepare('DELETE FROM online WHERE ts < ?').bind(now - 3600 * 1000)
+      env.DB.prepare('DELETE FROM online WHERE ts < ?').bind(now - 3600 * 1000),
+      // dấu "đã xem hôm nay" của bài: quá 2 ngày thì bỏ (lượt xem cộng dồn vẫn giữ trong totals)
+      env.DB.prepare("DELETE FROM post_marks WHERE kind = 'v' AND ts < ?").bind(now - 2 * 86400 * 1000)
     ]);
   }
 };

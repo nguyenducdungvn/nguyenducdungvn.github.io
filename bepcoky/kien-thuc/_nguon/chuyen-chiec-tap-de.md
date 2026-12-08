@@ -8,7 +8,6 @@ chu_thich_anh: Tạp dề vải bạt dây chéo lưng, có túi và vòng treo 
 chu_thich_anh2: Tranh minh họa: tạp dề thời Ai Cập cổ và tạp dề Hội Tam Điểm
 tom_tat: Từ chữ “napron” bị đọc nhầm, tạp dề của thợ rèn, thợ đá, đầu bếp Pháp, thương nhân Nhật – đến chiếc tạp dề vải bạt của người làm nghề thủ công hôm nay.
 ngay: 2026-11-26
-link: tap-de
 tham_khao: Ý tưởng từ bài chia sẻ của anh Dinh Phong Nguyen (facebook.com/aaron.amrak); từ nguyên “apron” (Oxford English Dictionary).
 ---
 Chị em vào bếp có hay thắt tạp dề không ạ? Thắt dây vào là như bấm nút “bắt đầu làm việc” ấy. Thế mà chiếc tạp dề có cả một lịch sử dài thú vị lắm các bác ạ, em kể nghe nhé.
@@ -51,4 +50,3 @@ Thế kỷ 19, hai “tổ nghề” bếp Pháp là Carême rồi Escoffier chu
 
 Mấy nghìn năm rồi mà dáng tạp dề gần như chẳng đổi, vì việc của nó chẳng đổi: đứng giữa người thợ và cái nghề của họ. Với em thì nó đứng giữa em và chảo thịt chưng đang sôi lục bục 😂😂😂
 
-{{mua}}

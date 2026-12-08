@@ -56,3 +56,5 @@ Số liệu từ [Easypara](https://www.easypara.fr/manhae-pre-menopause-menopau
 
 - Không mua để trị nám hay "bù nội tiết".
 - Nếu muốn thử cho giai đoạn mãn kinh: chọn hàng có nhãn phụ, dùng một liệu rồi đánh giá. Tránh dùng nếu dị ứng hải sản, có bệnh gan hoặc đang dùng thuốc chống đông.
+
+<div class="gieo-mam"><p>🌱 <b>Muốn tìm hiểu kỹ hơn?</b> Mấy ý về omega-3 và sắt trong bài em dựa theo chương trình của Bác sĩ Trần Văn Phúc. Các bác muốn xem kỹ hơn thì sang trang <a href="https://gieomamsuckhoe.com/mam-hieu/#tra-cuu" target="_blank" rel="noopener">Gieo Mầm Sức Khỏe</a> – nơi tra cứu các buổi phát sóng của bác sĩ và nhiều kiến thức sức khỏe khác nhé.</p></div>

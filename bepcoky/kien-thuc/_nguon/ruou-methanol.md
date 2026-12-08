@@ -6,7 +6,6 @@ anh: ruou-methanol.svg
 chu_thich_anh: Hai ly rượu trông y hệt nhau – mắt, mũi, lưỡi đều không phân biệt được ly có methanol
 tom_tat: Methanol (cồn công nghiệp) lẫn trong rượu trôi nổi không màu, không mùi lạ, không vị lạ. Chỉ 30 ml đã có thể gây tử vong, triệu chứng đến muộn 12–24 giờ. Cách phòng duy nhất: chỉ mua rượu có nhãn, rõ nguồn gốc.
 ngay: 2026-12-03
-link:
 tham_khao: Cục An toàn thực phẩm – Bộ Y tế, khuyến cáo phòng ngộ độc rượu (báo SGGP 23/12/2024, VOH 24/12/2024); Bác sĩ Không biên giới (MSF), Methanol Poisoning – Things Health Professionals Need to Know và Fact sheet Q&A (methanolpoisoning.msf.org); MedlinePlus – Methanol poisoning (Thư viện Y khoa Quốc gia Hoa Kỳ); Luật Phòng, chống tác hại của rượu, bia 2019.
 ---
 Cuối năm là mùa cỗ bàn, mùa biếu rượu. Cũng là mùa báo chí lại đưa tin ngộ độc rượu. Bài này em viết ngắn, rõ, để các bác đọc một lần là nhớ – và nhớ cả cho người nhà.
@@ -59,3 +58,5 @@ Bệnh viện có thuốc giải và lọc máu, nhưng **chữa càng sớm cà
 Rượu thì em không khuyến khích ai uống, các bác biết rồi. Nhưng nếu có uống, **uống ít, uống rượu rõ nguồn, và đã uống thì không lái xe**. Chai rượu “quê” rẻ được vài chục nghìn mà đánh đổi cả đôi mắt thì lỗ to quý zị ạ.
 
 *Bài viết để tìm hiểu, không quảng cáo cho loại rượu hay thương hiệu nào; không thay cho tư vấn của bác sĩ. Uống rượu bia có thể gây tai nạn giao thông và ảnh hưởng sức khỏe thai nhi; người dưới 18 tuổi không uống rượu bia.*
+
+<div class="gieo-mam"><p>🌱 <b>Muốn tìm hiểu kỹ hơn?</b> Bác sĩ Trần Văn Phúc có một buổi về rượu độc: nhận biết, phòng tránh, xử trí (số 0044). Các bác muốn xem kỹ hơn thì sang trang <a href="https://gieomamsuckhoe.com/mam-hieu/#tra-cuu" target="_blank" rel="noopener">Gieo Mầm Sức Khỏe</a> – nơi tra cứu các buổi phát sóng của bác sĩ và nhiều kiến thức sức khỏe khác nhé.</p></div>
