@@ -6,7 +6,7 @@
    - Không đụng tới địa chỉ ngoài (Zalo, YouTube, máy đếm bep-dem và Worker bếp nghỉ ở workers.dev) và trang quan-ly.
      Lượt xem, tim của bài (bai-dem.js) luôn hỏi thẳng Worker, không bao giờ lấy bản lưu.
    Đổi cách lưu thì tăng PHIEN_BAN. */
-const PHIEN_BAN = 'bepcoky-2026-12-07e';
+const PHIEN_BAN = 'bepcoky-2026-12-09-shb';
 const LUU_SAN = ['./', 'index.html', 'bai-viet.js', 'tin-moi.js', 'menu-do-vat.js', 'bai-dem.js', 'manifest.webmanifest',
   'favicon.svg', 'img/icon-192.png', 'img/icon-512.png', 'img/icon-maskable-512.png', 'img/apple-touch-icon.png'];
 
