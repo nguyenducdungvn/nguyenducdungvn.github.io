@@ -2,6 +2,14 @@
 window.KIEN_THUC_MUC = [{"k": "dung-cu", "t": "Dụng cụ bếp", "ic": "🔪"}, {"k": "an-toan", "t": "An toàn thực phẩm", "ic": "🛡️"}, {"k": "nguyen-lieu", "t": "Nguyên liệu & món", "ic": "🥬"}, {"k": "ruou-bia", "t": "Rượu – bia", "ic": "🍶"}, {"k": "nuoc-mam", "t": "Nước mắm", "ic": "🐟"}, {"k": "gia-vi", "t": "Gia vị", "ic": "🌶️"}];
 window.KIEN_THUC = [
 {
+"slug": "chon-thit-lon",
+"tieu_de": "Chọn thịt lợn: thăn trong hay thăn ngoài, ba chỉ trên hay ba chỉ bụng, phần nào hợp món gì?",
+"muc": "nguyen-lieu",
+"anh": "vung-thit-lon.svg",
+"tom_tat": "Thăn có hai lớp, ba chỉ có hai tầng, thịt mông có ba loại. Xào thì thăn trong, chân vai trước; gói bánh chưng thì ba chỉ bụng; giã giò thì mông sấn. Miếng thịt tươi bất thường thì nên nghi.",
+"ngay": "2026-12-08"
+},
+{
 "slug": "com-nguoi-qua-dem",
 "tieu_de": "Cơm nguội để qua đêm đem rang: vì sao “rang thật nóng” vẫn không cứu được, và cất cơm thế nào cho đúng",
 "muc": "an-toan",
