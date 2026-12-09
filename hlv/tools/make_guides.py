@@ -13,7 +13,10 @@ def b(attr, val, txt, on=False, cls=''):
 def row(lab, inner):
     return f'<div class="row"><span class="lab">{lab}</span>{inner}</div>'
 
-SPORT_MORE = [('khoi-dong-va-gian-co-dung-cach', 'Khởi động và giãn cơ đúng cách', 'Thể thao · nên đọc trước khi ra sân'),
+SPORT_MORE = [('pickleball-cho-nguoi-moi', 'Pickleball: trò chơi của sự kiên nhẫn', 'Thể thao · đánh đôi · cho người mới'),
+              ('bong-chuyen-cho-nguoi-moi', 'Bóng chuyền: ba chạm và một vòng xoay', 'Thể thao · đồng đội · cho người mới'),
+              ('pickleball-lao-cuu-bong-hay-buong-bong', 'Pickleball: lao cứu bóng hay buông bóng?', 'Thể thao · an toàn · bài học từ một cú ngã'),
+              ('khoi-dong-va-gian-co-dung-cach', 'Khởi động và giãn cơ đúng cách', 'Thể thao · nên đọc trước khi ra sân'),
               ('bong-da-cho-nguoi-moi', 'Bóng đá: môn của khoảng trống', 'Thể thao · đồng đội'),
               ('golf-cho-nguoi-moi', 'Golf: trò chơi của sự trung thực', 'Thể thao · cá nhân'),
               ('boi-loi-cho-nguoi-moi', 'Bơi lội: làm bạn với nước', 'Thể thao · cá nhân')]
@@ -38,6 +41,53 @@ DRIVE_MORE = [('no-khi-gas-va-no-binh-gas', 'Nổ khí gas hay nổ bình gas?',
               ('vong-xoan-ulam-so-nguyen-to', 'Vòng xoắn Ulam: khi con mắt gặp số nguyên tố', 'Khoa học · toán học')]
 
 PAGES = [
+ dict(slug='pickleball-cho-nguoi-moi', date='10/12/2026', data='pickleball', stage='stage-pickleball.js', three=False, back='#nha-thi-dau', backtxt='← Nhà thi đấu',
+  title='Pickleball cho người mới: trò chơi của sự kiên nhẫn | HLV Sức Khỏe',
+  desc='Pickleball cho người chưa biết gì: sân, vợt, bóng; giao bóng và cách đọc điểm “0 – 0 – 2”; luật hai lần nảy và vùng bếp tự thử trên sân minh họa; bỏ nhỏ, đánh mạnh, cú thả thứ ba; chơi lâu dài không chấn thương. Năm góc nhìn, ba tầng nội dung.',
+  ogt='Pickleball: trò chơi của sự kiên nhẫn', ogd='Tự thử luật hai lần nảy và vùng bếp, tập đọc điểm “0 – 0 – 2”, xem vì sao người chơi giỏi lại đánh nhẹ.',
+  kicker='Thể thao · Đánh đôi · Cho người mới', h1='Pickleball: trò chơi của sự <em>kiên nhẫn</em>',
+  dek='Năm 1965, ba ông bố hạ một cái lưới cầu lông xuống 0,91 mét – và vô tình tạo ra môn thể thao đang làm cả Việt Nam mê mẩn. Bài này cho bạn tự giao bóng, tự phạm lỗi bếp, tự đọc điểm trên một sân minh họa, rồi hiểu vì sao người chơi giỏi lại đánh nhẹ.',
+  read='Đọc và thử 6–12 phút', stitle='Sân đánh đôi · 13,41 × 6,10 m', ssub='Nhìn từ trên cao và mặt cắt ngang · người và bóng phóng to cho dễ nhìn · đường bay là minh họa',
+  tools=row('Được – mất', b('data-scen','hainay','▶ Hai lần nảy đúng',True,'hot')+b('data-scen','volesom','▶ Vô lê quá sớm',cls='hot')+b('data-scen','volebep','▶ Chạm vạch bếp',cls='hot')+b('data-scen','da','▶ Bị đà kéo vào bếp',cls='hot')+b('data-scen','giaobep','▶ Giao vào bếp',cls='hot'))
+       +row('Lối chơi', b('data-scen','dink','Bỏ nhỏ')+b('data-scen','drive','Đánh mạnh')+b('data-scen','tha','Thả bóng thứ ba'))
+       +row('Đọc điểm', '<button type="button" data-pt="srv">Bên giao thắng pha</button><button type="button" data-pt="rcv">Bên đỡ thắng pha</button><button type="button" data-pt="new">Ván mới</button>'+b('data-mode','trad','Cách truyền thống',True)+b('data-mode','rally','Pha nào cũng có điểm'))
+       +row('Lớp đo', '<button type="button" data-layer="clr" aria-pressed="false">📏 Độ cao qua lưới</button><button type="button" data-layer="zone" aria-pressed="false">Vùng bếp, ô giao</button>')
+       +row('Góc máy', b('data-cam','top','Từ trên cao',True)+b('data-cam','side','Ngang lưới')+b('data-cam','ref','Mắt trọng tài vạch bếp'))
+       +row('Xem', b('data-act','play','▶ Chạy lại',False,'hot')+b('data-spd','1','1×',True)+b('data-spd','0.5','½×')),
+  noscript='Pickleball: sân 13,41 × 6,10 m, lưới 0,91 m (giữa 0,86 m), vùng bếp 2,13 m mỗi bên. Giao từ dưới lên, chéo sân, qua khỏi bếp. Hai lần nảy: quả giao và quả trả giao phải nảy. Không vô lê khi đứng trong bếp (vạch bếp tính là bếp). Cách đếm truyền thống: chỉ bên giao ghi điểm, ván 11 hơn 2. Bật JavaScript để dùng sân minh họa.',
+  src='Nguồn: Luật chính thức USA Pickleball 2026 (sân, lưới, vùng cấm vô lê, giao bóng, hai lần nảy, cách đếm điểm; mục tính mọi pha – Selkirk tóm tắt thay đổi luật 2026) · Lịch sử: USA Pickleball “History of the Game” (Bainbridge 1965, lưới 60 → 36 inch, sân cố định 1967, công ty 1972, luật in 3/1984, giai thoại tên gọi, số người chơi SFIA) · Pickleball ở Việt Nam: Tuổi Trẻ 25/11/2025 “Vì sao chỉ mình Việt Nam phát cuồng với pickleball ở châu Á?” (khảo sát PPA Tour Asia) · Gãy xương do pickleball ở Mỹ 2002–2022 – Ghattas và cộng sự, Orthop J Sports Med 2024 (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11179465/" rel="noopener">PMC11179465</a>). Đường bay, thời gian, hệ số cản trong minh họa và phép tính là ví dụ giả định.',
+  more=SPORT_MORE),
+ dict(slug='bong-chuyen-cho-nguoi-moi', date='10/12/2026', data='bong-chuyen', stage='stage-bong-chuyen.js', three=False, back='#nha-thi-dau', backtxt='← Nhà thi đấu',
+  title='Bóng chuyền cho người mới: ba chạm và một vòng xoay | HLV Sức Khỏe',
+  desc='Bóng chuyền cho người chưa biết gì: sân 18 × 9 m, lưới nam 2,43 m, nữ 2,24 m; ba chạm đỡ – chuyền – đập; vòng xoay và luật vị trí mới 2025; tính điểm mọi pha; libero. Tự thử lỗi bốn chạm, chạm lưới, đứng sai vị trí trên sân minh họa. Năm góc nhìn, ba tầng nội dung.',
+  ogt='Bóng chuyền: ba chạm và một vòng xoay', ogd='Từ set thắng lịch sử của tuyển nữ Việt Nam trước Ba Lan: tự thử ba chạm, vòng xoay, luật vị trí 2025 và cách tính điểm.',
+  kicker='Thể thao · Đồng đội · Cho người mới', h1='Bóng chuyền: ba chạm và một <em>vòng xoay</em>',
+  dek='Ngày 23/8/2025, trong trận đầu tiên ở giải vô địch thế giới, tuyển nữ Việt Nam thắng đội hạng ba thế giới một set 25 – 23. Bài này cho bạn tự đỡ – chuyền – đập, tự xoay vòng, tự đứng sai vị trí trên một sân minh họa để hiểu vì sao điều đó có thể xảy ra.',
+  read='Đọc và thử 6–12 phút', stitle='Sân bóng chuyền · 18 × 9 m', ssub='Nhìn từ trên cao và mặt cắt ngang · người và bóng phóng to cho dễ nhìn · pha bóng là hình vẽ minh họa',
+  tools=row('Được – mất', b('data-scen','bacham','▶ Ba chạm ghi điểm',True,'hot')+b('data-scen','cham4','▶ Chạm lần thứ tư',cls='hot')+b('data-scen','luoi','▶ Chạm lưới',cls='hot')+b('data-scen','hangsau','▶ Đập sai từ hàng sau',cls='hot'))
+       +row('Vị trí', b('data-scen','saivitri','▶ Đứng sai khi đỡ giao',cls='hot')+b('data-scen','tudo','▶ Bên giao đứng tự do (2025)',cls='hot')+'<button type="button" data-rot="1">↻ Xoay một lượt</button><button type="button" data-lib="1" aria-pressed="false">Libero vào sân</button>')
+       +row('Tính điểm', '<button type="button" data-pt="h">Đội bạn thắng pha</button><button type="button" data-pt="o">Đối thủ thắng pha</button><button type="button" data-pt="new">Set mới</button>')
+       +row('Lớp đo', '<button type="button" data-layer="layer3" aria-pressed="false">📏 Vùng tấn công 3 m</button><button type="button" data-layer="layerO" aria-pressed="false">Các cặp phải giữ thứ tự</button><button type="button" data-layer="layerT" aria-pressed="false">⏱ Thời gian bóng bay</button>')
+       +row('Góc máy', b('data-cam','top','Từ trên cao',True)+b('data-cam','side','Ngang lưới')+b('data-cam','ref','Mắt trọng tài thứ hai')+b('data-net','nu','Lưới nữ 2,24 m',True)+b('data-net','nam','Lưới nam 2,43 m'))
+       +row('Xem', b('data-act','play','▶ Chạy lại',False,'hot')+b('data-spd','1','1×',True)+b('data-spd','0.5','½×')),
+  noscript='Bóng chuyền: sân 18 × 9 m, lưới nam 2,43 m, nữ 2,24 m, vạch tấn công cách lưới 3 m. Mỗi đội 6 người, tối đa 3 chạm (chắn không tính), không ai chạm hai lần liền. Pha nào cũng có điểm, set đến 25 (set 5 đến 15), hơn 2 điểm. Giành lại quyền giao thì xoay một bước theo chiều kim đồng hồ. Từ 2025 chỉ bên đỡ giao phải đứng đúng thứ tự. Bật JavaScript để dùng sân minh họa.',
+  src='Nguồn: Luật bóng chuyền chính thức FIVB 2025–2028 và bản tóm tắt các thay đổi (luật 7.4 vị trí khi giao bóng, 10.1.2, 11.1.2, 19.4.2 libero) · Trận Việt Nam – Ba Lan 23/8/2025 ở Phuket: Volleyball World “Stysiak scores 29 as Poland overcome valiant Vietnam”, Báo Lao Động “Set thắng lịch sử của bóng chuyền nữ Việt Nam trước đội hạng 3 thế giới”, VOV, Báo Lào Cai (lần đầu dự giải), Báo Văn Hóa (thua cả ba trận vòng bảng) · Lịch sử: FIVB “History of volleyball” (Morgan 1895, Halstead 1896, 6 người 1918, 3 chạm 1922); Olympics.com (FIVB thành lập 4/1947 ở Paris, Olympic Tokyo 1964) · Chấn thương: Bahr R, Bahr IA, Scand J Med Sci Sports 1997; Verhagen E và cộng sự, Am J Sports Med 2004. Đường bay, thời gian, tốc độ cú đập và xác suất trong phép tính là ví dụ giả định.',
+  more=SPORT_MORE),
+ dict(slug='pickleball-lao-cuu-bong-hay-buong-bong', date='10/12/2026', data='pickleball-nga', stage='stage-pickleball-nga.js', three=False, back='#nha-thi-dau', backtxt='← Nhà thi đấu',
+  title='Pickleball: lao cứu bóng hay buông bóng? Bài học từ một cú ngã gãy xương đùi | HLV Sức Khỏe',
+  desc='Sau cú ngã gãy xương đùi trên sân pickleball ở Hải Phòng (9/12/2026): luật hai lần nảy và vùng bếp tạo ra quả bóng ngắn thế nào, nửa giây lao cứu bóng dồn lực vào xương đùi ra sao, vai trò của loãng xương, cách đứng, cách dừng, cách buông bóng và sơ cứu khi nghi gãy xương.',
+  ogt='Pickleball: lao cứu bóng hay buông bóng?', ogd='Gãy xương đùi khi lao cứu bóng: do động tác, do xương yếu hay cả hai? Thử ba cách đỡ một quả bóng ngắn trên sân minh họa.',
+  kicker='Thể thao · An toàn · Chuyện đang nóng', h1='Pickleball: lao cứu bóng hay <em>buông</em> bóng?',
+  dek='Chiều 9/12/2026, một pha lao người cứu bóng ngắn trên sân pickleball ở Hải Phòng kết thúc bằng một cái chân gãy. Bài này dùng một sân minh họa để thấy luật chơi tạo ra quả bóng ngắn thế nào, cú lao dồn lực vào xương đùi ra sao, và vì sao câu trả lời thường là: động tác và xương yếu cộng lại.',
+  read='Đọc và thử 6–10 phút', stitle='Một quả bóng ngắn, ba cách đỡ', ssub='Hình vẽ minh họa tự dựng, không phải người trong sự việc · cán cân Lực – Sức chịu là thang điểm định tính',
+  tools=row('Cách đỡ', b('data-move','lao','🏃 Lao một bước dài',True)+b('data-move','buoc','👟 Dừng bằng bước nhỏ')+b('data-move','buong','✋ Buông bóng'))
+       +row('Chỗ đứng', b('data-pos','cuoi','Cuối sân',True)+b('data-pos','giua','Giữa sân')+b('data-pos','bep','Sát vạch bếp'))
+       +row('Xương', b('data-bone','khoe','Khỏe',True)+b('data-bone','thieu','Thiếu xương')+b('data-bone','loang','Loãng xương')+b('data-bone','ton','Có tổn thương sẵn'))
+       +row('Lớp đo', b('data-layer','luc','➜ Các lực',True)+b('data-layer','goc','⊙ Trọng tâm, chân đế, góc gối'))
+       +row('Xem', b('data-act','play','▶ Chạy lại pha bóng',False,'hot')+b('data-spd','1','1×')+b('data-spd','0.5','½×',True)+b('data-spd','0.25','¼×')),
+  noscript='Gãy xương đùi khi lao cứu bóng thường do hai thứ cộng lại: lực lớn từ cú lao (phanh bằng một bước, chân trụ kẹt, thân xoay, đổ người lên đùi đang gập) và sức chịu của xương (loãng xương, tổn thương sẵn). Người chơi: tiến lên gần vạch bếp, dừng bằng bước nhỏ, buông quả bóng ngoài tầm, khởi động kỹ; phụ nữ từ 45 tuổi hỏi bác sĩ về đo mật độ xương. Nghi gãy xương đùi: không kéo, không nắn, chèn giữ, gọi 115.',
+  src='Nguồn: sự việc ngày 9/12/2026 – <a href="https://znews.vn/nguoi-phu-nu-nga-bien-dang-chan-khi-choi-pickleball-post1702333.html" rel="noopener">Znews</a>, <a href="https://kenh14.vn/tay-vot-nu-gap-chan-thuong-nghiem-trong-sau-pha-cuu-bong-tren-san-pickleball-21526120920015639.chn" rel="noopener">Kenh14</a>, <a href="https://kenh14.vn/video-nguoi-phu-nu-hai-phong-gay-gap-dui-khi-choi-pickleball-khien-nguoi-xem-am-anh-bac-si-chi-ro-viec-can-lam-tranh-chan-thuong-the-thao-215261210003451529.chn" rel="noopener">Kenh14 (nhận định của bác sĩ)</a> · ca người mẫu gãy xương đùi năm 2025 – <a href="https://tuoitre.vn/tu-viec-mot-nguoi-mau-bi-gay-xuong-dui-khi-choi-pickleball-benh-vien-khuyen-cao-gi-20250405110651308.htm" rel="noopener">Tuổi Trẻ</a>, <a href="https://znews.vn/pickleball-nhe-nhang-vi-sao-ky-han-bi-gay-xuong-dui-post1543500.html" rel="noopener">Znews</a> · Gãy xương do pickleball ở Mỹ 2002–2022 – Ghattas và cộng sự, Orthop J Sports Med 2024 (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11179465/" rel="noopener">PMC11179465</a>) · Mật độ xương phụ nữ Việt quanh mãn kinh – Ho-Pham và cộng sự, Osteoporos Int 2023 (<a href="https://doi.org/10.1007/s00198-023-06757-z" rel="noopener">doi</a>) · Vỏ thân xương đùi và gãy do chấn thương nhẹ – Napoli và cộng sự, J Clin Endocrinol Metab 2012 (<a href="https://doi.org/10.1210/jc.2011-3256" rel="noopener">doi</a>) · Gãy xương đùi không điển hình khi dùng bisphosphonat lâu – Çakmak và cộng sự, Acta Orthop Traumatol Turc 2013 (<a href="https://doi.org/10.3944/aott.2013.2934" rel="noopener">doi</a>) · Ngã đập hông ở người cao tuổi – Hayes và cộng sự, Calcif Tissue Int 1993 (<a href="https://doi.org/10.1007/BF00298717" rel="noopener">doi</a>) · Đặc điểm gãy xương đùi theo tuổi – Yuan và cộng sự (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9483057" rel="noopener">PMC9483057</a>) · Cơ tính của xương – Morgan và cộng sự, Annu Rev Biomed Eng 2018 (<a href="https://doi.org/10.1146/annurev-bioeng-062117-121139" rel="noopener">doi</a>) · Dinh dưỡng cho người tập luyện – Thomas và cộng sự, Med Sci Sports Exerc 2016 (<a href="https://doi.org/10.1249/MSS.0000000000000852" rel="noopener">doi</a>) · Canxi – <a href="https://ods.od.nih.gov/factsheets/Calcium-Consumer/" rel="noopener">NIH ODS</a> · Kích thước sân, luật bếp và hai lần nảy – luật chính thức USA Pickleball. Sân, người và các con số trong minh họa là mô hình định tính để thấy xu hướng.',
+  more=SPORT_MORE),
  dict(slug='fsd-v15-xe-tu-lai-co-giam-sat', date='25/11/2026', data='fsd-v15', stage='stage-fsd-v15.js', three=False, back='#goc-cong-nghe', backtxt='← Góc công nghệ',
   title='FSD v15: khi chiếc xe cho bạn xem nó đang nghĩ gì – tự lái có giám sát | HLV Sức Khỏe',
   desc='Tesla FSD (Supervised) v15 có gì mới, con số “an toàn hơn 25 lần” nên hiểu thế nào, và vì sao người ngồi ghế giám sát vẫn phải tỉnh táo. Tự thử trên con đường mô phỏng: màn hình kiểu cũ và Reality View, quãng đường dừng xe, đo phản xạ của bạn.',
@@ -296,12 +346,12 @@ def page(p):
     return f'''<!DOCTYPE html>
 <html lang="vi">
 <head>
-<!-- HLV Sức Khỏe – bài tương tác ({DATE}). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/{p['data']}.js -->
+<!-- HLV – bài tương tác ({DATE}). Trang này được sinh bởi tools/make_guides.py: sửa ở đó hoặc ở js/guides/{p['data']}.js -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{p['title']}</title>
+<title>{p['title'].replace('| HLV Sức Khỏe', '| HLV · Hiểu Luật, Vào Sân')}</title>
 <meta name="description" content="{p['desc']}">
-<meta name="theme-color" content="#0f6a4b">
+<meta name="theme-color" content="#1D4E9E">
 <meta property="og:type" content="article">
 <meta property="og:title" content="{p['ogt']}">
 <meta property="og:description" content="{p['ogd']}">
@@ -310,26 +360,31 @@ def page(p):
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{p['ogt']}">
-<meta property="og:site_name" content="HLV Sức Khỏe">
+<meta property="og:site_name" content="HLV · Hiểu Luật, Vào Sân">
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://hlvsuckhoe.com/img/og/{p['slug']}.jpg">
 <link rel="canonical" href="https://hlvsuckhoe.com/bai-viet/{p['slug']}.html">
-<link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+<link rel="icon" href="../img/logo-hlv.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,700;1,7..72,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/bai-viet.css">
 <link rel="stylesheet" href="../css/guide.css">
+<link rel="stylesheet" href="../css/hlv-3.css">
+<link rel="stylesheet" href="../nha-chung/nha-chung.css">
+<script>window.NHA_CONFIG={{site:"home",mienTru:"HLV là trang cá nhân của Nguyễn Đức Dũng. Nội dung thể thao, tập luyện và chỉ số đồng hồ chỉ để tham khảo, không thay thế huấn luyện viên hay lời khuyên y tế; luật tóm tắt có thể thay đổi theo mùa giải – xem nguồn chính thức của liên đoàn. Trang không liên quan cá cược. Trò chơi chỉ để giải trí, giáo dục, không phải hướng dẫn thực hành.",counterUrl:"https://hlv-dem.nddzungx.workers.dev"}};</script>
+<script src="../nha-chung/nha-chung.js" defer></script>
 </head>
 <body>
 <div class="progress" id="progress" aria-hidden="true"></div>
 <header class="top">
   <div class="wrap nav">
-    <a class="brand" href="../"><img src="../img/logo.svg" alt="">HLV Sức Khỏe</a>
+    <a class="brand" href="../"><img src="../img/logo-hlv.svg" alt="">HLV</a>
     <a class="back" href="../{p['back']}">{p['backtxt']}</a>
   </div>
 </header>
+<div class="wrap chuoi-bai"><nav data-nha="chuoi"></nav><p data-nha="mien-tru"></p></div>
 
 <main class="wrap">
   <div class="hero">
@@ -360,13 +415,13 @@ def page(p):
     <div class="more">{more}</div>
     <div class="src">
       <p>{p['src']}</p>
-      <p>Minh họa trong bài do HLV Sức Khỏe tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV Sức Khỏe là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
+      <p>Minh họa trong bài do HLV tự dựng bằng mã (không dùng ảnh, logo, tranh hay bản ghi có bản quyền). Bài viết mang tính giới thiệu, không thay thế huấn luyện viên hay lời khuyên y tế. HLV là trang cá nhân độc lập của Nguyễn Đức Dũng.</p>
     </div>
   </article>
 </main>
 
 <footer>
-  <div class="wrap"><a href="../">← Về trang chủ HLV Sức Khỏe</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
+  <div class="wrap"><a href="../">← Về tổ hợp HLV</a> · <a href="mailto:lienhe@hlvsuckhoe.com">lienhe@hlvsuckhoe.com</a></div>
 </footer>
 
 <script>
@@ -383,6 +438,9 @@ def page(p):
 '''
 
 if __name__ == '__main__':
+    import sys
+    chon = sys.argv[1:]  # python3 tools/make_guides.py <slug> … → chỉ ghi các bài này (nhiều trang cũ đã sửa tay hoặc đã chuyển nhà)
     for p in PAGES:
+        if chon and p['slug'] not in chon: continue
         open(os.path.join(ROOT, 'bai-viet', p['slug'] + '.html'), 'w', encoding='utf-8').write(page(p))
         print('ghi', p['slug'])
