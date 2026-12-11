@@ -499,6 +499,12 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
 @media(max-width:700px){.today .nha-tt-l,.today .nha-tt-nut,.today .nha-tt-tim{justify-content:flex-start}}</style>
 <script>window.NHA_CONFIG={site:'bepcoky',counterUrl:''};</script>
 <script src="nha-chung/nha-chung.js" defer></script>
+<!-- TẠM ẨN MỜI TRÀ SỮA (11/12/2026, theo lời anh Dũng). BẬT LẠI: xoá dòng script ngay dưới (giữ dòng style cũng được). -->
+<script>document.documentElement.classList.add('an-tra-sua')</script>
+<style>.an-tra-sua #moi-tra-sua,.an-tra-sua [data-go="#moi-tra-sua"],.an-tra-sua a[href$="#moi-tra-sua"]{display:none!important}
+#moi-chia-se{display:none}.an-tra-sua #moi-chia-se{display:block}
+#moi-chia-se .wrap{text-align:center}#moi-chia-se .lead{margin:8px auto 18px}
+.chia-nut{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.chia-bao{min-height:1.4em;margin-top:10px;color:var(--mute)}</style>
 </head>
 <body>
 <div class="bep-chuoi"><nav data-nha="chuoi"></nav></div>
@@ -1024,6 +1030,36 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
     </div>
   </div>
 </section>
+
+<!-- MỜI CHIA SẺ: chỉ hiện khi mục trà sữa đang tạm ẩn (lớp an-tra-sua ở <head>) -->
+<section class="band tea" id="moi-chia-se">
+  <div class="wrap">
+    <h2>Gửi Bếp Cô Kỹ cho một người bạn</h2>
+    <p class="lead">Các bác thấy trang có ích thì gửi cho một người bạn cũng mê chuyện bếp núc nhé. Chỉ một người thôi là em vui lắm rồi ạ 😘</p>
+    <div class="chia-nut">
+      <button type="button" class="btn" data-chia="may">Gửi qua Zalo, Messenger…</button>
+      <a class="btn ghost" data-chia="fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fbepcoky.com%2F" target="_blank" rel="noopener">Chia sẻ lên Facebook</a>
+      <button type="button" class="btn ghost" data-chia="chep">Chép đường dẫn</button>
+    </div>
+    <p class="chia-bao" id="chiaBao" aria-live="polite"></p>
+  </div>
+</section>
+<script>
+(function () {
+  var URL_TRANG = 'https://bepcoky.com/', sec = document.getElementById('moi-chia-se'), bao = document.getElementById('chiaBao');
+  var may = sec.querySelector('[data-chia="may"]');
+  if (!navigator.share) may.hidden = true;
+  if (document.documentElement.classList.contains('an-tra-sua') && location.hash === '#moi-tra-sua') history.replaceState(null, '', '#moi-chia-se');
+  may.addEventListener('click', function () {
+    navigator.share({ title: 'Bếp Cô Kỹ', text: 'Trang bếp nhà làm có nguồn rõ ràng, bạn xem thử nhé', url: URL_TRANG }).catch(function () {});
+  });
+  sec.querySelector('[data-chia="chep"]').addEventListener('click', function () {
+    var xong = function () { bao.textContent = 'Đã chép đường dẫn bepcoky.com, các bác dán vào tin nhắn gửi bạn nhé.'; };
+    if (navigator.clipboard) navigator.clipboard.writeText(URL_TRANG).then(xong, function () { bao.textContent = URL_TRANG; });
+    else bao.textContent = URL_TRANG;
+  });
+})();
+</script>
 
 <section class="band help" id="huong-dan">
   <div class="wrap">

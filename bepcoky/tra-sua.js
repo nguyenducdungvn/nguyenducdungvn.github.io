@@ -21,7 +21,7 @@
   var HIEN = 11; // số app hiện sẵn, còn lại nằm sau nút "Xem thêm"
 
   var $ = function (s) { return document.querySelector(s); };
-  var sec = $('#moi-tra-sua'); if (!sec) return;
+  var sec = $('#moi-tra-sua'); if (!sec || document.documentElement.classList.contains('an-tra-sua')) return; // đang tạm ẩn (xem index.html)
   var luoi = $('#teaBanks'), bao = $('#teaOk'), cupV = 35000, apps = DU_PHONG;
   var laMayTinh = window.matchMedia && matchMedia('(hover:hover) and (pointer:fine)').matches && !/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
   var laIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
