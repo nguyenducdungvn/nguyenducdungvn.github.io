@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Be Vietnam Pro, Arial, sans-serif">
+<rect width="1200" height="675" fill="#fbf6ee"/>
+<text x="600" y="92" text-anchor="middle" font-size="44" font-weight="700" fill="#3b2a1e">Nấu cho người thân đang hóa trị</text>
+<text x="600" y="140" text-anchor="middle" font-size="26" fill="#7a6555">Ăn đủ – nấu chín – ăn ngay</text>
+<rect x="54" y="200" width="255" height="330" rx="28" fill="#fff" stroke="#c0392b" stroke-width="4"/>
+<circle cx="181" cy="300" r="62" fill="#c0392b" opacity=".14"/>
+<text x="181" y="322" text-anchor="middle" font-size="62">🍳</text>
+<text x="181" y="428" text-anchor="middle" font-size="34" font-weight="700" fill="#c0392b">Nấu chín</text>
+<text x="181" y="474" text-anchor="middle" font-size="21" fill="#5a4a3d">thịt, cá, trứng chín kỹ</text>
+<rect x="333" y="200" width="255" height="330" rx="28" fill="#fff" stroke="#e67e22" stroke-width="4"/>
+<circle cx="460" cy="300" r="62" fill="#e67e22" opacity=".14"/>
+<text x="460" y="322" text-anchor="middle" font-size="62">⏱️</text>
+<text x="460" y="428" text-anchor="middle" font-size="34" font-weight="700" fill="#e67e22">Ăn ngay</text>
+<text x="460" y="474" text-anchor="middle" font-size="21" fill="#5a4a3d">không để quá 2 tiếng</text>
+<rect x="612" y="200" width="255" height="330" rx="28" fill="#fff" stroke="#16a085" stroke-width="4"/>
+<circle cx="739" cy="300" r="62" fill="#16a085" opacity=".14"/>
+<text x="739" y="322" text-anchor="middle" font-size="62">🧼</text>
+<text x="739" y="428" text-anchor="middle" font-size="34" font-weight="700" fill="#16a085">Rửa tay</text>
+<text x="739" y="474" text-anchor="middle" font-size="21" fill="#5a4a3d">đồ sống, đồ chín riêng</text>
+<rect x="891" y="200" width="255" height="330" rx="28" fill="#fff" stroke="#2c3e50" stroke-width="4"/>
+<circle cx="1018" cy="300" r="62" fill="#2c3e50" opacity=".14"/>
+<text x="1018" y="322" text-anchor="middle" font-size="62">🩺</text>
+<text x="1018" y="428" text-anchor="middle" font-size="34" font-weight="700" fill="#2c3e50">Hỏi khoa</text>
+<text x="1018" y="474" text-anchor="middle" font-size="21" fill="#5a4a3d">mang gì vào viện</text>
+<text x="600" y="605" text-anchor="middle" font-size="22" fill="#7a6555">Không cần kiêng đủ thứ – cần nấu ăn an toàn và nghe theo khoa điều trị</text>
+</svg>

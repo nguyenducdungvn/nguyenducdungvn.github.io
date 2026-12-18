@@ -20,6 +20,14 @@
    số điện thoại hay thông tin của khách vào đây.
    ========================================================= */
 window.BAI_VIET = [
+{ngay:"2026-12-18", muc:"bep", tieuDe:"Nấu cho người thân đang hóa trị: ăn đủ, nấu chín, ăn ngay", anh:["kien-thuc/nau-cho-nguoi-hoa-tri.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/nau-cho-nguoi-dang-hoa-tri.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Mấy hôm nay nhiều người lặng đi trước tin một bạn trẻ ra đi vì ung thư máu. Chuyện bệnh em không dám bàn, nhưng chuyện bếp thì em gom được mấy điều hướng dẫn chính thống dặn người nấu cho người đang hóa trị.
+
+Khi bạch cầu xuống thấp, gỏi, đồ tái, trứng lòng đào, rau sống, đồ để qua đêm đều đáng ngại. Nhưng kiêng khem cho thật ngặt cũng không giúp thêm đâu các bác: cái cần là nấu chín, ăn ngay, rửa tay, đồ sống – đồ chín để riêng, và hỏi khoa xem được mang gì vào.
+
+Bài đầy đủ có danh sách nên – tránh và mẹo cho người chán ăn, lở miệng ạ 🤍`},
+
 {ngay:"2026-12-07", muc:"bep", tieuDe:"Các loại gạo và cách chọn gạo: dẻo hay tơi, trắng hay lứt?", anh:["kien-thuc/hat-gao-bon-lop.svg"], nguon:"Bếp Cô Kỹ",
 link:{href:"kien-thuc/chon-gao.html", chu:"📖 Đọc bài kiến thức"},
 noiDung:`Gạo lứt, gạo mầm, gạo trắng hóa ra cùng từ một hạt thóc – chỉ khác nhau ở lớp cám, nơi giữ phần lớn chất xơ và vitamin B1.

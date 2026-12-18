@@ -2,6 +2,14 @@
 window.KIEN_THUC_MUC = [{"k": "dung-cu", "t": "Dụng cụ bếp", "ic": "🔪"}, {"k": "an-toan", "t": "An toàn thực phẩm", "ic": "🛡️"}, {"k": "nguyen-lieu", "t": "Nguyên liệu & món", "ic": "🥬"}, {"k": "ruou-bia", "t": "Rượu – bia", "ic": "🍶"}, {"k": "nuoc-mam", "t": "Nước mắm", "ic": "🐟"}, {"k": "gia-vi", "t": "Gia vị", "ic": "🌶️"}];
 window.KIEN_THUC = [
 {
+"slug": "nau-cho-nguoi-dang-hoa-tri",
+"tieu_de": "Nấu cho người thân đang hóa trị: ăn đủ, nấu chín, ăn ngay – và vì sao không cần kiêng đủ thứ",
+"muc": "an-toan",
+"anh": "nau-cho-nguoi-hoa-tri.svg",
+"tom_tat": "Khi bạch cầu xuống thấp, một món gỏi hay quả trứng lòng đào cũng có thể thành nhiễm trùng nặng. Nghiên cứu cho thấy chế độ kiêng khem ngặt không giúp thêm; cái cần là nấu ăn an toàn, đủ chất, và theo đúng dặn dò của khoa điều trị.",
+"ngay": "2026-12-18"
+},
+{
 "slug": "chon-thit-lon",
 "tieu_de": "Chọn thịt lợn: thăn trong hay thăn ngoài, ba chỉ trên hay ba chỉ bụng, phần nào hợp món gì?",
 "muc": "nguyen-lieu",
