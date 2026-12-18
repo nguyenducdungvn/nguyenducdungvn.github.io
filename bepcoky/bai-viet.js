@@ -20,6 +20,11 @@
    số điện thoại hay thông tin của khách vào đây.
    ========================================================= */
 window.BAI_VIET = [
+{ngay:"2026-12-18", muc:"bep", tieuDe:"Mâm cơm giàu sắt: nấu thế nào cho sắt vào người", anh:["kien-thuc/mam-com-giau-sat.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/mam-com-giau-sat.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Em nghe lại buổi Bs. Phúc nói về sắt rồi soát lại mâm cơm nhà mình. Sắt trong thịt cá vào người dễ, sắt trong rau đậu thì kém và rất dễ bị trà, cà phê chặn.
+
+Mẹo bếp: mỗi bữa một ít thịt cá, rau giàu sắt đi cùng quả chua (ổi, cam, bưởi, cà chua), trà – cà phê để sau bữa 1–2 tiếng. Tiết phải nấu chín, không ăn tiết canh. Còn đã mệt, da xanh thì đi xét nghiệm trước, đừng tự mua viên sắt về uống các bác nhé.`},
 {ngay:"2026-12-18", muc:"bep", tieuDe:"Nấu cho người thân đang hóa trị: ăn đủ, nấu chín, ăn ngay", anh:["kien-thuc/nau-cho-nguoi-hoa-tri.svg"], nguon:"Bếp Cô Kỹ",
 link:{href:"kien-thuc/nau-cho-nguoi-dang-hoa-tri.html", chu:"📖 Đọc bài kiến thức"},
 noiDung:`Mấy hôm nay nhiều người lặng đi trước tin một bạn trẻ ra đi vì ung thư máu. Chuyện bệnh em không dám bàn, nhưng chuyện bếp thì em gom được mấy điều hướng dẫn chính thống dặn người nấu cho người đang hóa trị.

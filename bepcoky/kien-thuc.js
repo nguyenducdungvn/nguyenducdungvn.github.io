@@ -10,6 +10,14 @@ window.KIEN_THUC = [
 "ngay": "2026-12-18"
 },
 {
+"slug": "mam-com-giau-sat",
+"tieu_de": "Mâm cơm giàu sắt: nấu thế nào cho sắt “vào người”, và vì sao ăn thôi chưa đủ khi đã thiếu máu",
+"muc": "nguyen-lieu",
+"anh": "mam-com-giau-sat.svg",
+"tom_tat": "Sắt trong thịt cá hấp thu tốt, sắt trong rau đậu thì kém và dễ bị trà, cà phê chặn. Ghép rau với một chút thịt cá và quả chua trong cùng bữa là cách bếp nhà giữ kho sắt; còn khi đã thiếu máu thì phải xét nghiệm và uống sắt theo bác sĩ.",
+"ngay": "2026-12-18"
+},
+{
 "slug": "chon-thit-lon",
 "tieu_de": "Chọn thịt lợn: thăn trong hay thăn ngoài, ba chỉ trên hay ba chỉ bụng, phần nào hợp món gì?",
 "muc": "nguyen-lieu",
