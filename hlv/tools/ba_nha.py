@@ -44,7 +44,12 @@ for _s, _x in [('bong-ro', TRUNG), ('bong-ban', THAN), ('quyen-anh', TRUNG), ('t
                ('the-duc-nhip-dieu', THAN), ('trampoline', THAN), ('boi-nghe-thuat', TRUNG), ('boi-duong-dai', TRUNG), ('canoe-vuot-thac', THAN),
                ('bong-chuyen-bai-bien', THAN), ('rugby-7', THAN), ('squash', THAN), ('xe-dap-dia-hinh', TRUNG), ('bmx', THAN),
                ('bong-mem', THAN), ('cricket', THAN), ('lacrosse', THAN), ('flag-football', THAN),
-               ('ba-mon', THAN), ('nam-mon', THAN), ('vuot-rao', THAN), ('di-bo', THAN), ('muoi-mon', THAN)]:
+               ('ba-mon', THAN), ('nam-mon', THAN), ('vuot-rao', THAN), ('di-bo', THAN), ('muoi-mon', THAN),
+               ('co-vay', TRUNG), ('rubik', TRUNG), ('yoyo', TRUNG), ('nhay-du', THAN), ('nhay-day', THAN), ('phi-tieu', TRUNG), ('cheo-kayak-va-sup', THAN),
+               ('di-bo-hang-ngay', THAN), ('da-cau', TRUNG), ('bida', THAN), ('yoga', THAN), ('cau-may', TRUNG), ('futsal', TRUNG),
+               ('karate', THAN), ('vovinam', TRUNG), ('muay-thai', THAN), ('jiu-jitsu', THAN), ('wushu', TRUNG), ('pencak-silat', TRUNG),
+               ('padel', TRUNG), ('bowling', TRUNG), ('breaking', THAN), ('parkour', THAN), ('patin', THAN), ('chay-dia-hinh', THAN), ('lan', TRUNG),
+               ('keo-co', TRUNG), ('day-gay', THAN), ('ban-no', THAN), ('dua-thuyen-rong', TRUNG)]:
     M[_s + '-cho-nguoi-moi'] = VD + _x
 M['co-tuong-cho-nguoi-moi'] = M['co-vua-cho-nguoi-moi'] = None  # đã có trong HTML
 

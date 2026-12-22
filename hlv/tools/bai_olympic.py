@@ -55,6 +55,36 @@ LOAT = [
   ('vuot-rao-cho-nguoi-moi', 'Vượt rào và chướng ngại: từ thứ mười một', 'Thể thao · điền kinh · cho người mới'),
   ('di-bo-cho-nguoi-moi', 'Đi bộ thể thao: hai phút đứng yên', 'Thể thao · điền kinh · cho người mới'),
   ('muoi-mon-cho-nguoi-moi', 'Mười môn phối hợp: 20 điểm sau hai ngày', 'Thể thao · điền kinh · cho người mới'),
+  ('co-vay-cho-nguoi-moi', 'Cờ vây: nước thứ 78', 'Thể thao · bàn cờ · cho người mới'),
+  ('nhay-du-cho-nguoi-moi', 'Nhảy dù: người bước ra không mang dù', 'Thể thao · núi và biển · cho người mới'),
+  ('nhay-day-cho-nguoi-moi', 'Nhảy dây: 238 lần trong 30 giây', 'Thể thao · phòng tập · cho người mới'),
+  ('rubik-cho-nguoi-moi', 'Rubik: từ 22,95 xuống 2,51 giây', 'Thể thao · khu trò chơi · cho người mới'),
+  ('yoyo-cho-nguoi-moi', 'Yoyo: ba phút ở Himeji', 'Thể thao · khu trò chơi · cho người mới'),
+  ('phi-tieu-cho-nguoi-moi', 'Phi tiêu: hai người, chín mũi', 'Thể thao · nhà thi đấu · cho người mới'),
+  ('cheo-kayak-va-sup-cho-nguoi-moi', 'Chèo kayak và SUP: đọc gió trước đã', 'Thể thao · bến thuyền · cho người mới'),
+  ('di-bo-hang-ngay-cho-nguoi-moi', 'Đi bộ hằng ngày: 7.000 bước là đủ', 'Thể thao · sân điền kinh · cho người mới'),
+  ('da-cau-cho-nguoi-moi', 'Đá cầu: bảy vàng ở Hagen', 'Thể thao · nhà thi đấu · cho người mới'),
+  ('bida-cho-nguoi-moi', 'Bida ba băng: con đường vòng', 'Thể thao · nhà thi đấu · cho người mới'),
+  ('yoga-cho-nguoi-moi', 'Yoga: đưa sàn nhà lên gần tay', 'Thể thao · phòng tập · cho người mới'),
+  ('cau-may-cho-nguoi-moi', 'Cầu mây: Nagoya, hiệp ba', 'Thể thao · nhà thi đấu · cho người mới'),
+  ('futsal-cho-nguoi-moi', 'Futsal: phút 39 ở Litva', 'Thể thao · nhà thi đấu · cho người mới'),
+  ('karate-cho-nguoi-moi', 'Karate: ba người, một nhịp', 'Thể thao · võ đường · cho người mới'),
+  ('vovinam-cho-nguoi-moi', 'Vovinam: đôi chân biết bay', 'Thể thao · võ đường · cho người mới'),
+  ('muay-thai-cho-nguoi-moi', 'Muay Thái: tám điểm chạm', 'Thể thao · võ đường · cho người mới'),
+  ('jiu-jitsu-cho-nguoi-moi', 'Jiu-jitsu: Denver, 57 giây', 'Thể thao · võ đường · cho người mới'),
+  ('wushu-cho-nguoi-moi', 'Wushu: hai phần trăm điểm', 'Thể thao · võ đường · cho người mới'),
+  ('pencak-silat-cho-nguoi-moi', 'Pencak silat: ngã bốn lần ở Jakarta', 'Thể thao · võ đường · cho người mới'),
+  ('padel-cho-nguoi-moi', 'Padel: bức tường trả bóng', 'Thể thao · nhà thi đấu · cho người mới'),
+  ('bowling-cho-nguoi-moi', 'Bowling: mười ky dựng lại', 'Thể thao · nhà thi đấu · cho người mới'),
+  ('breaking-cho-nguoi-moi', 'Breaking: đứng hình ở nhịp tám', 'Thể thao · phòng tập · cho người mới'),
+  ('parkour-cho-nguoi-moi', 'Parkour: con đường từ Đà Lạt', 'Thể thao · núi và biển · cho người mới'),
+  ('patin-cho-nguoi-moi', 'Patin: thua một cái bánh xe', 'Thể thao · trường đua · cho người mới'),
+  ('chay-dia-hinh-cho-nguoi-moi', 'Chạy địa hình: dốc thì đi bộ', 'Thể thao · núi và biển · cho người mới'),
+  ('lan-cho-nguoi-moi', 'Lặn: lên khi vẫn còn dư', 'Thể thao · núi và biển · cho người mới'),
+  ('keo-co-cho-nguoi-moi', 'Kéo co: sợi dây đứng yên', 'Thể thao · bãi cỏ · cho người mới'),
+  ('day-gay-cho-nguoi-moi', 'Đẩy gậy: hai người, một cây tre', 'Thể thao · bãi cỏ · cho người mới'),
+  ('ban-no-cho-nguoi-moi', 'Bắn nỏ: cái cuống lá ở hai mươi mét', 'Thể thao · bãi cỏ · cho người mới'),
+  ('dua-thuyen-rong-cho-nguoi-moi', 'Đua thuyền rồng: chín mươi phân', 'Thể thao · bến thuyền · cho người mới'),
 ]
 BU = [('tennis-cho-nguoi-moi', 'Tennis: trận đấu không có đồng hồ', 'Thể thao · vợt · cho người mới'),
       ('cau-long-cho-nguoi-moi', 'Cầu lông: quả cầu biết phanh', 'Thể thao · vợt · cho người mới'),
@@ -65,6 +95,7 @@ def doc_tiep(slug):
     return (LOAT[i+1:] + LOAT[:i])[:6] + BU
 
 SAN, KHOP = ['stage-chung.js'], ['stage-chung.js', 'nguoi-khop.js']
+VO = KHOP + ['san-vo.js']
 def trang(ten, pre=KHOP, back='#vo-duong', backtxt='← Võ đường', date='22/12/2026', **k):
     slug = ten + '-cho-nguoi-moi'
     return dict(slug=slug, date=date, data=ten, stage=f'stage-{ten}.js', pre=pre, three=False, back=back, backtxt=backtxt, more=doc_tiep(slug), **k)
@@ -652,4 +683,386 @@ TRANG = [
        +row('Xem', b('data-act','cuoi','▶ 1.500 mét cuối, Tokyo 2025',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
   noscript='Mười môn phối hợp nam: 100 m, nhảy xa, đẩy tạ, nhảy cao, 400 m, 110 m rào, ném đĩa, nhảy sào, ném lao, 1.500 m, trong hai ngày; thành tích đổi ra điểm rồi cộng lại. Bật JavaScript để thử.',
   src='Nguồn: Tokyo 2025: <a href="https://worldathletics.org/competitions/world-athletics-championships/tokyo25/news/report/world-championships-tokyo-25-report-mens-decathlon" rel="noopener">World Athletics</a> · Bảy môn nữ: <a href="https://usatf.org/news/2025/hall-golden-in-heptathlon-for-team-usatf-on-day-8-" rel="noopener">USATF</a> · Công thức điểm: <a href="https://en.wikipedia.org/wiki/Decathlon" rel="noopener">Wikipedia</a> · Nguyễn Linh Na: <a href="https://en.vietnamplus.vn/sea-games-31-linh-na-grabs-gold-for-vietnam-in-women-s-heptathlon/228744.vnp" rel="noopener">SEA Games 31</a>, <a href="https://en.vietnamplus.vn/sea-games-32-gold-medal-rain-for-vietnam-on-may-11-afternoon-post252911.vnp" rel="noopener">SEA Games 32</a> · Giải thế giới 2027: <a href="https://en.wikipedia.org/wiki/2027_World_Athletics_Championships" rel="noopener">Wikipedia</a> · Lịch Olympic 2028: <a href="https://www.nbcsports.com/olympics/news/2028-olympic-schedule-la28-los-angeles" rel="noopener">NBC Sports</a>.'),
+ trang('co-vay', pre=SAN, back='#khu-tro-choi', backtxt='← Khu trò chơi',
+  title='Cờ vây cho người mới: luật, khí, hai mắt, chơi thử với máy | HLV Sức Khỏe',
+  desc='Cờ vây cho người chưa biết gì: luật trong mười dòng, khí là gì, vì sao hai mắt thì sống, đếm đất thế nào. Chơi thử ván 9 × 9 với máy ngay trong trang. Từ nước 78 của Lee Sedol trước AlphaGo.',
+  ogt='Cờ vây: nước thứ 78', ogd='Hết chỗ thở thì chết. Chơi thử một ván 9 × 9 với máy.',
+  kicker='Thể thao · Khu trò chơi · Cho người mới', h1='Cờ vây: <em>nước thứ 78</em>',
+  dek='Bàn trống, hai màu quân, mười dòng luật, và một môn khiến máy tính phải đợi thêm gần hai mươi năm. Bài này cho bạn xem từng luật trên bàn, chơi với máy, và trở lại buổi chiều ở Seoul khi con người thắng được một ván.',
+  read='Đọc và thử 6–12 phút', stitle='Bàn cờ 9 × 9', ssub='Bấm lên giao điểm để đặt quân khi vào ván · Máy trong bài chơi ở mức người mới',
+  tools=row('Bài học', b('data-bai','khi','Khí',True)+b('data-bai','bat','Bắt quân')+b('data-bai','mat1','Hai mắt')+b('data-bai','mat2','Một mắt')+b('data-bai','cuop','Cướp')+b('data-bai','thang','Bậc thang')+b('data-bai','dat','Đếm đất'))
+       +row('Chơi với máy', b('data-van','batmot','▶ Bắt quân trước',cls='hot')+b('data-van','vanday','▶ Ván 9 × 9',cls='hot')+b('data-van','bo','Bỏ lượt'))
+       +row('Xem', b('data-act','sedol','▶ Nước 78, Seoul 2016',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Cờ vây: hai người lần lượt đặt quân lên giao điểm; đám quân hết ô trống sát bên thì bị nhấc ra; ai vây được nhiều hơn thì thắng. Bật JavaScript để chơi thử.',
+  src='Nguồn: Seoul 2016: <a href="https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol" rel="noopener">Wikipedia</a>, <a href="https://britgo.org/node/5458" rel="noopener">British Go Association</a> · Luật và số người chơi: <a href="https://en.wikipedia.org/wiki/Go_(game)" rel="noopener">Wikipedia</a> · Lee Sedol giải nghệ: <a href="https://thenextweb.com/news/world-champion-go-player-retires-ai-cannot-be-defeated" rel="noopener">TNW</a> · LG Cup 2025: <a href="https://en.wikipedia.org/wiki/29th_LG_Cup_World_Baduk_Championship_final_controversy" rel="noopener">Wikipedia</a> · Giải nghiệp dư thế giới 2026: <a href="https://wagc.go.art.pl/en/2026" rel="noopener">WAGC</a> · Giải quốc gia 2026: <a href="https://baovanhoa.vn/the-thao/khoi-tranh-giai-vo-dich-co-vay-co-vay-tre-quoc-gia-2026-213753.html" rel="noopener">Báo Văn Hóa</a>.'),
+ trang('nhay-du', pre=KHOP, back='#nui-bien', backtxt='← Núi và biển',
+  title='Nhảy dù cho người mới: rơi nhanh bao nhiêu, có an toàn không, học ở đâu | HLV Sức Khỏe',
+  desc='Nhảy dù cho người chưa biết gì: rơi tự do bao lâu, vì sao có hai cái dù, đáp thế nào, nguy hiểm tới mức nào, ở Việt Nam học ở đâu. Thử đổi tư thế và độ cao mở dù. Từ cú nhảy không dù của Luke Aikins.',
+  ogt='Nhảy dù: người bước ra không mang dù', ogd='Rơi 195 km/giờ mà không thấy mình đang rơi.',
+  kicker='Thể thao · Núi và biển · Cho người mới', h1='Nhảy dù: <em>người bước ra</em> không mang dù',
+  dek='Mười giây đầu tăng tốc, rồi nằm trên gió, rồi im lặng. Bài này cho bạn chọn tư thế, chọn độ cao mở dù, kéo phanh lúc đáp, và xem lại hai phút lạ nhất của môn này.',
+  read='Đọc và thử 6–12 phút', stitle='Từ cửa máy bay tới mặt đất', ssub='Thời gian được nén, sức cản là mô hình đơn giản · Dưới: lúc đáp và bốn người xếp hình',
+  tools=row('Tư thế', b('data-the','bung','Nằm sấp',True)+b('data-the','lao','Cắm đầu'))
+       +row('Mở dù ở', b('data-mo','m1200','1.200 m',True)+b('data-mo','m750','750 m')+b('data-mo','m225','Quên mở'))
+       +row('Xem', b('data-act','nhay','▶ Nhảy',cls='hot')+b('data-act','aikins','▶ Aikins không dù, 2016',cls='hot'))
+       +row('Kéo phanh', b('data-cham','dung','Đúng lúc',True)+b('data-cham','som','Sớm')+b('data-cham','muon','Muộn'))
+       +row('Xếp hình', b('data-xep','sao','Ngôi sao',True)+b('data-xep','nhan','Vòng tròn')+b('data-xep','hang','Hàng ngang')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Nhảy dù: rơi sấp khoảng 195 km/giờ, mở dù quanh 1.200 mét, có dù chính, dù phụ và hộp tự mở. Bật JavaScript để thử.',
+  src='Nguồn: Luke Aikins: <a href="https://www.npr.org/sections/thetwo-way/2016/07/30/488083554/luke-aikins-becomes-first-person-to-jump-from-a-plane-without-a-parachute" rel="noopener">NPR</a>, <a href="https://www.scientificamerican.com/article/how-a-skydiver-jumped-without-a-parachute-on-purpose-and-lived/" rel="noopener">Scientific American</a> · An toàn: <a href="https://uspa.org/find/faqs/safety" rel="noopener">USPA</a> · Giải thế giới 2026: <a href="https://www.skydiveaz.com/blog/2026-fai-world-skydiving-championships-recap/" rel="noopener">Skydive Arizona</a> · Khóa học trong nước: <a href="https://afamily.vn/toan-bo-trai-nghiem-hoc-nhay-du-4-thang-luyen-tap-nhu-trong-quan-doi-gay-sot-gan-ngay-le-30-4-20250421075317778.chn" rel="noopener">aFamily</a> · Hầm gió 2027: <a href="https://www.jochen-schweizer-arena.de/en/indoor-skydiving-championship-2027/" rel="noopener">Jochen Schweizer Arena</a>.'),
+ trang('nhay-day', pre=KHOP, back='#phong-tap', backtxt='← Phòng tập',
+  title='Nhảy dây cho người mới: chọn dây, nhảy êm, lịch tập bốn tuần | HLV Sức Khỏe',
+  desc='Nhảy dây cho người mới: đo dây thế nào, vì sao nên nhảy thấp, nhảy đơn tới nhảy kép, lịch tập bốn tuần. Thử nhảy cao và nhảy thấp để so lực đáp. Từ 238 lần trong 30 giây của Cen Xiaolin.',
+  ogt='Nhảy dây: 238 lần trong 30 giây', ogd='Nhảy thấp mới là nhảy giỏi. So lực đáp ngay trên hình.',
+  kicker='Thể thao · Phòng tập · Cho người mới', h1='Nhảy dây: <em>238 lần</em> trong 30 giây',
+  dek='Một sợi dây, một mét vuông, và 60 giây là thở dốc. Bài này cho bạn đo dây, so nhảy cao với nhảy thấp, học ba kiểu nhảy đầu tiên, và đứng cạnh người nhảy nhanh nhất thế giới.',
+  read='Đọc và thử 6–12 phút', stitle='Người nhảy và lực đáp', ssub='Nhịp, độ cao và lực là ước lượng · Dưới: lực mỗi lần chạm đất',
+  tools=row('Kiểu nhảy', b('data-kieu','don','Nhảy đơn',True)+b('data-kieu','luan','Đổi chân')+b('data-kieu','kep','Nhảy kép'))
+       +row('Độ cao', b('data-cao','thap','Nhảy thấp',True)+b('data-cao','cao','Nhảy cao'))
+       +row('Chiều dài dây', b('data-day','ngan','Ngắn')+b('data-day','vua','Vừa',True)+b('data-day','dai','Dài'))
+       +row('Xem', b('data-act','cen','▶ 238 lần, Kawasaki 2025',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Nhảy dây: dây dài tới nách khi giẫm một chân, khuỷu tay sát hông, cổ tay quay, nhảy thấp vài phân, đáp nửa bàn chân trước. Bật JavaScript để thử.',
+  src='Nguồn: Kỷ lục: <a href="https://ijru.sport/world-records" rel="noopener">IJRU</a> · Cách đếm: <a href="https://rules.ijru.sport/judging-manual/speed/counting.html" rel="noopener">IJRU</a> · 238 lần: <a href="https://www.freepressjournal.in/viral/238-jumps-in-30-seconds-chinese-man-breaks-world-record-at-2025-world-jump-rope-championship-watch-video" rel="noopener">Free Press Journal</a> · Năng lượng: <a href="https://pubmed.ncbi.nlm.nih.gov/7421480/" rel="noopener">PubMed</a> · Giải thế giới 2027: <a href="https://ijru.sport/2027-world-championships" rel="noopener">IJRU</a>.'),
+ trang('rubik', pre=SAN, back='#khu-tro-choi', backtxt='← Khu trò chơi',
+  title='Rubik cho người mới: đọc công thức, bốn bước giải, chọn khối, đi thi | HLV Sức Khỏe',
+  desc='Rubik cho người chưa từng giải: 26 mẩu chứ không phải 54 ô, đọc R U F, bốn bước giải, mua khối nào, đi thi ra sao. Xoay thử khối ngay trong trang. Từ Thái Minh năm 1982 tới 2,51 giây.',
+  ogt='Rubik: từ 22,95 xuống 2,51 giây', ogd='Khối vẫn thế. Chỉ cách nhìn là khác.',
+  kicker='Thể thao · Khu trò chơi · Cho người mới', h1='Rubik: từ 22,95 xuống <em>2,51 giây</em>',
+  dek='Nhà vô địch thế giới đầu tiên là một cậu học sinh sinh ở Việt Nam. Bài này cho bạn xoay khối, soi từng loại mẩu, đi qua bốn bước giải, và xem đúng ca trộn của kỷ lục 2,51 giây.',
+  read='Đọc và thử 6–12 phút', stitle='Khối rubik xoay được', ssub='Bấm để xoay từng mặt · Lời giải kỷ lục trong hình chỉ minh họa thời gian',
+  tools=row('Xoay', b('data-xoay','R','R')+b('data-xoay','Rp','R’')+b('data-xoay','U','U')+b('data-xoay','Up','U’')+b('data-xoay','F','F')+b('data-xoay','Fp','F’'))
+       +row('Làm', b('data-lam','tron','Trộn')+b('data-lam','tua','Tua ngược')+b('data-lam','sau','▶ R U R’ U’ sáu lần'))
+       +row('Soi mẩu', b('data-khoi','nguyen','Cả khối')+b('data-khoi','tam','Tâm')+b('data-khoi','canh','Cạnh')+b('data-khoi','goc','Góc'))
+       +row('Bốn bước', b('data-buoc','b1','1. Chữ thập')+b('data-buoc','b2','2. Tầng một')+b('data-buoc','b3','3. Tầng hai')+b('data-buoc','b4','4. Tầng cuối'))
+       +row('Xem', b('data-act','kyluc','▶ 2,51 giây, Quảng Châu 2026',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Rubik có 6 tâm, 12 cạnh, 8 góc. Bốn bước cho người mới: chữ thập, tầng một, tầng hai, tầng cuối. Bật JavaScript để xoay thử.',
+  src='Nguồn: Kỷ lục 2,51 giây: <a href="https://ruwix.com/blog/rubiks-cube-world-record-2_51-xuanyi-geng/" rel="noopener">Ruwix</a> · Các kỷ lục trước: <a href="https://ruwix.com/the-rubiks-cube/history-of-the-world-record-evolution/" rel="noopener">Ruwix</a> · Thái Minh: <a href="https://en.wikipedia.org/wiki/Minh_Thai" rel="noopener">Wikipedia</a> · Luật thi: <a href="https://en.wikipedia.org/wiki/Speedcubing" rel="noopener">Wikipedia</a> · Bịt mắt: <a href="https://www.guinnessworldrecords.com/world-records/fastest-time-to-solve-a-rubiks-cube-blindfolded" rel="noopener">Guinness</a> · Kỷ lục Việt Nam: <a href="https://www.myhobby.vn/blogs/rubik-speedcubing/ky-luc-rubik-the-gioi-viet-nam-theo-wca" rel="noopener">MyHobby</a>.'),
+ trang('yoyo', pre=KHOP, back='#khu-tro-choi', backtxt='← Khu trò chơi',
+  title='Yoyo cho người mới: ném, ngủ, ba trò đầu tiên, mua quả nào | HLV Sức Khỏe',
+  desc='Yoyo cho người mới: ném thế nào cho ngủ, vì sao quả thi đấu không tự lên, ba trò đầu tiên, mua quả nào, năm nội dung thi. Thử trục liền và bạc đạn. Từ chức vô địch thứ tư liên tiếp của Mir Kim.',
+  ogt='Yoyo: ba phút ở Himeji', ogd='Quả yoyo giỏi nhất là quả không chịu lên.',
+  kicker='Thể thao · Khu trò chơi · Cho người mới', h1='Yoyo: <em>ba phút</em> ở Himeji',
+  dek='Quả yoyo hồi nhỏ xuống rồi lên. Quả của nhà vô địch xuống rồi ở lại. Bài này cho bạn ném thử, so hai loại trục, xem ba trò đầu tiên và năm nội dung thi, rồi trở lại sân khấu ở Nhật.',
+  read='Đọc và thử 6–12 phút', stitle='Bàn tay, sợi dây và quả yoyo', ssub='Thời gian ngủ là mức thường gặp · Dưới: hai loại trục và năm nội dung thi',
+  tools=row('Ném', b('data-nem','ngu','Ném cho ngủ')+b('data-nem','len','Ném rồi giật lên')+b('data-nem','thu','Bó dây'))
+       +row('Trục', b('data-truc','go','Trục liền')+b('data-truc','bi','Bạc đạn',True))
+       +row('Trò', b('data-tro','cho','▶ Dắt chó')+b('data-tro','noi','▶ Xích đu em bé')+b('data-tro','vong','▶ Vòng quanh thế giới'))
+       +row('Nội dung thi', b('data-nd','a1','1A',True)+b('data-nd','a2','2A')+b('data-nd','a3','3A')+b('data-nd','a4','4A')+b('data-nd','a5','5A'))
+       +row('Xem', b('data-act','mir','▶ Mir Kim, Himeji 2026',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Yoyo: ném mạnh và thẳng, để yên tay cho quả ngủ, rồi giật nhẹ cho lên; loại thi đấu phải bó dây mới lên. Bật JavaScript để thử.',
+  src='Nguồn: Giải thế giới 2026: <a href="https://forums.yoyoexpert.com/t/world-yoyo-contest-2026-results/451038" rel="noopener">YoYoExpert</a> · Mir Kim: <a href="https://yoyoarchive.org/profiles/mir-kim" rel="noopener">YoYo Archive</a> · Luật chấm: <a href="https://iyyf.org/?p=2081" rel="noopener">IYYF</a> · Lịch sử: <a href="https://en.wikipedia.org/wiki/Yo-yo" rel="noopener">Wikipedia</a> · Việt Nam 2025: <a href="https://forums.yoyoexpert.com/t/vietnam-national-yo-yo-championship-2025/435570" rel="noopener">YoYoExpert</a> · Giải thế giới 2027: <a href="https://www.netjuggler.net/En/event/317-world-yo-yo-contest-2027-championnat-du-monde-de-yo-yo-a-calgary.html" rel="noopener">NetJuggler</a>.'),
+ trang('phi-tieu', pre=KHOP, back='#nha-thi-dau', backtxt='← Nhà thi đấu',
+  title='Phi tiêu cho người mới: luật 501, nhắm vào đâu, cách ném | HLV Sức Khỏe',
+  desc='Phi tiêu cho người chưa biết gì: luật 501, vòng đôi vòng ba, người mới nên nhắm vào đâu thay vì 20, cách đứng và ném. Ném thử 100 mũi trên hình. Từ ván chín mũi của Michael Smith.',
+  ogt='Phi tiêu: hai người, chín mũi', ogd='Người mới đừng nhắm 20. Xem bản đồ chỗ nhắm.',
+  kicker='Thể thao · Nhà thi đấu · Cho người mới', h1='Phi tiêu: hai người, <em>chín mũi</em>',
+  dek='Vòng rộng 8 mm, đứng cách 2,37 mét. Bài này cho bạn chọn tay ném, chọn chỗ nhắm, ném một trăm mũi rồi đọc điểm trung bình, và xem lại ván phi tiêu kinh ngạc nhất ở chung kết thế giới 2023.',
+  read='Đọc và thử 6–12 phút', stitle='Bảng phi tiêu đúng kích thước', ssub='Độ tản của tay ném là giả định · Bản đồ màu: nhắm vào đâu thì được bao nhiêu điểm',
+  tools=row('Tay ném', b('data-tay','moi','Người mới',True)+b('data-tay','kha','Chơi đều')+b('data-tay','gioi','Thi đấu'))
+       +row('Nhắm', b('data-nham','t20','Ba lần 20',True)+b('data-nham','t19','Ba lần 19')+b('data-nham','bull','Tâm')+b('data-nham','trai','Góc dưới trái'))
+       +row('Ném', b('data-nem','ba','▶ Ba mũi',cls='hot')+b('data-nem','tram','▶ 100 mũi')+b('data-ban','bando','Bản đồ điểm'))
+       +row('Kết ván', b('data-ket','k170','170')+b('data-ket','k121','121')+b('data-ket','k32','32'))
+       +row('Xem', b('data-act','smith','▶ Ván chín mũi, 2023',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Phi tiêu 501: mỗi người bắt đầu với 501 điểm, mỗi lượt ba mũi, trừ dần về 0, mũi cuối phải trúng vòng đôi hoặc tâm đỏ. Bật JavaScript để ném thử.',
+  src='Nguồn: Chung kết 2023: <a href="https://www.si.com/extra-mustard/2023/01/03/world-darts-championship-final-back-and-forth" rel="noopener">Sports Illustrated</a>, <a href="https://www.skysports.com/darts/news/12288/12779247/world-darts-championship-michael-smith-defeats-michael-van-gerwen-to-claim-glory-at-alexandra-palace" rel="noopener">Sky Sports</a> · Kích thước: <a href="https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts" rel="noopener">Bang Tây Úc</a> · Chỗ nhắm tốt nhất: <a href="https://www.stat.cmu.edu/~ryantibs/papers/darts-signif.pdf" rel="noopener">Tibshirani và cộng sự</a> · Giải 2026/27: <a href="https://arynews.tv/bigger-crowd-5m-pot-128-contenders-complete-guide-to-the-2027-pdc-world-darts-championship" rel="noopener">ARY News</a> · Lịch 2027: <a href="https://pdpa.co.uk/news/2027-pdc-calendar/" rel="noopener">PDPA</a> · Châu Á 2026: <a href="https://dartsnews.com/pdc/macau-darter-pulls-off-a-stunning-upset-with-world-darts-championship-qualification-paolo-nebrida-wins-asian-championship-and-clinches-a-second-world-darts-championship-berth" rel="noopener">DartsNews</a>.'),
+ trang('cheo-kayak-va-sup', pre=KHOP, back='#ben-thuyen', backtxt='← Bến thuyền',
+  title='Chèo kayak và SUP cho người mới: giữ thăng bằng, chèo thẳng, đọc gió | HLV Sức Khỏe',
+  desc='Chèo kayak và ván đứng SUP cho người mới: chọn loại nào, đứng sao cho khỏi ngã, chèo sao cho thẳng, vì sao gió từ bờ ra là nguy nhất, mang đồ gì. Thử ba hướng gió. Từ chuyến 110 ngày của Aleksander Doba.',
+  ogt='Chèo kayak và SUP: đọc gió trước đã', ogd='Chèo ra 10 phút, về mất bao lâu?',
+  kicker='Thể thao · Bến thuyền · Cho người mới', h1='Chèo kayak và SUP: <em>đọc gió</em> trước đã',
+  dek='Nước sát bờ lặng như gương, đó có khi là cái bẫy. Bài này cho bạn thử đứng, quỳ, ngồi, thử chèo một bên, xem gió đẩy mình đi đâu, và theo một ông cụ 70 tuổi vượt Đại Tây Dương bằng tay.',
+  read='Đọc và thử 6–12 phút', stitle='Thăng bằng, hướng đi và gió', ssub='Tốc độ chèo và gió là giả định',
+  tools=row('Tư thế', b('data-tu','dung','Đứng ván',True)+b('data-tu','quy','Quỳ')+b('data-tu','ngoi','Ngồi kayak'))
+       +row('Mặt nước', b('data-song','lang','Lặng',True)+b('data-song','song','▶ Có sóng'))
+       +row('Chèo', b('data-cheo','mot','▶ Một bên')+b('data-cheo','doi','Đổi bên',True)+b('data-cheo','quat','Quạt vòng'))
+       +row('Gió', b('data-gio','ra','▶ Từ bờ ra',True)+b('data-gio','vao','▶ Vào bờ')+b('data-gio','khong','▶ Không gió'))
+       +row('Xem', b('data-act','doba','▶ Doba, 110 ngày',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Chèo kayak và SUP: chọn nước lặng, mặc áo phao, đi ngược gió trước, không ra khi gió thổi từ bờ ra biển. Bật JavaScript để thử.',
+  src='Nguồn: Aleksander Doba: <a href="https://explorersweb.com/aleksander-doba-crosses-the-atlantic-in-his-kayak-for-the-third-time-2017-09-05-28487/" rel="noopener">ExplorersWeb</a>, <a href="https://en.wikipedia.org/wiki/Aleksander_Doba" rel="noopener">Wikipedia</a> · An toàn: <a href="https://rnli.org/safety/choose-your-activity/stand-up-paddle-boarding" rel="noopener">RNLI</a> · Quy định Đà Nẵng: <a href="https://vtv8.vtv.vn/da-nang-siet-quan-ly-cheo-sup-quy-dinh-ro-khung-gio-va-vung-hoat-dong-107260402221527824.htm" rel="noopener">VTV8</a> · Giải Đà Nẵng: <a href="https://tienphong.vn/soi-noi-cuoc-dua-van-cheo-dung-tren-bien-da-nang-post1872191.tpo" rel="noopener">Tiền Phong</a> · Phán quyết 2020: <a href="https://www.sportbusiness.com/news/cas-rules-isa-and-icf-can-organise-sup-events-isa-to-govern-at-olympic-level/" rel="noopener">SportBusiness</a> · Giải 2027: <a href="https://www.totalsup.com/news/san-clemente-california-to-host-the-2027-isa-world-sup-championships/" rel="noopener">ISA</a>, <a href="https://paddleworldwide.com/competitions/2027-marathon-paddle-world-championships" rel="noopener">Paddle Worldwide</a>.'),
+ trang('di-bo-hang-ngay', pre=KHOP, back='#san-dien-kinh', backtxt='← Sân điền kinh',
+  title='Đi bộ hằng ngày: bao nhiêu bước, nhanh cỡ nào, lịch sáu tuần | HLV Sức Khỏe',
+  desc='Đi bộ hằng ngày cho người mới: 7.000 bước đã được phần lớn lợi ích, nhịp 100 bước mỗi phút, ba lỗi dáng đi, lịch sáu tuần. Đổi nhịp và dáng ngay trên hình. Từ cụ Bert 86 tuổi và bốn ngày ở Nijmegen.',
+  ogt='Đi bộ hằng ngày: 7.000 bước là đủ', ogd='Nói được cả câu nhưng không hát nổi: đó là đúng nhịp.',
+  kicker='Thể thao · Sân điền kinh · Cho người mới', h1='Đi bộ hằng ngày: <em>7.000 bước</em> là đủ',
+  dek='Con số 10.000 sinh ra từ tên một cái máy đếm bước. Bài này cho bạn thử ba nhịp đi, so ba mức bước mỗi ngày, sửa ba lỗi dáng, và đi cùng 45.761 người trong bốn ngày ở Hà Lan.',
+  read='Đọc và thử 6–12 phút', stitle='Một đoạn phố, đi đúng nhịp thật', ssub='Dưới trái: nguy cơ so với 2.000 bước · Dưới phải: nửa giờ đi được bao nhiêu',
+  tools=row('Nhịp', b('data-nhip','dao','Đi dạo')+b('data-nhip','nhanh','Đi nhanh',True)+b('data-nhip','rat','Rất nhanh'))
+       +row('Dáng', b('data-dang','dung','Đúng',True)+b('data-dang','cui','Cúi điện thoại')+b('data-dang','sai','Sải quá dài'))
+       +row('Mỗi ngày', b('data-ngay','b2','2.000 bước')+b('data-ngay','b7','7.000 bước',True)+b('data-ngay','b10','10.000 bước'))
+       +row('Xem', b('data-act','nijmegen','▶ Bốn ngày ở Nijmegen',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Đi bộ hằng ngày: khoảng 7.000 bước đã được phần lớn lợi ích; nhịp 100 bước mỗi phút là mức vừa, nói được mà không hát nổi. Bật JavaScript để thử.',
+  src='Nguồn: Số bước: <a href="https://www.eurekalert.org/news-releases/1092159" rel="noopener">Lancet Public Health 2025, qua EurekAlert</a> · Nhịp bước: <a href="https://ijbnpa.biomedcentral.com/articles/10.1186/s12966-019-0769-6" rel="noopener">CADENCE-Adults 2019</a> · Gốc của 10.000: <a href="https://www.popsci.com/health/10000-steps-debunk-science/" rel="noopener">Popular Science</a> · Vierdaagse: <a href="https://en.wikipedia.org/wiki/International_Four_Days_Marches_Nijmegen" rel="noopener">Wikipedia</a>, <a href="https://www.4daagse.nl/en/about-the-4days-marches/history" rel="noopener">4daagse.nl</a> · Ngày 2027: <a href="https://www.nijmegenonline.nl/en/four-days-marches-nijmegen/" rel="noopener">Nijmegen Online</a> · Mức 150 phút mỗi tuần: khuyến cáo của WHO.'),
+ trang('da-cau', pre=KHOP, back='#nha-thi-dau', backtxt='← Nhà thi đấu',
+  title='Đá cầu cho người mới: tâng cầu, luật hai chạm, cú cúp | HLV Sức Khỏe',
+  desc='Đá cầu cho người mới: bốn chỗ để tâng, vì sao quả cầu khựng lại giữa trời, luật hai chạm, bốn chạm, cúp và chắn. Thử từng đòn trên sân đúng tỉ lệ. Từ bảy huy chương vàng thế giới của Việt Nam năm 2026.',
+  ogt='Đá cầu: bảy vàng ở Hagen', ogd='Trò chơi giờ ra chơi có vua của nó. Và vua là mình.',
+  kicker='Thể thao · Nhà thi đấu · Cho người mới', h1='Đá cầu: <em>bảy vàng</em> ở Hagen',
+  dek='Từ vòng tròn sân trường tới tấm lưới. Bài này cho bạn tâng bằng bốn chỗ khác nhau, đếm chạm như trọng tài, so quả cầu với quả bóng, và thử bộ ba cúp, chắn, bỏ nhỏ.',
+  read='Đọc và thử 6–12 phút', stitle='Sân đá cầu nhìn ngang', ssub='Lưới nam 1,60 m, đúng tỉ lệ · Dưới: đường bay của cầu và bóng, số chạm',
+  tools=row('Tâng bằng', b('data-tang','trong','Má trong',True)+b('data-tang','dui','Đùi')+b('data-tang','mu','Mu bàn chân')+b('data-tang','nguc','Ngực'))
+       +row('Luật', b('data-luat','hai','▶ Hai chạm')+b('data-luat','ba','▶ Ba chạm'))
+       +row('Trên lưới', b('data-don','cup','▶ Cúp',cls='hot')+b('data-don','chan','▶ Chắn',cls='hot')+b('data-don','nho','▶ Bỏ nhỏ',cls='hot'))
+       +row('Xem', b('data-act','so','Cầu và bóng')+b('data-act','hagen','▶ Hagen 2026',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Đá cầu: dùng chân, đùi, ngực, đầu, không dùng tay; mỗi người tối đa hai chạm liên tiếp; lưới nam 1,60 m, nữ 1,50 m. Bật JavaScript để thử.',
+  src='Nguồn: Giải thế giới 2026: <a href="https://english.vov.vn/en/sports/vietnam-tops-world-shuttlecock-championships-with-seven-gold-medals-post1328971.vov" rel="noopener">VOV</a>, <a href="https://thethao.congan.com.vn/tin-tuc/giai-da-cau-vo-dich-the-gioi-2026-viet-nam-dung-nhat-toan-doan-gianh-7-hcv-1-hcb-1-hcd_197139.html" rel="noopener">Công an TP.HCM</a> · Luật và quả cầu: <a href="https://thethaothientruong.vn/tin-tuc/luat-da-cau.html" rel="noopener">Thể thao Thiên Trường</a>, <a href="https://seasia.co/2026/12/18/badminton-without-rackets-viet-nam-has-been-doing-it-for-centuries" rel="noopener">Seasia</a> · Lịch sử giải: <a href="https://en.wikipedia.org/wiki/Jianzi" rel="noopener">Wikipedia</a>.'),
+ trang('bida', pre=SAN, back='#nha-thi-dau', backtxt='← Nhà thi đấu',
+  title='Bida cho người mới: ba băng, cách đứng, cách nhìn đường bi | HLV Sức Khỏe',
+  desc='Bida ba băng cho người chưa biết gì: luật ba dòng, cách đứng và làm cầu tay, nhìn góc bật băng, buổi tập một giờ. Tự đánh trên bàn mô phỏng đúng tỉ lệ. Từ chung kết thế giới toàn Việt Nam 2023.',
+  ogt='Bida ba băng: con đường vòng', ogd='Lệch 1,5 độ là mất điểm. Tự đánh thử một cú.',
+  kicker='Thể thao · Nhà thi đấu · Cho người mới', h1='Bida ba băng: <em>con đường vòng</em>',
+  dek='Bi của bạn phải đi thăm ba bức tường rồi mới được tới bi thứ hai. Bài này cho bạn ngắm và đánh trên bàn mô phỏng, đếm băng như trọng tài, và xem lại đêm hai người Việt tranh chức vô địch thế giới.',
+  read='Đọc và thử 6–12 phút', stitle='Bàn 2,84 × 1,42 mét nhìn từ trên', ssub='Bấm lên bàn để chọn hướng · Dưới: chuỗi băng và bi mà bi chủ đã chạm',
+  tools=row('Cú mẫu', b('data-the','truoc','▶ Ba băng trước',True)+b('data-the','sau','▶ Bi trước, băng sau')+b('data-the','thieu','▶ Thiếu băng'))
+       +row('Tự đánh', b('data-act','lechtrai','↺ Lệch trái')+b('data-act','lechphai','↻ Lệch phải')+b('data-act','danh','▶ Đánh',cls='hot'))
+       +row('Xem', b('data-act','ankara','▶ Ankara 2023',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Bida ba băng: bi chủ phải chạm cả hai bi kia, và chạm băng ít nhất ba lần trước khi tới bi thứ hai. Bật JavaScript để tự đánh.',
+  src='Nguồn: Chung kết 2023: <a href="https://tv.kozoom.com/en/all-cue-sports/news/what-a-sensational-world-champion-phuong-vinh-bao" rel="noopener">Kozoom</a>, <a href="https://vietnamnews.vn/sports/1594123/the-cue-master-vinh-s-unexpected-path-to-success.html" rel="noopener">Việt Nam News</a>, <a href="https://e.vnexpress.net/news/sports/vietnamese-player-beats-compatriot-wins-world-billiards-championship-in-1st-attempt-4651826.html" rel="noopener">VnExpress</a> · Các đời vô địch: <a href="https://en.wikipedia.org/wiki/UMB_World_Three-cushion_Championship" rel="noopener">Wikipedia</a> · Đồng đội 2026: <a href="https://dtinews.dantri.com.vn/culture-and-sport/vietnam-defeat-hosts-germany-to-win-world-billiards-championship-20260302073119263.htm" rel="noopener">Dân trí</a> · Luật, bàn, bi: <a href="https://en.wikipedia.org/wiki/Three-cushion_billiards" rel="noopener">Wikipedia</a> · Lịch 2027: <a href="https://www.umb-carom.org/calendar" rel="noopener">UMB</a>.'),
+ trang('yoga', pre=KHOP, back='#phong-tap', backtxt='← Phòng tập',
+  title='Yoga cho người mới: sáu tư thế, cách gập người, cách thở | HLV Sức Khỏe',
+  desc='Yoga cho người cứng như gỗ: sáu tư thế tháng đầu, gập người sao cho lưng không phải bù, thở 4 – 6, buổi tập 20 phút. Yoga giúp đau lưng tới đâu theo Cochrane. Xem từng tư thế trên hình.',
+  ogt='Yoga: đưa sàn nhà lên gần tay', ogd='Cứng thì kê gạch. Gạch không chấm điểm ai.',
+  kicker='Thể thao · Phòng tập · Cho người mới', h1='Yoga: <em>đưa sàn nhà</em> lên gần tay',
+  dek='Một cậu bé ốm yếu ở Mysore lớn lên thành người thầy dạy cả thế giới dùng cục gạch. Bài này cho bạn xem sáu tư thế, so hai cách gập người, thở theo vòng tròn, và đọc bằng chứng cho đúng mức.',
+  read='Đọc và thử 6–12 phút', stitle='Tấm thảm nhìn ngang', ssub='Hình giản lược · Dưới: nhịp thở và số người khó chịu khi tập',
+  tools=row('Tư thế', b('data-the','nui','Trái núi',True)+b('data-the','cay','Cái cây')+b('data-the','chien','Chiến binh')+b('data-the','cho','Chó úp mặt')+b('data-the','embe','Em bé')+b('data-the','nam','Xác chết'))
+       +row('Gập người', b('data-gap','gang','Gắng chạm sàn')+b('data-gap','gach','Có gạch'))
+       +row('Thở', b('data-tho','deu','4 – 4',True)+b('data-tho','dai','4 – 6'))
+       +row('Bằng chứng', b('data-so','khongtap','So với không tập',True)+b('data-so','tapkhac','So với tập khác'))
+       +row('Xem', b('data-act','chao','▶ Chào mặt trời',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Yoga cho người mới: gập từ hông, gối mềm, kê gạch khi cứng, không nín thở, đau nhói thì dừng. Bật JavaScript để xem tư thế.',
+  src='Nguồn: Iyengar: <a href="https://en.wikipedia.org/wiki/B._K._S._Iyengar" rel="noopener">Wikipedia</a> · Krishnamacharya: <a href="https://en.wikipedia.org/wiki/Krishnamacharya" rel="noopener">Wikipedia</a> · Đau lưng: <a href="https://www.cochrane.org/evidence/CD010671" rel="noopener">Cochrane 2022</a> · Giải Yogasana thế giới: <a href="https://thebridge.in/yoga/india-102-golds-world-yogasana-championships-2026-56678" rel="noopener">The Bridge</a> · Giải quốc gia: <a href="https://baovephapluat.vn/the-thao-giai-tri/giai-vo-dich-yoga-quoc-gia-lan-viii-dien-ra-tai-nha-trang-khanh-hoa-tu-23-25-10-208644.html" rel="noopener">Bảo vệ pháp luật</a>, <a href="https://vyf.org.vn/cac-giai-dau/" rel="noopener">Liên đoàn Yoga Việt Nam</a>.'),
+ trang('cau-may', pre=KHOP, back='#nha-thi-dau', backtxt='← Nhà thi đấu',
+  title='Cầu mây cho người mới: ba chạm, cú phát, cú lộn, người chắn | HLV Sức Khỏe',
+  desc='Cầu mây cho người chưa biết gì: ba chạm không tay, ba vai trên sân, cú phát bằng chân, cú lộn và người chắn quay lưng. Xem chậm từng pha. Từ hiệp ba chung kết Asiad 2026 của nữ Việt Nam.',
+  ogt='Cầu mây: Nagoya, hiệp ba', ogd='Bóng chuyền của đôi chân. Đếm: một, hai, ba, sang.',
+  kicker='Thể thao · Nhà thi đấu · Cho người mới', h1='Cầu mây: Nagoya, <em>hiệp ba</em>',
+  dek='Bị dẫn 8 – 13, gỡ lên 14 – 13, rồi vẫn thua hiệp. Bài này cho bạn hiểu môn mà nữ Việt Nam đang giữ vàng châu Á: đếm chạm, xem ba vai, và xem chậm một cú lộn từ lúc rời sàn tới lúc đáp.',
+  read='Đọc và thử 6–12 phút', stitle='Sân cầu mây nhìn ngang', ssub='Lưới nữ 1,42 m, đúng tỉ lệ · Dưới: ba vai và điểm ba hiệp ở Nagoya',
+  tools=row('Pha bóng', b('data-pha','phat','▶ Phát')+b('data-pha','bacham','▶ Ba chạm')+b('data-pha','lon','▶ Cú lộn',cls='hot')+b('data-pha','chan','▶ Bị chắn')+b('data-pha','bonho','▶ Bỏ nhỏ'))
+       +row('Vai', b('data-vai','tekong','Người phát')+b('data-vai','chuyen','Người chuyền')+b('data-vai','cong','Người tấn công'))
+       +row('Xem', b('data-act','nagoya','▶ Nagoya 2026',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Cầu mây: mỗi bên tối đa ba chạm, không dùng tay, một người được chạm liên tiếp; lưới nam 1,52 m, nữ 1,42 m. Bật JavaScript để xem.',
+  src='Nguồn: Chung kết Asiad 2026: <a href="https://www.vietnamplus.vn/asiad-2026-cau-may-nu-viet-nam-vuot-qua-suc-ep-de-bao-ve-tam-huy-chuong-vang-post1139827.vnp" rel="noopener">VietnamPlus</a>, <a href="https://www.hoilhpn.org.vn/web/guest/tin-chi-tiet/-/chi-tiet/cau-may-nu-viet-nam-gianh-huy-chuong-vang-asiad-2026-sau-tran-thang-nghet-tho-1007901-1.html" rel="noopener">Hội Liên hiệp Phụ nữ Việt Nam</a> · Huy chương: <a href="https://en.wikipedia.org/wiki/Sepak_takraw_at_the_2026_Asian_Games" rel="noopener">Wikipedia</a> · Sân, cầu, lịch sử: <a href="https://en.wikipedia.org/wiki/Sepak_takraw" rel="noopener">Wikipedia</a> · Hiệp 15 điểm: <a href="https://sepaktakraw.one/istaf-law-of-the-game" rel="noopener">ISTAF</a> · Giải thế giới 2027: <a href="https://voi.id/en/sports/579810" rel="noopener">VOI</a> · SEA Games 34: <a href="https://thanhnien.vn/sea-games-34-tai-malaysia-giu-nguyen-43-mon-viet-nam-bi-anh-huong-nang-ne-185261206085459014.htm" rel="noopener">Thanh Niên</a>.'),
+ trang('futsal', pre=SAN, back='#nha-thi-dau', backtxt='← Nhà thi đấu',
+  title='Futsal cho người mới: luật, vòng xoay, lỗi thứ sáu, thủ môn lên | HLV Sức Khỏe',
+  desc='Futsal cho người quen bóng đá: đồng hồ dừng, bốn giây, lỗi cộng dồn, quả bóng ít nảy, ba đội hình và vòng xoay, năm đánh bốn. Xem từng tình huống trên sân đúng tỉ lệ. Từ trận Nga – Việt Nam 2021.',
+  ogt='Futsal: phút 39 ở Litva', ogd='Khoảng trống không nằm sẵn. Nó được làm ra.',
+  kicker='Thể thao · Nhà thi đấu · Cho người mới', h1='Futsal: <em>phút 39</em> ở Litva',
+  dek='Một phút ở đây dài hơn một phút trên sân lớn. Bài này cho bạn xem vòng xoay làm ra khoảng trống, đếm lỗi như trọng tài, thả hai quả bóng để so, và trở lại trận Việt Nam làm á quân thế giới phải nhìn đồng hồ.',
+  read='Đọc và thử 6–12 phút', stitle='Sân 40 × 20 mét nhìn từ trên', ssub='Đỏ tấn công sang phải · Dưới: bốn giây, bảng lỗi, hai quả bóng nảy',
+  tools=row('Đội hình', b('data-doi','vuong','2-2',True)+b('data-doi','kc','1-2-1')+b('data-doi','hang','4-0'))
+       +row('Tình huống', b('data-act','xoay','▶ Vòng xoay',cls='hot')+b('data-act','gk','▶ Năm đánh bốn')+b('data-act','sau','▶ Lỗi thứ sáu')+b('data-act','bongiay','▶ Bốn giây')+b('data-act','nay','Thả bóng'))
+       +row('Xem', b('data-act','litva','▶ Nga – Việt Nam 2021',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Futsal: năm người mỗi đội, hai hiệp 20 phút bóng lăn, không việt vị, đặt bóng phải đá trong bốn giây, từ lỗi thứ sáu bị phạt 10 mét không hàng rào. Bật JavaScript để xem.',
+  src='Nguồn: Nga – Việt Nam 2021: <a href="http://en.vff.org.vn/lost-2-3-in-the-match-with-the-runner-up-of-the-world-in-round-of-16-vietnam-futsal-team-completes-the-journey-at-fifa-futsal-world-cup-2021/" rel="noopener">VFF</a>, <a href="https://en.wikipedia.org/wiki/2021_FIFA_Futsal_World_Cup" rel="noopener">Wikipedia</a> · Đội tuyển Việt Nam: <a href="https://en.wikipedia.org/wiki/Vietnam_men%27s_national_futsal_team" rel="noopener">Wikipedia</a> · Luật, bóng, lịch sử: <a href="https://en.wikipedia.org/wiki/Futsal" rel="noopener">Wikipedia</a> · Lịch 2027: <a href="https://thethao247.vn/63-lich-thi-dau-futsal-2027-lich-tuyen-viet-nam-hdbank-vdqg-va-vong-loai-chau-a-c1-d451261.html" rel="noopener">Thể thao 247</a>.'),
+ trang('karate', pre=VO, back='#vo-duong', backtxt='← Võ đường',
+  title='Karate cho người mới: ba mức điểm, senshu, kata đồng đội | HLV Sức Khỏe',
+  desc='Karate cho người chưa biết gì: đấm 1 điểm, đá thân 2, đá đầu 3, cú đấm phải dừng cách da bao nhiêu, senshu và 14 giây cuối, kata ba người. Thử từng đòn trên hình. Từ huy chương vàng Asiad 2026.',
+  ogt='Karate: ba người, một nhịp', ogd='Đấm hết sức rồi dừng cách da hai phân. Thử xem bạn dừng ở đâu.',
+  kicker='Thể thao · Võ đường · Cho người mới', h1='Karate: <em>ba người</em>, một nhịp',
+  dek='Một nửa môn này là đánh với không khí mà phải thật như có người. Nửa kia là đánh với người mà phải biết dừng. Bài này cho bạn thử ba mức điểm, ba cách dừng tay, và tìm người lệch nhịp trong một bài quyền.',
+  read='Đọc và thử 6–12 phút', stitle='Thảm 8 × 8 mét, nhìn ngang', ssub='Dưới trái: bảng điểm · Dưới phải: nắm đấm trước cằm, hoặc nhịp của ba người',
+  tools=row('Ra đòn', b('data-don','dam','▶ Đấm · 1')+b('data-don','than','▶ Đá thân · 2')+b('data-don','dau','▶ Đá đầu · 3',cls='hot')+b('data-don','nga','▶ Quét rồi đấm · 3'))
+       +row('Dừng tay', b('data-kc','xa','Quá xa')+b('data-kc','vua','Sát da')+b('data-kc','qua','Quá tay'))
+       +row('Xem', b('data-act','senshu','▶ Còn 14 giây',cls='hot')+b('data-act','kata','▶ Kata ba người',cls='hot')+b('data-act','lechnhip','▶ Lệch một nhịp')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Karate: đấm 1 điểm, đá thân 2, đá đầu hoặc đánh người đã ngã 3; hơn 8 điểm thì thắng luôn; hòa thì ai ghi điểm trước thắng. Bật JavaScript để thử.',
+  src='Nguồn: Kata đồng đội nữ Asiad 2026: <a href="https://nhandan.vn/ba-co-gai-vang-mo-man-asiad-20-post990631.html" rel="noopener">Nhân Dân</a>, <a href="https://vietnamnet.vn/en/vietnam-karate-trio-in-tears-after-winning-asian-games-gold-2557784.html" rel="noopener">VietnamNet</a>, <a href="https://anninhthudo.vn/viet-nam-co-huy-chuong-vang-dau-tien-tai-asiad-2026-post669295.antd" rel="noopener">An ninh Thủ đô</a> · Luật: <a href="https://karateliitto.fi/app/uploads/2024/02/WKF_Kumite_Competition_Rules_2024.pdf" rel="noopener">WKF 2024</a> · Chung kết Tokyo 2020: <a href="https://www.aljazeera.com/sports/2021/8/7/irans-ganjzadeh-wins-karate-olympic-gold-opponent-disqualified" rel="noopener">Al Jazeera</a> · Lịch sử: <a href="https://en.wikipedia.org/wiki/Karate" rel="noopener">Wikipedia</a> · Lịch 2027: <a href="https://karate.news/en/articles/wkf-2027-calendar-every-date-of-the-karate-season" rel="noopener">Karate News</a>, <a href="https://fr.apanews.net/not-to-be-missed/karate-la-wkf-devoile-son-calendrier-2027/" rel="noopener">APA</a>.'),
+ trang('vovinam', pre=VO, back='#vo-duong', backtxt='← Võ đường',
+  title='Vovinam cho người mới: đòn kẹp chân, luật, hệ đai | HLV Sức Khỏe',
+  desc='Vovinam cho người chưa biết gì: vì sao kẹp chân hạ được người đứng, 21 đòn chân tấn công, luật đối kháng, ý nghĩa màu đai. Xem chậm từng đòn. Từ buổi ra mắt ở Nhà hát Lớn Hà Nội năm 1939.',
+  ogt='Vovinam: đôi chân biết bay', ogd='Hai lực ngược chiều, cách nhau một ống chân. Xem chậm sẽ thấy.',
+  kicker='Thể thao · Võ đường · Cho người mới', h1='Vovinam: <em>đôi chân</em> biết bay',
+  dek='Clip kẹp cổ của môn này đi khắp thế giới, và ai cũng hỏi có thật không. Bài này cho bạn xem chậm bốn cách làm đối thủ ngã, thấy hai lực đi ngược chiều nhau, và hiểu cái chào tay đặt lên tim.',
+  read='Đọc và thử 6–12 phút', stitle='Hai môn sinh trên thảm', ssub='Dưới trái: hai lực trên ống chân · Dưới phải: hệ đai',
+  tools=row('Đòn', b('data-don','thap','▶ Kẹp chân',cls='hot')+b('data-don','co','▶ Kẹp cổ',cls='hot')+b('data-don','quetngang','▶ Quét ngã')+b('data-don','bat','▶ Bắt chân'))
+       +row('Lực', b('data-luc','motphia','▶ Chỉ đẩy cổ chân')+b('data-luc','haiphia','▶ Đủ hai lực'))
+       +row('Đai', b('data-dai','dai0','Lam')+b('data-dai','dai1','Vàng')+b('data-dai','dai2','Đỏ')+b('data-dai','dai3','Trắng'))
+       +row('Xem', b('data-act','chao','▶ Nghiêm lễ')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Vovinam: đòn kẹp chân dùng hai lực ngược chiều, một chân đẩy cổ chân, một chân kéo sau gối; có 21 đòn chân tấn công; đai lam, vàng, đỏ, trắng. Đừng tự thử ở nhà. Bật JavaScript để xem.',
+  src='Nguồn: Lịch sử: <a href="https://en.wikipedia.org/wiki/Vovinam" rel="noopener">Wikipedia</a> và tài liệu lịch sử Vovinam của Đại học Duy Tân · Luật: tài liệu luật thi đấu đối kháng Vovinam của Đại học Duy Tân (không ghi năm) · Giải thế giới 2025, 2027: <a href="https://baovanhoa.vn/the-thao/vovinam-viet-nam-bao-ve-thanh-cong-ngoi-dau-giai-the-gioi-2025-179853.html" rel="noopener">Văn Hóa</a> · Giải Paris 2026: <a href="https://www.vietnamplus.vn/vovinam-viet-vo-dao-hoi-tu-tai-paris-danh-dau-30-nam-phat-trien-toan-cau-post1126319.vnp" rel="noopener">VietnamPlus</a> · SEA Games 34: <a href="https://thanhnien.vn/sea-games-34-tai-malaysia-giu-nguyen-43-mon-viet-nam-bi-anh-huong-nang-ne-185261206085459014.htm" rel="noopener">Thanh Niên</a>.'),
+ trang('muay-thai', pre=VO, back='#vo-duong', backtxt='← Võ đường',
+  title='Muay Thái cho người mới: tám vũ khí, vòng ôm, cách chấm điểm | HLV Sức Khỏe',
+  desc='Muay Thái cho người chưa biết gì: đá, đấm, gối, chỏ và tầm của từng đòn, vòng ôm không phải lúc nghỉ, chấm 10–9 hay 10–8, wai kru ba lạy. Thử từng đòn trên hình. Từ ba lần vô địch thế giới của Huỳnh Hà Hữu Hiếu.',
+  ogt='Muay Thái: tám điểm chạm', ogd='Lạy ba lạy, rồi dùng cả tay, chân, gối, chỏ.',
+  kicker='Thể thao · Võ đường · Cho người mới', h1='Muay Thái: <em>tám điểm chạm</em>',
+  dek='Quyền Anh có hai vũ khí, môn này có tám, và một vòng ôm mà người mới xem tưởng là đang nghỉ. Bài này cho bạn thử bốn tầm đánh, xem ai giữ được cổ ai, rồi tự chấm một hiệp.',
+  read='Đọc và thử 6–12 phút', stitle='Võ đài nhìn ngang', ssub='Dưới trái: tầm của từng vũ khí · Dưới phải: số đòn trúng và điểm hiệp',
+  tools=row('Vũ khí', b('data-vk','dam','▶ Đấm')+b('data-vk','da','▶ Đá',cls='hot')+b('data-vk','goi','▶ Gối')+b('data-vk','cho','▶ Chỏ'))
+       +row('Trên đài', b('data-act','om','▶ Vòng ôm',cls='hot')+b('data-act','dodon','▶ Đỡ bằng ống chân')+b('data-act','wai','▶ Wai kru'))
+       +row('Chấm hiệp', b('data-hiep','hon5','Hơn 5 đòn')+b('data-hiep','hon10','Hơn 10')+b('data-hiep','hon17','Hơn 17'))
+       +row('Xem', b('data-act','kualalumpur','▶ Kuala Lumpur 2026',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Muay Thái: đấm, đá, gối, chỏ; nghiệp dư quốc tế ba hiệp ba phút; đòn phải trúng và có lực mới tính; người thắng hiệp được 10 điểm. Bật JavaScript để thử.',
+  src='Nguồn: Huỳnh Hà Hữu Hiếu: <a href="https://english.vov.vn/en/sports/huu-hieu-wins-third-ifma-muay-world-title-with-knockout-victory-post1310345.vov" rel="noopener">VOV 2026</a>, <a href="https://en.vietnamplus.vn/muaythai-fighters-win-four-golds-from-world-championships-post320318.vnp" rel="noopener">VietnamPlus 2025</a> · Luật và cách chấm: <a href="https://muaythai.sport/wp-content/uploads/2020/08/IFMA-Rules-and-Regulations-V2.01.pdf" rel="noopener">IFMA V2.01</a> · Lịch sử, wai kru, Olympic: <a href="https://en.wikipedia.org/wiki/Muay_Thai" rel="noopener">Wikipedia</a> · Đại hội quân sự 2027: <a href="https://www.nationthailand.com/news/sport/40052428" rel="noopener">The Nation</a>, <a href="https://www.charlottesgotalot.com/8th-cism-military-world-summer-games" rel="noopener">Charlotte</a>.'),
+ trang('jiu-jitsu', pre=VO, back='#vo-duong', backtxt='← Võ đường',
+  title='Jiu-jitsu cho người mới: bốn vị trí, cách tính điểm, tap | HLV Sức Khỏe',
+  desc='Jiu-jitsu Brazil cho người chưa biết gì: đánh ngã 2 điểm, vượt chân 3, cưỡi ngực và lấy lưng 4, giữ ba giây, lật từ dưới, vỗ tay xin dừng. Đi từng bậc trên hình. Từ trận 57 giây ở Denver năm 1993.',
+  ogt='Jiu-jitsu: Denver, 57 giây', ogd='Người nhỏ thắng người to bằng cách nào? Leo từng bậc một.',
+  kicker='Thể thao · Võ đường · Cho người mới', h1='Jiu-jitsu: Denver, <em>57 giây</em>',
+  dek='Hai người ôm nhau lăn dưới sàn, trông như lộn xộn. Thật ra họ đang leo một cái thang bốn bậc. Bài này cho bạn đi từng bậc, đếm ba giây cùng trọng tài, và thấy vì sao nằm dưới chưa phải là thua.',
+  read='Đọc và thử 6–12 phút', stitle='Tấm thảm nhìn ngang', ssub='Dưới trái: điểm cộng dồn · Dưới phải: đồng hồ ba giây',
+  tools=row('Leo thang', b('data-vt','danhnga','▶ Đánh ngã · 2',cls='hot')+b('data-vt','vuotchan','▶ Vượt chân · 3')+b('data-vt','cuoinguc','▶ Cưỡi ngực · 4')+b('data-vt','saulung','▶ Lấy lưng · 4'))
+       +row('Tình huống', b('data-act','thieu','▶ Giữ chưa đủ')+b('data-act','latnguoc','▶ Lật từ dưới · 2',cls='hot')+b('data-act','siet','▶ Siết và vỗ tay'))
+       +row('Xem', b('data-act','denver','▶ Denver 1993',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Jiu-jitsu: đánh ngã 2 điểm, vượt chân 3, cưỡi ngực 4, lấy lưng 4, lật 2, phải giữ ba giây; đối thủ vỗ tay là hết trận. Bật JavaScript để xem.',
+  src='Nguồn: UFC 1: <a href="https://www.sherdog.com/events/ufc-1-the-beginning-7" rel="noopener">Sherdog</a>, <a href="https://www.ufc.com/news/revisiting-ufc-1" rel="noopener">UFC</a> · Điểm và luật IBJJF: <a href="https://gymdesk.com/blog/jiu-jitsu-point-system" rel="noopener">Gymdesk</a> · Lịch sử, chấn thương: <a href="https://en.wikipedia.org/wiki/Brazilian_jiu-jitsu" rel="noopener">Wikipedia</a>, <a href="https://en.wikipedia.org/wiki/Mitsuyo_Maeda" rel="noopener">Mitsuyo Maeda</a> · Phùng Thị Huệ: <a href="https://vietnamnews.vn/sports/1785791/phung-thi-hue-targets-asiad-spot-after-double-jujitsu-gold.html" rel="noopener">Việt Nam News</a> · Lịch 2027: <a href="https://ibjjf.com/events/european-ibjjf-jiu-jitsu-championship-2027" rel="noopener">IBJJF</a>, <a href="https://www.elitesports.com/blogs/news/ibjjf-worlds-2027-dates-venue-registration" rel="noopener">Elite Sports</a>.'),
+ trang('wushu', pre=VO, back='#vo-duong', backtxt='← Võ đường',
+  title='Wushu cho người mới: taolu, sanda, binh khí và cách chấm | HLV Sức Khỏe',
+  desc='Wushu cho người chưa biết gì: taolu chấm 5 + 3 + 2, kiếm thương đao côn, cú đáp đứng yên, sanda đấm đá và quật ngã 2 điểm, rơi đài. Xem từng cảnh trên hình. Từ tấm vàng hơn 0,02 điểm của Dương Thúy Vi.',
+  ogt='Wushu: hai phần trăm điểm', ogd='19,41 và 19,39. Một bước chân đắt hơn thế nhiều.',
+  kicker='Thể thao · Võ đường · Cho người mới', h1='Wushu: <em>hai phần trăm</em> điểm',
+  dek='Một cái tên, hai môn: múa kiếm một mình, và quật nhau trên đài cao tám mươi phân. Bài này cho bạn chọn binh khí, so hai cú đáp, chấm bốn tình huống sanda, và xem lại buổi chiều ở Incheon.',
+  read='Đọc và thử 6–12 phút', stitle='Thảm taolu và lôi đài sanda', ssub='Dưới trái: mười điểm chia ba · Dưới phải: kết quả Incheon 2014',
+  tools=row('Binh khí', b('data-vk','kiem','▶ Kiếm',True)+b('data-vk','thuong','▶ Thương')+b('data-vk','dao','▶ Đao')+b('data-vk','con','▶ Côn'))
+       +row('Cú đáp', b('data-nhay','dapdung','▶ Đứng yên')+b('data-nhay','dapsai','▶ Lệch một bước'))
+       +row('Sanda', b('data-sd','daday','▶ Đá trúng · 1')+b('data-sd','vatnga','▶ Quật ngã · 2',cls='hot')+b('data-sd','cungnga','▶ Cùng ngã')+b('data-sd','roidai','▶ Rơi đài'))
+       +row('Xem', b('data-act','incheon','▶ Incheon 2014',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Wushu: taolu chấm 10 điểm gồm động tác 5, thể hiện 3, độ khó 2; sanda ba hiệp hai phút, đấm đá trúng 1 điểm, quật ngã 2 điểm. Bật JavaScript để xem.',
+  src='Nguồn: Incheon 2014: <a href="https://en.wikipedia.org/wiki/Wushu_at_the_2014_Asian_Games_%E2%80%93_Women%27s_jianshu_and_qiangshu" rel="noopener">Wikipedia</a> · Asiad 2026: <a href="https://tienphong.vn/duong-thuy-vi-cay-truong-xuan-cua-wushu-viet-nam-post1878899.tpo" rel="noopener">Tiền Phong</a>, <a href="https://vietnamnews.vn/sports/1800524/tam-earns-silver-in-wushu-rowing-esport-teams-claim-bronzes-in-asiad.html" rel="noopener">Việt Nam News</a> · Dakar 2026: <a href="https://vietnamnews.vn/sports/1803566/hoang-wins-wushu-silver-in-youth-olympic-games-2026.html" rel="noopener">Việt Nam News</a> · Luật sanda: <a href="https://wushucanada.com/wp-content/uploads/2023/05/SANDA-RULES-EN-CN-1.pdf" rel="noopener">Wushu Canada</a> · Thang điểm: <a href="https://en.wikipedia.org/wiki/Wushu_(sport)" rel="noopener">Wikipedia</a>, <a href="https://www.fisu.net/app/uploads/2025/06/2026-FISU-Technical-Handbook-Wushu.pdf" rel="noopener">FISU</a> · Giải thế giới 2027: <a href="https://www.iwuf.org/en/news/gjwl/2026/1125/10654.html" rel="noopener">IWUF</a>.'),
+ trang('pencak-silat', pre=VO, back='#vo-duong', backtxt='← Võ đường',
+  title='Pencak silat cho người mới: luật, 1 – 2 – 3 điểm, bắt chân | HLV Sức Khỏe',
+  desc='Pencak silat cho người chưa biết gì: đấm 1, đá 2, đánh ngã 3, gạt được trước thì cộng 1, vì sao cú đá là lời mời, seni là gì. Xem từng đòn trên hình. Từ trận ngã bốn lần rồi vẫn vàng ở Asiad 2018.',
+  ogt='Pencak silat: ngã bốn lần ở Jakarta', ogd='Môn võ cho điểm người biết đỡ rồi mới đánh.',
+  kicker='Thể thao · Võ đường · Cho người mới', h1='Pencak silat: <em>ngã bốn lần</em> ở Jakarta',
+  dek='Cứ tới SEA Games là ta có vàng môn này, mà ít người hiểu luật. Bài này cho bạn xem ba mức điểm, điểm cộng khi gạt được trước, pha bắt chân quật ngã, và trận chung kết mà người thắng đã xuống sàn bốn lần.',
+  read='Đọc và thử 6–12 phút', stitle='Hai võ sĩ trên thảm', ssub='Dưới trái: điểm của từng pha · Dưới phải: năm trọng tài ở Jakarta',
+  tools=row('Đòn', b('data-don','pukulan','▶ Đấm · 1')+b('data-don','tendangan','▶ Đá · 2')+b('data-don','jatuhan','▶ Đánh ngã · 3'))
+       +row('Phản đòn', b('data-don','gatdam','▶ Gạt rồi đấm · 1 + 1')+b('data-don','batchan','▶ Bắt chân quật · 1 + 3',cls='hot'))
+       +row('Xem', b('data-act','jakarta','▶ Jakarta 2018',cls='hot')+b('data-act','seni','▶ Song luyện')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Pencak silat: ba hiệp hai phút, đánh vào thân, cấm đánh mặt; đấm 1 điểm, đá 2, làm ngã 3, gạt được trước rồi phản công cộng 1. Bật JavaScript để xem.',
+  src='Nguồn: Chung kết 2018: <a href="https://doanhnhanplus.vn/bon-lan-bi-quat-nga-nguyen-van-tri-doat-hc-vang-pencak-silat-cho-tuyen-viet-nam-359929.html" rel="noopener">Doanh Nhân Plus</a>, <a href="https://vietnamnews.vn/sports/464803/viet-nam-win-two-golds-in-pencak-silat.html" rel="noopener">Việt Nam News</a> · Điểm: <a href="https://www.activesgcircle.gov.sg/learn/silat/scoring-in-silat" rel="noopener">ActiveSG</a> · Hiệp đấu: <a href="https://www.ums.ac.id/en/porseni-fkptkis/pencak-silat" rel="noopener">UMS</a> · Luật 2022: <a href="https://ppjp.ulm.ac.id/journal/index.php/multilateralpjkr/article/view/15456" rel="noopener">Đại học Lambung Mangkurat</a> · Lịch sử: <a href="https://en.wikipedia.org/wiki/Pencak_silat" rel="noopener">Wikipedia</a> · Giải 2026: <a href="https://baovanhoa.vn/pencak-silat-viet-nam-gianh-7-hcv-xep-hang-ba-giai-the-gioi-2026.html" rel="noopener">Văn Hóa</a>, <a href="https://www.vietnamplus.vn/viet-nam-bao-ve-thanh-cong-ngoi-vo-dich-giai-pencak-silat-chau-a-2026-post1125724.vnp" rel="noopener">VietnamPlus</a>.'),
+ trang('padel', pre=KHOP, back='#nha-thi-dau', backtxt='← Nhà thi đấu',
+  title='Padel cho người mới: luật, bóng sau kính, vị trí, điểm sao | HLV Sức Khỏe',
+  desc='Padel cho người chưa biết gì: đất trước tường sau, cú lốp, vị trí hai người, điểm vàng và điểm sao 2026. Xem bóng bật kính trên sân đúng tỉ lệ. Từ bức tường của ông Corcuera ở Acapulco.',
+  ogt='Padel: bức tường trả bóng', ogd='Bóng qua người chưa phải là hết. Đợi nửa giây.',
+  kicker='Thể thao · Nhà thi đấu · Cho người mới', h1='Padel: <em>bức tường</em> trả bóng',
+  dek='Bóng bay qua đầu, đập kính, rồi tự quay về tay bạn. Bài này cho bạn xem bốn pha bóng, xếp hai người trên sân, và hiểu ba cách tính khi hòa 40.',
+  read='Đọc và thử 6–12 phút', stitle='Sân 20 mét nhìn ngang', ssub='Kính 3 m, lưới thép 4 m, đúng tỉ lệ · Dưới: vị trí hai người và cách tính điểm',
+  tools=row('Pha bóng', b('data-pha','kinh','▶ Bóng bật kính',cls='hot')+b('data-pha','thang','▶ Kính trước đất')+b('data-pha','lop','▶ Lốp')+b('data-pha','dap','▶ Đập ra ngoài'))
+       +row('Hai người', b('data-vi','len','Cùng lên',True)+b('data-vi','lui','Cùng lùi')+b('data-vi','lech','Lệch'))
+       +row('Hòa 40', b('data-diem','cu','Kiểu cũ')+b('data-diem','vang','Điểm vàng')+b('data-diem','sao','Điểm sao',True)+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Padel: đánh đôi trên sân 20 × 10 mét có kính bao quanh; bóng sang sân bên kia phải chạm đất trước rồi mới được chạm tường. Bật JavaScript để xem.',
+  src='Nguồn: Lịch sử: <a href="https://en.wikipedia.org/wiki/Padel_(sport)" rel="noopener">Wikipedia</a>, <a href="https://mexiconewsdaily.com/lifestyle/what-is-padel-the-sport-that-acapulco-gave-the-world" rel="noopener">Mexico News Daily</a> · Điểm sao: <a href="https://www.padelfip.com/2025/12/between-innovation-and-tradition-introducing-the-star-point-the-scoring-system-that-appeals-to-everyone/" rel="noopener">FIP</a> · Asiad 2026: <a href="https://en.wikipedia.org/wiki/Padel_at_the_2026_Asian_Games" rel="noopener">Wikipedia</a> · Vietnam Padel Open: <a href="https://vietnamnews.vn/sports/1781524/international-players-dominate-at-vietnam-padel-open-2026.html" rel="noopener">Việt Nam News</a> · Lịch 2027: <a href="https://www.padelfip.com/2026/12/premier-padel-and-international-padel-federation-accelerate-global-growth-with-landmark-2027-calendar-after-record-breaking-season/" rel="noopener">FIP</a>.'),
+ trang('bowling', pre=SAN, back='#nha-thi-dau', backtxt='← Nhà thi đấu',
+  title='Bowling cho người mới: cách ném, tính điểm, cái túi, vét ky | HLV Sức Khỏe',
+  desc='Bowling cho người mới: vì sao đừng ném vào giữa, góc vào 4 – 6 độ, tính strike và spare, hệ 3-6-9. Tự ném trên mô phỏng va chạm mười ky. Từ huy chương vàng SEA Games của Trần Hoàng Khôi, 16 tuổi.',
+  ogt='Bowling: mười ky dựng lại', ogd='Đừng nhắm chính giữa. Tự ném thử sẽ thấy.',
+  kicker='Thể thao · Nhà thi đấu · Cho người mới', h1='Bowling: mười ky <em>dựng lại</em>',
+  dek='Hạ 9 ky mỗi lượt được 90 điểm, vét thêm một ky được 190. Bài này cho bạn ném vào túi, ném vào giữa, dịch từng phân, và gặp cậu bé bị bắt đánh lại từ đầu.',
+  read='Đọc và thử 6–12 phút', stitle='Đường băng 18 mét nhìn từ trên', ssub='Chiều ngang phóng to 4 lần · Dưới: mười ky va chạm thật và bảng điểm',
+  tools=row('Ném', b('data-kieu','moc','▶ Móc vào túi',cls='hot')+b('data-kieu','thang','▶ Thẳng vào túi')+b('data-kieu','giua','▶ Trúng giữa'))
+       +row('Tự ném', b('data-act','trai','← Lệch trái')+b('data-act','phai','Lệch phải →')+b('data-act','nem','▶ Ném',cls='hot'))
+       +row('Bảng điểm', b('data-bang','chin','Luôn sót một')+b('data-bang','spare','Luôn vét được',True)+b('data-bang','strike','Toàn strike'))
+       +row('Xem', b('data-act','bangkok','▶ Bangkok 2025',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Bowling: mười lượt, mỗi lượt hai quả; strike được 10 cộng hai quả kế tiếp, spare được 10 cộng một quả. Bật JavaScript để ném.',
+  src='Nguồn: SEA Games 33: <a href="https://e.vnexpress.net/news/sports/other-sports/thailand-apologizes-to-vietnam-after-sea-games-bowling-replay-controversy-4994580.html" rel="noopener">VnExpress</a> · Giải trẻ châu Á 2026: <a href="https://tdtt.gov.vn/news/id/96304/vietnam-wins-gold-at-the-2026-asian-youth-bowling-championships" rel="noopener">Cục Thể dục thể thao</a> · Đường băng, luật điểm: <a href="https://en.wikipedia.org/wiki/Ten-pin_bowling" rel="noopener">Wikipedia</a> · Góc vào: <a href="https://www.bowlingball.com/BowlVersity/bowling-ball-angle-of-entry" rel="noopener">BowlVersity</a> · Hệ 3-6-9: <a href="https://bowlingball.com/BowlVersity/bowling-3-6-9-spare-system" rel="noopener">BowlVersity</a> · Lịch 2027: <a href="https://abf-online.org/asp/calendar27.asp" rel="noopener">ABF</a>.'),
+ trang('breaking', pre=KHOP, back='#phong-tap', backtxt='← Phòng tập',
+  title='Breaking cho người mới: bốn phần, nghe nhạc, cách chấm điểm | HLV Sức Khỏe',
+  desc='Breaking cho người chưa nhảy bao giờ: toprock, footwork, power, freeze; đếm câu tám nhịp; năm tiêu chí chấm; ba tháng đầu tập gì. Xem người trong hình nhảy theo nhịp. Từ chung kết Asiad 2026 ở Aichi.',
+  ogt='Breaking: đứng hình ở nhịp tám', ogd='Cú dừng khó hơn cú xoay. So hai lần dừng xem.',
+  kicker='Thể thao · Phòng tập · Cho người mới', h1='Breaking: đứng hình ở <em>nhịp tám</em>',
+  dek='Tập nghìn giờ để ứng biến trong ba mươi giây. Bài này cho bạn xem bốn phần của một lượt nhảy, thấy thế nào là khớp trống và lệch trống, và ngồi vào ghế giám khảo.',
+  read='Đọc và thử 6–12 phút', stitle='Vòng tròn và câu tám nhịp', ssub='110 nhịp mỗi phút · Dưới: tám nhịp và bảng chấm',
+  tools=row('Bốn phần', b('data-phan','top','Toprock',True)+b('data-phan','foot','Footwork')+b('data-phan','xoay','Xoay')+b('data-phan','dong','Đứng hình'))
+       +row('Dừng ở nhịp 8', b('data-nhip','khop','Khớp trống')+b('data-nhip','lech','Lệch trống'))
+       +row('Chấm', b('data-act','cham','Tự chấm thử')+b('data-act','aichi','▶ Aichi 2026',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Breaking có bốn phần: toprock, footwork, power move, freeze. Giám khảo so hai người theo kỹ thuật, vốn động tác, độ hoàn thành, tính nhạc, tính độc đáo. Bật JavaScript để xem.',
+  src='Nguồn: Asiad 2026: <a href="https://sports.yahoo.co.jp/official/detail/2026100400058-spnaviow" rel="noopener">Ủy ban Olympic Nhật Bản</a> · Paris 2024: <a href="https://en.wikipedia.org/wiki/Breaking_at_the_2024_Summer_Olympics" rel="noopener">Wikipedia</a> · SEA Games 32: <a href="https://vietnamnet.vn/truong-nhom-big-toe-tiet-lo-ve-hcv-sea-games-dau-tien-cua-breaking-2144037.html" rel="noopener">VietNamNet</a> · BC One 2026, 2027: <a href="https://www.redbull.com/int-en/red-bull-bc-one-world-final-toronto-2026-winners-recap" rel="noopener">Red Bull</a>.'),
+ trang('parkour', pre=KHOP, back='#nui-bien', backtxt='← Núi và biển',
+  title='Parkour cho người mới: đáp đất, nhảy chính xác, vượt tường | HLV Sức Khỏe',
+  desc='Parkour cho người mới: đáp êm, lăn vai, nhảy chính xác, bước an toàn qua tường, ba tháng đầu trên mặt đất. So lực của ba kiểu đáp ngay trên hình. Từ Raymond Belle và ngôi trường ở Đà Lạt.',
+  ogt='Parkour: con đường từ Đà Lạt', ogd='Nhảy giỏi là đáp xuống không nghe tiếng.',
+  kicker='Thể thao · Núi và biển · Cho người mới', h1='Parkour: con đường từ <em>Đà Lạt</em>',
+  dek='Môn của những cú nhảy trên mạng có một nhánh rễ ở Việt Nam. Bài này cho bạn so ba kiểu đáp đất, nhảy vào một gờ hẹp, vượt một bức tường, và biết vì sao người giỏi tập ở chỗ thấp.',
+  read='Đọc và thử 6–12 phút', stitle='Một góc công viên nhìn ngang', ssub='Bục cao 1 m · Dưới: lực trung bình và bàn chân',
+  tools=row('Đáp đất', b('data-bai','cung','▶ Đáp cứng')+b('data-bai','gap','▶ Gập gối',cls='hot')+b('data-bai','lan','▶ Lăn vai',cls='hot'))
+       +row('Đi qua', b('data-bai','nhay','▶ Nhảy chính xác')+b('data-bai','vuot','▶ Bước an toàn')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Parkour: chạm đất bằng nửa trước bàn chân, gập gối, tập ở chỗ thấp, không tập trên mái nhà. Bật JavaScript để xem.',
+  src='Nguồn: Raymond Belle và Việt Nam: <a href="https://vietnamnews.vn/sports/749187/parkour-a-global-sport-deeply-rooted-in-viet-nam.html" rel="noopener">Việt Nam News</a> · Lịch sử, kỹ thuật: <a href="https://en.wikipedia.org/wiki/Parkour" rel="noopener">Wikipedia</a>, <a href="https://en.wikipedia.org/wiki/David_Belle" rel="noopener">David Belle</a> · Vô địch thế giới: <a href="https://en.wikipedia.org/wiki/Parkour_World_Championships" rel="noopener">Wikipedia</a>, <a href="https://parkourearth.org/wc-2026-results" rel="noopener">Parkour Earth 2026</a>.'),
+ trang('patin', pre=KHOP, back='#truong-dua', backtxt='← Trường đua',
+  title='Patin cho người mới: đứng, đẩy ngang, ba kiểu phanh, ngã đúng | HLV Sức Khỏe',
+  desc='Patin cho người lớn và trẻ em mới tập: đứng thấp, đẩy sang ngang, phanh gót, chữ A, chữ T, ngã theo ba điểm, vì sao phải đeo nẹp cổ tay. Từ chung kết Hàng Châu 2023, thua 0,01 giây.',
+  ogt='Patin: thua một cái bánh xe', ogd='Học phanh trước khi học nhanh. Và đừng ăn mừng sớm.',
+  kicker='Thể thao · Trường đua · Cho người mới', h1='Patin: thua <em>một cái bánh xe</em>',
+  dek='Một phần trăm giây dài 12 phân. Bài này cho bạn xem đẩy đúng và đẩy sai, so ba kiểu phanh, tập ngã, rồi trở lại vạch đích Hàng Châu.',
+  read='Đọc và thử 6–12 phút', stitle='Con đường ven hồ', ssub='Dưới trái: quãng phanh · Dưới phải: nghiên cứu về đồ bảo hộ',
+  tools=row('Đẩy', b('data-day','daydung','Sang ngang',True)+b('data-day','daysai','Ra sau'))
+       +row('Phanh', b('data-phanh','got','▶ Phanh gót')+b('data-phanh','chua','▶ Chữ A')+b('data-phanh','chut','▶ Chữ T'))
+       +row('An toàn', b('data-act','nga','▶ Ngã đúng')+b('data-act','baoho','Đồ bảo hộ'))
+       +row('Xem', b('data-act','hangchau','▶ Hàng Châu 2023',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Patin cho người mới: hạ thấp người, đẩy sang ngang, học phanh gót trước, luôn đeo nẹp cổ tay. Bật JavaScript để xem.',
+  src='Nguồn: Hàng Châu 2023: <a href="https://mothership.sg/2023/10/south-korean-roller-skater-celebrate-too-soon-lose-to-taiwan" rel="noopener">Mothership</a> · Đồ bảo hộ: <a href="https://pubmed.ncbi.nlm.nih.gov/8929359/" rel="noopener">Schieber và cộng sự, NEJM 1996</a> · Roller Sports Việt Nam: <a href="https://nhandan.vn/roller-sports-viet-nam-huong-toi-tai-dai-hoi-the-thao-toan-quoc-2026-post968989.html" rel="noopener">Nhân Dân</a> · Asiad 2026: <a href="https://en.wikipedia.org/wiki/Roller_sports_at_the_Asian_Games" rel="noopener">Wikipedia</a> · Berlin 2027: <a href="https://www.visitberlin.de/en/event/generali-berlin-marathon-2027" rel="noopener">visitBerlin</a>.'),
+ trang('chay-dia-hinh', pre=KHOP, back='#nui-bien', backtxt='← Núi và biển',
+  title='Chạy địa hình cho người mới: lên dốc, xuống dốc, tám tuần tập | HLV Sức Khỏe',
+  desc='Chạy địa hình (trail) cho người mới: dốc thì đi bộ, xuống dốc bước ngắn, km quy đổi, mang gì, tám tuần tới giải 10 – 15 km. Xem dáng và năng lượng theo độ dốc. Từ chuyện chị Hà Thị Hậu ở Sa Pa.',
+  ogt='Chạy địa hình: dốc thì đi bộ', ogd='Người giỏi cũng đi bộ. Họ chỉ đi giỏi hơn.',
+  kicker='Thể thao · Núi và biển · Cho người mới', h1='Chạy địa hình: dốc thì <em>đi bộ</em>',
+  dek='Thiếu hai phân để vào trường thể dục, rồi về nhất trước mọi người ba mươi phút. Bài này cho bạn đổi độ dốc để xem dáng chạy, đọc đường cong năng lượng, và quy một giải núi ra đường bằng.',
+  read='Đọc và thử 6–12 phút', stitle='Đường mòn trên núi', ssub='Dưới trái: năng lượng theo độ dốc · Dưới phải: km quy đổi',
+  tools=row('Độ dốc', b('data-doc','doclen','Lên dốc',True)+b('data-doc','docbang','Đường bằng')+b('data-doc','docxuong','Xuống dốc'))
+       +row('Quy đổi', b('data-giai','g21','21 km Sa Pa')+b('data-giai','g100','100 km Ninh Hải',True)+b('data-giai','gutmb','UTMB'))
+       +row('Xem', b('data-act','sapa','▶ Một đường núi',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Chạy địa hình: lên dốc đi bộ, xuống dốc bước ngắn và nhanh, cứ leo 100 mét tính như thêm 1 km. Bật JavaScript để xem.',
+  src='Nguồn: Hà Thị Hậu: <a href="https://baolaocai.vn/ha-thi-hau-va-giac-mo-top-1-the-gioi-post384573.html" rel="noopener">Báo Lào Cai</a>, <a href="https://english.vov.vn/en/sports/ha-thi-hau-finishes-third-at-ultra-trail-ninghai-2026-post1350555.vov" rel="noopener">VOV</a> · Năng lượng theo độ dốc: <a href="https://air.unimi.it/handle/2434/14705" rel="noopener">Minetti và cộng sự 2002</a> · Đà Lạt 2027: <a href="https://vietnamnet.vn/en/vietnam-to-host-first-ever-utmb-world-series-race-in-da-lat-2521137.html" rel="noopener">VietNamNet</a> · Sa Pa, Mộc Châu 2027: <a href="https://vietnamtrailseries.com/" rel="noopener">Vietnam Trail Series</a> · UTMB 2027: <a href="https://www.finishers.com/articles/quelles-sont-les-dates-de-l-utmb-2027" rel="noopener">Finishers</a>.'),
+ trang('lan', pre=KHOP, back='#nui-bien', backtxt='← Núi và biển',
+  title='Lặn cho người mới: bù áp tai, phổi co lại, luật một xuống một canh | HLV Sức Khỏe',
+  desc='Lặn cho người mới: snorkeling, bình khí hay lặn tự do; bù áp tai; vì sao không thở dốc và không bao giờ lặn một mình. Xem phổi co lại theo độ sâu. Từ nhịp lặn của hải nữ Jeju bảy mươi tuổi.',
+  ogt='Lặn: lên khi vẫn còn dư', ogd='Mười mét đầu lấy đi một nửa. Có người canh rồi hãy xuống.',
+  kicker='Thể thao · Núi và biển · Cho người mới', h1='Lặn: lên khi <em>vẫn còn dư</em>',
+  dek='Những bà cụ bảy mươi tuổi lặn mỗi ngày, mỗi lần mười một giây. Bài này cho bạn xuống 30 mét trên hình, nhìn màng nhĩ, thấy cái chuông báo ngộp bị tắt thế nào, và nhớ một luật.',
+  read='Đọc và thử 6–12 phút', stitle='Cột nước nhìn ngang', ssub='Dưới trái: màng nhĩ · Dưới phải: oxy và CO₂ (sơ đồ)',
+  tools=row('Xuống', b('data-sau','s5','5 m')+b('data-sau','s10','10 m',cls='hot')+b('data-sau','s20','20 m')+b('data-sau','s30','30 m'))
+       +row('Tai', b('data-tai','taibu','▶ Có bù',True)+b('data-tai','taikhong','▶ Không bù'))
+       +row('Trước khi lặn', b('data-tho','thothuong','▶ Thở thường',True)+b('data-tho','thodoc','▶ Thở dốc'))
+       +row('Xem', b('data-act','kem','▶ Một xuống, một canh',cls='hot')+b('data-act','jeju','▶ Hải nữ Jeju',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Lặn: bù áp tai từ mét đầu tiên, không thở dốc, không bao giờ lặn một mình, lên khi vẫn còn dư hơi. Bật JavaScript để xem.',
+  src='Nguồn: Hải nữ Jeju: <a href="https://www.sciencenews.org/article/female-divers-underwater-haenyeo-korea" rel="noopener">Science News</a>, <a href="https://ich.unesco.org/en/RL/culture-of-jeju-haenyeo-women-divers-01068" rel="noopener">UNESCO</a> · An toàn: <a href="https://dan.org/alert-diver/article/hypoxia-in-breath-hold-diving/" rel="noopener">DAN</a> · Lặn ở Việt Nam: <a href="https://news.tuoitre.vn/dont-risk-it-for-a-photo-veteran-diver-warns-of-health-safety-risks-as-freediving-takes-off-in-vietnam-103260809170605531.htm" rel="noopener">Tuổi Trẻ News</a> · Kỷ lục: <a href="https://en.wikipedia.org/wiki/Constant_weight_bi-fins" rel="noopener">Wikipedia</a> · Nguyễn Thành Lộc: <a href="https://tdtt.gov.vn/news/id/95889/nguyen-thanh-loc-wins-bronze-at-the-2026-cmas-world-finswimming-championships" rel="noopener">Cục Thể dục thể thao</a> · Lịch CMAS 2027: <a href="https://www.finswimmer.com/the-2026-27-cmas-finswimming-calendar/" rel="noopener">Finswimmer</a>.'),
+ trang('keo-co', pre=KHOP, back='#san-co', backtxt='← Bãi cỏ',
+  title='Kéo co cho người mới: luật, dáng ngả, nhịp, cách thắng | HLV Sức Khỏe',
+  desc='Kéo co cho người mới: ngả người thay vì kéo bằng tay, vì sao đội bám đất tốt hơn thì thắng, giữ rồi mới kéo, tổ chức an toàn. Từ huy chương vàng SEA Games 33 ở Bangkok và kéo co ngồi Long Biên.',
+  ogt='Kéo co: sợi dây đứng yên', ogd='Kéo khỏe chưa chắc thắng. Bạn đang thi với mặt đất.',
+  kicker='Thể thao · Bãi cỏ · Cho người mới', h1='Kéo co: sợi dây <em>đứng yên</em>',
+  dek='Luật sư, sinh viên và một bác sĩ trẻ thắng chủ nhà Thái Lan 2 – 1. Bài này cho bạn so ba dáng kéo, nghe tám người thành một nhịp, và hiểu vì sao đứng im lại là lúc tốn sức nhất.',
+  read='Đọc và thử 6–12 phút', stitle='Hai đội, một sợi dây', ssub='Dưới trái: giữ được bao nhiêu theo góc ngả · Dưới phải: lực cả đội',
+  tools=row('Dáng', b('data-dang','thaplung','▶ Ngả thấp',cls='hot')+b('data-dang','dungthang','▶ Đứng thẳng')+b('data-dang','ngoiloi','▶ Gập rồi ngồi'))
+       +row('Nhịp', b('data-nhip','deunhip','▶ Đều nhịp')+b('data-nhip','lechnhip','▶ Lệch nhịp')+b('data-nhip','giu30','▶ Giữ rồi kéo',cls='hot'))
+       +row('Xem', b('data-act','bangkok','▶ Bangkok 2025',cls='hot')+b('data-act','keongoi','▶ Kéo co ngồi')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Kéo co: ngả cả người ra sau, lưng thẳng, bước theo nhịp hô, không bao giờ quấn dây vào tay. Bật JavaScript để xem.',
+  src='Nguồn: SEA Games 33: <a href="https://thethaovanhoa.vn/keo-co-viet-nam-gat-hai-thanh-cong-o-sea-games-2025-hua-hen-tiem-nang-phat-trien-lon-20251217113446576.htm" rel="noopener">Thể thao &amp; Văn hóa</a>, <a href="https://kenh14.vn/keo-co-viet-nam-dung-do-thai-lan-cuc-khoc-liet-gianh-luon-huy-chuong-vang-sea-games-215251217103030631.chn" rel="noopener">Kênh 14</a> · Luật: <a href="https://tugofwar-twif.org/wp-content/uploads/2025/08/TWIF-Rules-Manual-2025-final-edition-II-1.pdf" rel="noopener">TWIF 2025</a> · Di sản: <a href="https://baovanhoa.vn/van-hoa/nghi-le-va-tro-choi-keo-co-mot-thap-ky-tu-hao-di-san-viet-nam-tren-ban-do-the-gioi-180739.html" rel="noopener">Báo Văn hóa</a> · Olympic 1908: <a href="https://en.wikipedia.org/wiki/Tug_of_war_at_the_1908_Summer_Olympics" rel="noopener">Wikipedia</a> · Giải 2027: <a href="https://tugofwar-twif.org/2026/09/12/2027-twif-world-outdoor-championships-caorle-italy/" rel="noopener">TWIF</a>.'),
+ trang('day-gay', pre=KHOP, back='#san-co', backtxt='← Bãi cỏ',
+  title='Đẩy gậy cho người mới: luật, thế đứng, bốn đòn, an toàn | HLV Sức Khỏe',
+  desc='Đẩy gậy cho người mới: vòng 5 mét, gậy tre 2 mét, thế thấp, đẩy thẳng, nâng, ghìm, mượn sức, lỗi kéo gậy. Xem lực theo thế đứng. Từ cô bé người Mông Sùng Thị Chi ở Lai Châu.',
+  ogt='Đẩy gậy: hai người, một cây tre', ogd='Người thấp hơn thường thắng. Xem vì sao.',
+  kicker='Thể thao · Bãi cỏ · Cho người mới', h1='Đẩy gậy: hai người, <em>một cây tre</em>',
+  dek='Cô bé người Mông lần đầu thi toàn quốc, rất lo, rồi lấy huy chương vàng. Bài này cho bạn so thế cao và thế thấp, xem bốn đòn và một lỗi, và nghe người kia thở qua cây gậy.',
+  read='Đọc và thử 6–12 phút', stitle='Vòng tròn 5 mét', ssub='Dưới trái: nhìn từ trên · Dưới phải: sức giữ theo thế đứng',
+  tools=row('Thế đứng', b('data-the','thapg','▶ Thấp',cls='hot')+b('data-the','caog','▶ Đứng cao'))
+       +row('Đòn', b('data-don','daythang','▶ Đẩy thẳng')+b('data-don','nang','▶ Nâng')+b('data-don','ghim','▶ Ghìm')+b('data-don','muonsuc','▶ Mượn sức',cls='hot'))
+       +row('Lỗi', b('data-don','keogay','▶ Kéo gậy')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Đẩy gậy: hai người cầm chung một cây gậy tre dài 2 mét trong vòng tròn 5 mét, đẩy đối thủ ra ngoài hoặc làm họ ngã là thắng hiệp. Bật JavaScript để xem.',
+  src='Nguồn: Luật: <a href="https://luatminhkhue.vn/quyet-dinh-23-2005-qd-ubtdtt-ban-hanh-luat-day-gay--cua-bo-truong--chu-nhiem-uy-ban-the-duc-the-thao.aspx" rel="noopener">Quyết định 23/2005/QĐ-UBTDTT</a> · Sùng Thị Chi: <a href="https://vanhoanghethuat.vn/co-gai-nho-lam-viec-lon-77750561.html" rel="noopener">Tạp chí Văn hóa Nghệ thuật</a> · Đại hội 2026: <a href="https://thethaovanhoa.vn/bac-ninh-nhat-toan-doan-mon-day-gay-tai-dai-hoi-the-thao-toan-quoc-2026-20261210100635367.htm" rel="noopener">Thể thao &amp; Văn hóa</a> · Giải câu lạc bộ 2026: <a href="https://laichau.gov.vn/tin-tuc-su-kien/so-nganh-huyen-thanh-pho/be-mac-giai-vo-dich-cac-cau-lac-bo-day-gay-quoc-gia-nam-2026.html" rel="noopener">Lai Châu</a>.'),
+ trang('ban-no', pre=KHOP, back='#san-co', backtxt='← Bãi cỏ',
+  title='Bắn nỏ cho người mới: luật, ngắm bù, bóp lẫy, tư thế | HLV Sức Khỏe',
+  desc='Bắn nỏ cho người mới: 20 mét, đứng và quỳ, vì sao tên rơi gần một mét, bóp lẫy sao cho êm, cây nỏ tre làm thế nào, giữ an toàn và đúng luật. Từ ông Hà Văn Phong và rổ huy chương ở Phú Thọ.',
+  ogt='Bắn nỏ: cái cuống lá ở hai mươi mét', ogd='Ngắm vào tâm là trượt. Thử năm mũi xem.',
+  kicker='Thể thao · Bãi cỏ · Cho người mới', h1='Bắn nỏ: <em>cái cuống lá</em> ở hai mươi mét',
+  dek='Ông cất huy chương trong một cái rổ. Bài này cho bạn ngắm thẳng và ngắm bù, thấy nửa độ đi lạc bao xa, rồi bắn một loạt năm mũi của riêng mình.',
+  read='Đọc và thử 6–12 phút', stitle='Trường bắn 20 mét', ssub='Chiều dài vẽ thu ngắn · Dưới: mặt bia và đường tên rơi',
+  tools=row('Tư thế', b('data-the','dungban','Đứng',True)+b('data-the','quyban','Quỳ'))
+       +row('Ngắm', b('data-ngam','ngamthang','▶ Ngắm thẳng')+b('data-ngam','bucao','▶ Ngắm bù',cls='hot'))
+       +row('Lẫy', b('data-coc','em','▶ Bóp êm')+b('data-coc','giatco','▶ Giật lẫy'))
+       +row('Bắn', b('data-act','loat','▶ Bắn năm mũi',cls='hot')+b('data-act','cuongla','▶ Cái cuống lá')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Bắn nỏ: đứng cách bia 20 mét, hai tư thế đứng và quỳ, ngắm bù vì tên rơi, bóp lẫy thật chậm. Bật JavaScript để bắn thử.',
+  src='Nguồn: Hà Văn Phong: <a href="https://cand.vn/Phong-su/Chuyen-ve-vua-no-xu-Muong-Ha-Van-Phong-i384099" rel="noopener">Công an Nhân dân</a> · Tăng Văn Thủy: <a href="https://baolaocai.vn/tang-van-thuy-vua-no-o-dat-yen-thang-post458729.html" rel="noopener">Báo Lào Cai</a> · Giải quốc gia 2026: <a href="https://baovanhoa.vn/the-thao/vdv-lo-thi-bich-ghi-dau-an-voi-98100-diem-tai-giai-ban-no-quoc-gia-258438.html" rel="noopener">Báo Văn hóa</a>, <a href="https://baothainguyen.vn/giai-vo-dich-ban-no-ban-na-quoc-gia-lan-thu-ix-nam-2026-thai-nguyen-gianh-33-huy-chuong-9e4m0j6q" rel="noopener">Báo Thái Nguyên</a> · Thể thức: <a href="https://datafiles.nghean.gov.vn/nan-ubnd/6660/quantritintuc20263/dieu_le_dai_hoi_2026.pdf" rel="noopener">điều lệ một đại hội xã 2026</a> · Pháp luật: <a href="https://luatvietnam.vn/hanh-chinh/luat-quan-ly-su-dung-vu-khi-vat-lieu-no-va-cong-cu-ho-tro-2024-so-42-2024-qh15-360811-d1.html" rel="noopener">Luật 42/2024/QH15</a>.'),
+ trang('dua-thuyen-rong', pre=SAN, back='#ben-thuyen', backtxt='← Bến thuyền',
+  title='Đua thuyền rồng cho người mới: chỗ ngồi, mái chèo, nhịp, luật | HLV Sức Khỏe',
+  desc='Đua thuyền rồng, bơi chải cho người mới: ai ngồi đâu, chôn mái rồi mới kéo, vì sao lệch nhịp mất 13 giây, luật xuất phát, hội làng Việt Nam. Từ 0,256 giây ở Tam Á 2026.',
+  ogt='Đua thuyền rồng: chín mươi phân', ogd='Hai mươi mái chèo, một tiếng nước.',
+  kicker='Thể thao · Bến thuyền · Cho người mới', h1='Đua thuyền rồng: <em>chín mươi phân</em>',
+  dek='Một trăm mét, thua 0,256 giây, chưa bằng một mái chèo. Bài này cho bạn làm cả thuyền lệch nhịp rồi đều lại, cắm mái nông và sâu, và xem hai mũi rồng tới vạch.',
+  read='Đọc và thử 6–12 phút', stitle='Thuyền mười hàng chèo', ssub='Dưới trái: lúc mái chèo ở dưới nước · Dưới phải: tốc độ',
+  tools=row('Cả thuyền', b('data-deu','deu','Đều',True)+b('data-deu','loan','Lệch',cls='hot'))
+       +row('Mái chèo', b('data-mai','cam','Cắm sâu')+b('data-mai','nong','Cắm nông'))
+       +row('Nhịp', b('data-spm','n60','Chậm, 55')+b('data-spm','n90','Nhanh, 90'))
+       +row('Xem', b('data-act','tama','▶ Tam Á 2026',cls='hot')+b('data-spd','1','1×',True)+b('data-spd','0.4','Chậm')),
+  noscript='Đua thuyền rồng: hai mươi người chèo nhìn hàng đầu mà theo, chôn mái chèo trước rồi mới kéo; đầu rồng chạm vạch là về đích. Bật JavaScript để xem.',
+  src='Nguồn: Tam Á 2026: <a href="https://oca.asia/news/7194-china-unfazed-by-false-start-to-take-womens-100m-dragon-boat-gold.html" rel="noopener">Hội đồng Olympic châu Á</a> · SEA Games 32: <a href="https://www.vietnamplus.vn/sea-games-32-dua-thuyen-truyen-thong-gay-bat-ngo-lon-sau-20-nam-post862463.vnp" rel="noopener">VietnamPlus</a> · Luật: <a href="https://cdn.paddleworldwide.com/media/2025_icf_competition_rules_dragon_boats_final.pdf" rel="noopener">ICF 2025</a> · Hồ Tây 2026: <a href="https://dantri.com.vn/the-thao/tranh-tai-kich-tinh-giai-dua-thuyen-rong-tren-ho-tay-20261004203416216.htm" rel="noopener">Dân trí</a> · Phục hồi sau ung thư vú: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC134200" rel="noopener">PMC</a> · Lịch 2027: <a href="https://www.dragonboat.sport/news/bulletin-1-18th-idbf-world-dragon-boat-racing-championships-hong-kong-china/" rel="noopener">IDBF</a>, <a href="https://paddleworldwide.com/competitions/2027-dragon-boat-club-crew-world-championships" rel="noopener">ICF</a>.'),
 ]

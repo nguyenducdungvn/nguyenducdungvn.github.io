@@ -122,7 +122,7 @@ Vì sao cần: EmailOctopus (và mọi dịch vụ gửi thư) đòi địa ch�
 2. 2–3 mục ngắn, mỗi mục 1–2 câu + 1 nút bấm.
 3. Một mẹo sống khỏe trong tuần.
 4. Hiện tượng thiên văn sắp tới (nếu có).
-5. Lời mời cà phê (một dòng, không nài).
+5. Lời mời chia sẻ cho một người bạn quan tâm (một dòng, không nài). Không mời cà phê, không để số tài khoản.
 - Luôn bấm **Send test** gửi cho chính mình, xem trên điện thoại, rồi mới **Send**.
 - Tiêu đề thư ngắn, nói rõ nội dung: `Bài hát mới + 3 cách ngủ ngon hơn`. Tránh chữ HOA toàn bộ, nhiều dấu chấm than, chữ "miễn phí!!!" – dễ vào Spam.
 
@@ -241,7 +241,6 @@ SELECT k, n FROM totals WHERE k LIKE 'view:%' OR k LIKE 'like:%' ORDER BY k;
 | Quả bóng | Thể thao (vòng tròn: Khởi động & giãn cơ, Bóng đá, Golf, Bơi lội) | `#goc-the-thao` |
 | Quả địa cầu | Du lịch & khám phá | `#goc-du-lich` |
 | Kính thiên văn | Ngắm sao (trăng, mưa sao băng, Xưởng kính) | `#bau-troi` |
-| Bình thủy tinh vàng | Phân kim (Phù thủy Phân kim) | `#goc-phan-kim` |
 | Chùm chìa khóa | Lái xe an toàn | `#goc-lai-xe` |
 | Giá sách | Đọc sách (sách hôm nay, bài viết) | `#bai-viet` |
 | Bàn cờ, rubik | Giải đố (câu đố hôm nay, Kiểm Đếm Ca Đêm Mùa 1 và Mùa 2; vòng tròn: Vòng xoắn Ulam) | `#goc-giai-do` |
@@ -262,7 +261,6 @@ SELECT k, n FROM totals WHERE k LIKE 'view:%' OR k LIKE 'like:%' ORDER BY k;
 | BreathSync | https://tho.hlvsuckhoe.com/ | breathsync |
 | Xưởng kính thiên văn | https://thienvan.hlvsuckhoe.com/ | xuong-kinh-thien-van |
 | Tôi & Gia Đình | https://giadinh.hlvsuckhoe.com/ | giadinh (riêng tư, chạy trên Netlify) |
-| Phù thủy Phân kim | https://phankim.hlvsuckhoe.com/ | phu-thuy-phan-kim |
 | Kiểm Đếm Ca Đêm | https://kiemdem.hlvsuckhoe.com/ | kiem-dem-ca-dem |
 | Kiểm Đếm Ca Đêm · Mùa 2 | https://kiemdem2.hlvsuckhoe.com/ | kiem-dem-mua-2 |
 
