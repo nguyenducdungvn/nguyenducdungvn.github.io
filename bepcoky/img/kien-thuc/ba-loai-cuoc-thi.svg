@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="Be Vietnam Pro, Arial, sans-serif" role="img" aria-label="Ba loại cuộc thi về rượu">
+<rect width="800" height="480" fill="#fff8ec"/>
+<text x="400" y="46" font-size="27" font-weight="700" fill="#A8231A" text-anchor="middle">Ba loại cuộc thi, đừng gọi lẫn</text><text x="400" y="76" font-size="17" font-weight="400" fill="#6d5a50" text-anchor="middle">Hai loại chấm người, một loại chấm rượu</text>
+<rect x="22" y="102" width="244" height="350" rx="16" fill="#fff" stroke="#efdcc4" stroke-width="2"/>
+<circle cx="144" cy="205" r="78" fill="#c8452f" fill-opacity=".13"/>
+<path d="M115 180H173L144 214Z" fill="#c8452f"/><path d="M99 160H189L144 214L99 160M144 214V256M118 258H170" fill="none" stroke="#7a4a20" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M148 196L182 140" fill="none" stroke="#0F8A5F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="144" y="322" font-size="21" font-weight="700" fill="#2a1a14" text-anchor="middle">Thi pha chế</text>
+<text x="144" y="354" font-size="18" font-weight="700" fill="#c8452f" text-anchor="middle">Chấm người pha</text>
+<text x="144" y="390" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">Pha cocktail</text>
+<text x="144" y="414" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">đúng giờ, đúng công thức</text>
+<rect x="278" y="102" width="244" height="350" rx="16" fill="#fff" stroke="#efdcc4" stroke-width="2"/>
+<circle cx="400" cy="205" r="78" fill="#0F8A5F" fill-opacity=".13"/>
+<path d="M368 185Q372 222 400 222Q428 222 432 185Z" fill="#7b1e2b"/><path d="M372 148Q354 222 400 222Q446 222 428 148ZM400 222V258M374 260H426" fill="none" stroke="#7a4a20" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="400" y="322" font-size="21" font-weight="700" fill="#2a1a14" text-anchor="middle">Thi phục vụ rượu vang</text>
+<text x="400" y="354" font-size="18" font-weight="700" fill="#0F8A5F" text-anchor="middle">Chấm người phục vụ</text>
+<text x="400" y="390" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">Lý thuyết, nếm mù,</text>
+<text x="400" y="414" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">rót rượu, ghép món</text>
+<rect x="534" y="102" width="244" height="350" rx="16" fill="#fff" stroke="#efdcc4" stroke-width="2"/>
+<circle cx="656" cy="205" r="78" fill="#8a5a12" fill-opacity=".13"/>
+<path d="M645 138H667V172Q683 182 683 200V268H629V200Q629 182 645 172Z" fill="#cbb89c" stroke="#7a4a20" stroke-width="3"/><text x="656" y="238" font-size="40" font-weight="700" fill="#A8231A" text-anchor="middle">?</text>
+<text x="656" y="322" font-size="21" font-weight="700" fill="#2a1a14" text-anchor="middle">Thi rượu</text>
+<text x="656" y="354" font-size="18" font-weight="700" fill="#8a5a12" text-anchor="middle">Chấm chai rượu</text>
+<text x="656" y="390" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">Giấu tên chai,</text>
+<text x="656" y="414" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">chấm thang 100 điểm</text>
+</svg>

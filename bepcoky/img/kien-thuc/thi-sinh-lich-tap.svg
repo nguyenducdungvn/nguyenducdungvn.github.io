@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="Be Vietnam Pro, Arial, sans-serif" role="img" aria-label="Lịch chuẩn bị thi tám tuần">
+<rect width="800" height="480" fill="#fff8ec"/>
+<text x="400" y="46" font-size="27" font-weight="700" fill="#A8231A" text-anchor="middle">Tám tuần trước ngày thi</text><text x="400" y="76" font-size="17" font-weight="400" fill="#6d5a50" text-anchor="middle">Lịch gợi ý cho người thi pha chế và phục vụ rượu</text>
+<path d="M100 190H700" fill="none" stroke="#efdcc4" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="100" cy="190" r="34" fill="#F2C14E"/>
+<text x="100" y="200" font-size="28" font-weight="700" fill="#2a1a14" text-anchor="middle">1</text>
+<text x="100" y="134" font-size="18" font-weight="700" fill="#A8231A" text-anchor="middle">Tuần 1–2</text>
+<text x="100" y="262" font-size="20" font-weight="700" fill="#2a1a14" text-anchor="middle">Đọc thể lệ</text>
+<text x="100" y="292" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">thử ý tưởng</text>
+<text x="100" y="316" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">tìm chỗ hổng</text>
+<circle cx="250" cy="190" r="34" fill="#F2C14E"/>
+<text x="250" y="200" font-size="28" font-weight="700" fill="#2a1a14" text-anchor="middle">2</text>
+<text x="250" y="134" font-size="18" font-weight="700" fill="#A8231A" text-anchor="middle">Tuần 3–4</text>
+<text x="250" y="262" font-size="20" font-weight="700" fill="#2a1a14" text-anchor="middle">Chốt bài</text>
+<text x="250" y="292" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">chỉnh từng 5 ml</text>
+<text x="250" y="316" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">nếm mù đều</text>
+<circle cx="400" cy="190" r="34" fill="#F2C14E"/>
+<text x="400" y="200" font-size="28" font-weight="700" fill="#2a1a14" text-anchor="middle">3</text>
+<text x="400" y="134" font-size="18" font-weight="700" fill="#A8231A" text-anchor="middle">Tuần 5–6</text>
+<text x="400" y="262" font-size="20" font-weight="700" fill="#2a1a14" text-anchor="middle">Bấm giờ</text>
+<text x="400" y="292" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">pha đủ số ly</text>
+<text x="400" y="316" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">mở, gạn, rót</text>
+<circle cx="550" cy="190" r="34" fill="#F2C14E"/>
+<text x="550" y="200" font-size="28" font-weight="700" fill="#2a1a14" text-anchor="middle">4</text>
+<text x="550" y="134" font-size="18" font-weight="700" fill="#A8231A" text-anchor="middle">Tuần 7</text>
+<text x="550" y="262" font-size="20" font-weight="700" fill="#2a1a14" text-anchor="middle">Thi thử</text>
+<text x="550" y="292" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">có người chấm</text>
+<text x="550" y="316" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">quay phim lại</text>
+<circle cx="700" cy="190" r="34" fill="#A8231A"/>
+<text x="700" y="200" font-size="28" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="700" y="134" font-size="18" font-weight="700" fill="#A8231A" text-anchor="middle">Tuần 8</text>
+<text x="700" y="262" font-size="20" font-weight="700" fill="#2a1a14" text-anchor="middle">Giữ sức</text>
+<text x="700" y="292" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">soát đồ</text>
+<text x="700" y="316" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">ngủ đủ</text>
+<rect x="60" y="350" width="680" height="92" rx="16" fill="#fff" stroke="#efdcc4" stroke-width="2"/>
+<text x="400" y="388" font-size="22" font-weight="700" fill="#2a1a14" text-anchor="middle">Hôm thi: đến sớm, tay sạch, làm gọn</text>
+<text x="400" y="420" font-size="17" font-weight="400" fill="#6d5a50" text-anchor="middle">Tập động tác thì thay rượu bằng nước màu</text>
+</svg>

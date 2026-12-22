@@ -49,6 +49,6 @@ Còn thịt chưng mắm tép nhà em thì… đi với cơm nóng là chuẩn n
 
 Đậy nút lại, **cất ngăn mát**, uống trong vài ngày. Vang để lâu sau khi mở sẽ bị chua dần như giấm.
 
-Vang là cả một thế giới – vùng trồng, năm mùa vụ, cách nếm. Phần sâu hơn em để dành cho **nhánh Rượu vang của ứng dụng Thưởng thức rượu bia** (sắp mở tại *ruoubia.bepcoky.com*).
+Vang là cả một thế giới – vùng trồng, năm mùa vụ, cách nếm. Đọc tiếp bài [Các loại rượu vang và cách thưởng thức](cac-loai-ruou-vang-thuong-thuc.html) để biết rót bao nhiêu độ, nhìn – ngửi – nhấp ra sao. Phần sâu hơn nữa em để dành cho **nhánh Rượu vang của ứng dụng Thưởng thức rượu bia** (sắp mở tại *ruoubia.bepcoky.com*).
 
 *Bài viết để tìm hiểu, không quảng cáo cho loại rượu hay thương hiệu nào. Uống để thưởng thức, đừng để say; đã uống rượu bia thì không lái xe; người dưới 18 tuổi không uống rượu bia.*

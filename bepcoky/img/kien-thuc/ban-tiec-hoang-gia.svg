@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Be Vietnam Pro, Arial, sans-serif" role="img" aria-label="Một chỗ ngồi ở bàn tiệc trang trọng kiểu Anh"><title>Một chỗ ngồi ở bàn tiệc trang trọng kiểu Anh</title>
+<rect width="1200" height="675" fill="#fbf6ee"/>
+<text x="600" y="76" text-anchor="middle" font-size="44" font-weight="700" fill="#3b2a1e">Đọc chỗ ngồi ở bàn tiệc hoàng gia</text>
+<text x="600" y="120" text-anchor="middle" font-size="26" font-weight="400" fill="#7a6555">Dao nĩa từ ngoài vào trong · bánh mì bên trái · ly bên phải</text>
+<circle cx="600" cy="420" r="142" fill="#fff" stroke="#c9a24a" stroke-width="6"/><circle cx="600" cy="420" r="98" fill="none" stroke="#e6d3a3" stroke-width="3"/>
+<text x="600" y="414" text-anchor="middle" font-size="24" font-weight="700" fill="#3b2a1e">Khăn ăn</text>
+<text x="600" y="444" text-anchor="middle" font-size="20" font-weight="400" fill="#7a6555">mở sau chủ tiệc</text>
+<g stroke="#8d8f94" stroke-width="5" stroke-linecap="round" fill="none"><path d="M360 385V530"/><path d="M347 310V355Q347 385 360 385Q373 385 373 355V310M360 310V380"/></g>
+<g stroke="#8d8f94" stroke-width="5" stroke-linecap="round" fill="none"><path d="M415 385V530"/><path d="M402 310V355Q402 385 415 385Q428 385 428 355V310M415 310V380"/></g>
+<path d="M796 310Q776 350 780 425H796Z" fill="#8d8f94"/><path d="M790 425V530" stroke="#8d8f94" stroke-width="10" stroke-linecap="round"/>
+<path d="M851 310Q831 350 835 425H851Z" fill="#8d8f94"/><path d="M845 425V530" stroke="#8d8f94" stroke-width="10" stroke-linecap="round"/>
+<ellipse cx="900" cy="345" rx="17" ry="30" fill="#8d8f94"/><path d="M900 375V530" stroke="#8d8f94" stroke-width="6" stroke-linecap="round"/>
+<circle cx="900" cy="565" r="17" fill="#a8231a"/><text x="900" y="572" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">1</text>
+<circle cx="845" cy="565" r="17" fill="#a8231a"/><text x="845" y="572" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">2</text>
+<circle cx="360" cy="565" r="17" fill="#a8231a"/><text x="360" y="572" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">2</text>
+<circle cx="790" cy="565" r="17" fill="#a8231a"/><text x="790" y="572" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">3</text>
+<circle cx="415" cy="565" r="17" fill="#a8231a"/><text x="415" y="572" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">3</text>
+<text x="387" y="610" text-anchor="middle" font-size="22" font-weight="700" fill="#3b2a1e">Nĩa</text>
+<text x="845" y="610" text-anchor="middle" font-size="22" font-weight="700" fill="#3b2a1e">Dao và thìa súp</text>
+<g stroke="#8d8f94" stroke-width="5" stroke-linecap="round" fill="none"><path d="M530 214H640"/><path d="M640 203H672M640 214H672M640 225H672M640 203V225"/><path d="M560 248H670"/></g><ellipse cx="545" cy="248" rx="24" ry="12" fill="#8d8f94"/>
+<text x="600" y="184" text-anchor="middle" font-size="22" font-weight="700" fill="#3b2a1e">Thìa nĩa tráng miệng</text>
+<circle cx="190" cy="350" r="78" fill="#fff" stroke="#c9a24a" stroke-width="4"/><ellipse cx="182" cy="356" rx="42" ry="27" fill="#d99a4e"/><path d="M158 350q10-10 20 0M184 350q10-10 20 0" stroke="#a86a28" stroke-width="3" fill="none"/><path d="M238 300V400" stroke="#8d8f94" stroke-width="8" stroke-linecap="round"/>
+<text x="190" y="464" text-anchor="middle" font-size="22" font-weight="700" fill="#3b2a1e">Bánh mì bên trái</text>
+<text x="190" y="494" text-anchor="middle" font-size="20" font-weight="400" fill="#7a6555">xé, không cắt</text>
+<path d="M933 228Q928 270 950 270Q972 270 967 228Z" fill="#fff" stroke="#7a4a20" stroke-width="2.5"/><path d="M932 250Q932 268 950 268Q968 268 968 250Z" fill="#cfe8f5"/><path d="M950 270V290M937 291H963" stroke="#7a4a20" stroke-width="3" stroke-linecap="round"/>
+<path d="M993 228Q988 270 1010 270Q1032 270 1027 228Z" fill="#fff" stroke="#7a4a20" stroke-width="2.5"/><path d="M992 250Q992 268 1010 268Q1028 268 1028 250Z" fill="#f1e6a0"/><path d="M1010 270V290M997 291H1023" stroke="#7a4a20" stroke-width="3" stroke-linecap="round"/>
+<path d="M1053 228Q1048 270 1070 270Q1092 270 1087 228Z" fill="#fff" stroke="#7a4a20" stroke-width="2.5"/><path d="M1052 250Q1052 268 1070 268Q1088 268 1088 250Z" fill="#7b1d2a"/><path d="M1070 270V290M1057 291H1083" stroke="#7a4a20" stroke-width="3" stroke-linecap="round"/>
+<path d="M958 156Q953 198 975 198Q997 198 992 156Z" fill="#fff" stroke="#7a4a20" stroke-width="2.5"/><path d="M957 178Q957 196 975 196Q993 196 993 178Z" fill="#f7e6a6"/><path d="M975 198V218M962 219H988" stroke="#7a4a20" stroke-width="3" stroke-linecap="round"/>
+<path d="M1018 156Q1013 198 1035 198Q1057 198 1052 156Z" fill="#fff" stroke="#7a4a20" stroke-width="2.5"/><path d="M1017 178Q1017 196 1035 196Q1053 196 1053 178Z" fill="#e0a030"/><path d="M1035 198V218M1022 219H1048" stroke="#7a4a20" stroke-width="3" stroke-linecap="round"/>
+<path d="M1078 156Q1073 198 1095 198Q1117 198 1112 156Z" fill="#fff" stroke="#7a4a20" stroke-width="2.5"/><path d="M1077 178Q1077 196 1095 196Q1113 196 1113 178Z" fill="#9c2f3f"/><path d="M1095 198V218M1082 219H1108" stroke="#7a4a20" stroke-width="3" stroke-linecap="round"/>
+<text x="1035" y="334" text-anchor="middle" font-size="22" font-weight="700" fill="#3b2a1e">Sáu ly bên phải</text>
+<text x="1035" y="364" text-anchor="middle" font-size="20" font-weight="400" fill="#7a6555">cầm ở phần chân</text>
+<text x="600" y="652" text-anchor="middle" font-size="22" font-weight="400" fill="#5a4a3d">Số 1 – 2 – 3: thứ tự dùng, mỗi món một lượt</text>
+</svg>

@@ -7,9 +7,10 @@ Ra:     kien-thuc/<slug>.html, kien-thuc/index.html, kien-thuc.js (trang chủ �
 Chạy:   python3 _cong-cu/dung_kien_thuc.py      (cần: pip install markdown)
 
 Khối đầu bài:
-  slug, tieu_de, muc (dung-cu | an-toan | nguyen-lieu | ruou-bia | nuoc-mam | gia-vi),
+  slug, tieu_de, muc (dung-cu | an-toan | nguyen-lieu | ruou-bia | pha-che | nuoc-mam | gia-vi),
   anh, chu_thich_anh, anh2, chu_thich_anh2 (ảnh để trong img/kien-thuc/),
-  tom_tat, ngay (YYYY-MM-DD), tham_khao.
+  tom_tat, ngay (YYYY-MM-DD), tham_khao,
+  thu_tu (tùy chọn: số thứ tự khi các bài là một loạt đọc lần lượt).
 Từ 07/12/2026 trang không đặt link tiếp thị liên kết (affiliate) nữa: không có khung mua hàng.
 Thêm chuyên mục mới: thêm một dòng vào MUC bên dưới.
 """
@@ -22,8 +23,9 @@ MUC = [  # khóa, tên, biểu tượng, lời giới thiệu
     ('an-toan', 'An toàn thực phẩm', '🛡️', 'Những điều nhà mình nên biết để ăn ngon mà vẫn yên tâm.'),
     ('nguyen-lieu', 'Nguyên liệu & món', '🥬', 'Vì sao các cụ nấu thế – nhìn bằng con mắt bếp nhà.'),
     ('ruou-bia', 'Rượu – bia', '🍶', 'Em không thích rượu bia, nhưng tìm hiểu để biết mà giới thiệu cho các bác. Uống để thưởng thức chứ đừng để say, đã uống rượu bia thì không lái xe. Tìm hiểu sâu hơn ở ứng dụng Thưởng thức rượu bia (đang phát triển, sắp mở tại ruoubia.bepcoky.com).'),
-    ('nuoc-mam', 'Nước mắm', '🐟', 'Sắp có: độ đạm, mắm truyền thống – mắm công nghiệp, cách chọn.'),
-    ('gia-vi', 'Gia vị', '🌶️', 'Sắp có: tiêu, hồi, quế, thảo quả… mua ở đâu, cất thế nào.'),
+    ('pha-che', 'Pha chế & thi rượu', '🍸', 'Pha thế nào, rót cho ai trước, các cuộc thi chấm ra sao, thí sinh và giám khảo cần làm gì. Đọc để hiểu nghề, xem thi cho hay; uống thì chừng mực, đã uống thì không lái xe.'),
+    ('nuoc-mam', 'Nước mắm', '🐟', 'Độ đạm, mắm nguyên chất – mắm pha chế, cách đọc nhãn và nêm cho vừa.'),
+    ('gia-vi', 'Gia vị', '🌶️', 'Quế, hồi… chọn thế nào, dùng bao nhiêu, cất ra sao cho giữ mùi. Tiêu, thảo quả em viết tiếp.'),
 ]
 TEN = {k: t for k, t, _, _ in MUC}
 NFC = lambda s: unicodedata.normalize('NFC', s)
@@ -98,16 +100,23 @@ def hinh(ten, chu):
     return f'<figure><img src="../img/kien-thuc/{e(ten)}" alt="{e(chu)}" loading="lazy"><figcaption>{e(chu)}</figcaption></figure>'
 
 
+def xep(bai, muc):
+    """Bài trong một chuyên mục: bài có thu_tu đứng theo số, còn lại mới nhất trước."""
+    return sorted((x for x in bai if x['muc'] == muc), key=lambda x: int(x.get('thu_tu') or 0))
+
+
 def dung():
     bai = sorted((doc(p) for p in glob.glob(os.path.join(GOC, 'kien-thuc', '_nguon', '*.md'))),
                  key=lambda b: (b['ngay'], b['slug']), reverse=True)
     for b in bai:
-        than = markdown.markdown(b['than'], extensions=['sane_lists'])
+        than = markdown.markdown(b['than'], extensions=['sane_lists', 'tables'])
+        than = than.replace('<table>', '<div class="bang"><table>').replace('</table>', '</table></div>')
         than = than.replace('<p>{{mua}}</p>', '')
         # chèn ảnh thứ hai sau đoạn mở đầu
         if b.get('anh2'):
             than = than.replace('</p>', '</p>' + hinh(b['anh2'], b.get('chu_thich_anh2', '')), 1)
-        cung = [x for x in bai if x['muc'] == b['muc'] and x['slug'] != b['slug']][:4]
+        cung = [x for x in xep(bai, b['muc']) if x['slug'] != b['slug']]
+        if not b.get('thu_tu'): cung = cung[:4]  # loạt bài có thứ tự thì hiện đủ cả loạt
         khac = ''.join(f'<li><a href="{x["slug"]}.html">{e(x["tieu_de"])}</a></li>' for x in cung)
         noi = f'''<p class="crumb"><a href="../">Trang chủ</a> › <a href="./">Kiến thức bếp</a> › <a href="./#{b['muc']}">{e(TEN[b['muc']])}</a></p>
 <article>
@@ -129,7 +138,7 @@ def dung():
     # trang danh sách
     the = []
     for k, t, ic, gt in MUC:
-        ds = [x for x in bai if x['muc'] == k]
+        ds = xep(bai, k)
         the.append(f'<section id="{k}"><h2>{ic} {e(t)}</h2><p class="lead2">{e(gt)}</p>' + (
             '<div class="cards">' + ''.join(
                 f'<a class="card" href="{x["slug"]}.html">' + (f'<img src="../img/kien-thuc/{e(x["anh"])}" alt="" loading="lazy">' if x.get('anh') else '') +

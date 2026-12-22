@@ -1,6 +1,150 @@
 /* Tự sinh bởi _cong-cu/dung_kien_thuc.py – đừng sửa tay, sửa bài trong kien-thuc/_nguon/ rồi chạy lại. */
-window.KIEN_THUC_MUC = [{"k": "dung-cu", "t": "Dụng cụ bếp", "ic": "🔪"}, {"k": "an-toan", "t": "An toàn thực phẩm", "ic": "🛡️"}, {"k": "nguyen-lieu", "t": "Nguyên liệu & món", "ic": "🥬"}, {"k": "ruou-bia", "t": "Rượu – bia", "ic": "🍶"}, {"k": "nuoc-mam", "t": "Nước mắm", "ic": "🐟"}, {"k": "gia-vi", "t": "Gia vị", "ic": "🌶️"}];
+window.KIEN_THUC_MUC = [{"k": "dung-cu", "t": "Dụng cụ bếp", "ic": "🔪"}, {"k": "an-toan", "t": "An toàn thực phẩm", "ic": "🛡️"}, {"k": "nguyen-lieu", "t": "Nguyên liệu & món", "ic": "🥬"}, {"k": "ruou-bia", "t": "Rượu – bia", "ic": "🍶"}, {"k": "pha-che", "t": "Pha chế & thi rượu", "ic": "🍸"}, {"k": "nuoc-mam", "t": "Nước mắm", "ic": "🐟"}, {"k": "gia-vi", "t": "Gia vị", "ic": "🌶️"}];
 window.KIEN_THUC = [
+{
+"slug": "tu-lam-whisky",
+"tieu_de": "Tự làm whisky tại nhà: khâu nào làm được, khâu nào đừng làm",
+"muc": "ruou-bia",
+"anh": "tu-lam-whisky.svg",
+"tom_tat": "Whisky khác vang và bia ở khâu chưng cất, khâu dễ cháy nổ và dễ ngộ độc nhất. Bài này nói rõ vì sao em không hướng dẫn tự chưng cất, và chỉ cách làm phần hay nhất tại nhà là ủ rượu có nguồn gốc với gỗ sồi.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "tu-lam-ruou-vang",
+"tieu_de": "Tự làm rượu vang nho tại nhà: từ 10 kg nho đến 6 chai vang, từng bước một",
+"muc": "ruou-bia",
+"anh": "tu-lam-ruou-vang.svg",
+"tom_tat": "Vang nho nhà làm cần nho lành, men vang, một cái tỷ trọng kế và sự kiên nhẫn. Có bảng tính đường, lịch từng ngày, cách biết men đã nghỉ hẳn để chai không nổ, và quy định kê khai khi tự làm rượu.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "tu-lam-bia",
+"tieu_de": "Tự nấu bia tại nhà: mẻ 10 lít đầu tiên cho người mới",
+"muc": "ruou-bia",
+"anh": "tu-lam-bia.svg",
+"tom_tat": "Công thức bia pale ale 10 lít nấu bằng cao mạch nha: một buổi nấu, hai tuần lên men, hai tuần trong chai. Kèm cách giữ mát khi trời nóng, lượng đường nạp ga và cách tránh nổ chai.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "thi-sinh-thi-ruou-can-lam-gi",
+"tieu_de": "Đi thi pha chế, phục vụ rượu: thí sinh cần chuẩn bị gì, từ tám tuần trước đến lúc bước xuống sân khấu",
+"muc": "pha-che",
+"anh": "thi-sinh-lich-tap.svg",
+"tom_tat": "Đọc thể lệ như đọc hợp đồng, tập bấm giờ, quay phim lại, nhờ người chấm thử. Kèm lịch tám tuần, danh sách đồ mang theo và cách xử lý khi lỡ tay.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "thi-phuc-vu-ruou-vang",
+"tieu_de": "Thi phục vụ rượu vang (sommelier): thi viết, nếm mù, rót rượu trước khán giả và cách chọn người thắng",
+"muc": "pha-che",
+"anh": "thi-sommelier-vong.svg",
+"tom_tat": "Cuộc thi dựng lại một ca làm ở nhà hàng: hiểu rượu, nếm mù, mở chai, ghép món, sửa danh sách rượu sai. Giải thế giới bắt thi bằng ngoại ngữ, chung kết chỉ tính điểm chung kết.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "the-le-thi-pha-che",
+"tieu_de": "Thi pha chế cocktail: thể lệ, thời gian và cách chấm điểm, đọc một lần là theo dõi được cả cuộc thi",
+"muc": "pha-che",
+"anh": "the-le-pha-che-thoi-gian.svg",
+"tom_tat": "Bảy phút pha năm ly giống hệt nhau, công thức tối đa sáu nguyên liệu và 7 cl rượu. Điểm vị nặng nhất, điểm kỹ thuật thì bị trừ dần theo từng lỗi.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "que-va-hoi",
+"tieu_de": "Quế và hồi: chọn thế nào, dùng bao nhiêu, và hai điều cần cẩn thận",
+"muc": "gia-vi",
+"anh": "que-hoi-phan-biet.svg",
+"tom_tat": "Quế Việt Nam thuộc nhóm cassia, thơm mạnh nhưng nhiều coumarin, nên đừng ăn bột quế nhiều mỗi ngày. Hồi mua chỗ rõ nguồn gốc, không hái hồi rừng, không pha trà hồi cho trẻ nhỏ.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "phuc-vu-ruou-tai-ban",
+"tieu_de": "Phục vụ rượu tại bàn: trình chai, mở nút, rót cho ai trước, và cách từ chối rót thêm cho khéo",
+"muc": "pha-che",
+"anh": "phuc-vu-thu-tu-rot.svg",
+"tom_tat": "Trình chai cho chủ tiệc, mở thật khẽ, mời nếm khoảng 50 ml rồi rót theo chiều kim đồng hồ, chủ tiệc sau cùng. Đây cũng là bài thi thực hành của người phục vụ rượu.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "pha-nuoc-cham-theo-mon",
+"tieu_de": "Pha nước chấm theo từng món: nem, bánh xèo, cá, ốc, vịt, thịt luộc – nhớ mấy con số là xong",
+"muc": "nuoc-mam",
+"anh": "nuoc-cham-ti-le.svg",
+"tom_tat": "Bát nước chấm nào cũng có bốn phần: mặn, ngọt, chua, nước. Nem, bún chả là 1 – 1 – 1 – 5; cá hấp, ốc luộc là 1 – 1 – 1 – 3. Tỏi ớt cho sau cùng, pha vừa đủ bữa.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "pha-che-cocktail-can-ban",
+"tieu_de": "Pha chế cocktail căn bản: khi nào lắc, khi nào khuấy, và ba công thức để hiểu cả trăm món",
+"muc": "pha-che",
+"anh": "pha-che-bon-cach.svg",
+"tom_tat": "Có nước chanh, sữa, trứng thì lắc; toàn rượu trong thì khuấy. Đong bằng ly đong, đá phải ráo nước, và nhớ rằng một ly cocktail thường có tới một hai đơn vị cồn.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "nuoc-mam-do-dam",
+"tieu_de": "Nước mắm: độ đạm là gì, đọc nhãn thế nào, chấm bao nhiêu thì vừa",
+"muc": "nuoc-mam",
+"anh": "nuoc-mam-doc-nhan.svg",
+"tom_tat": "Độ đạm là số gam nitơ trong một lít nước mắm. Nhãn ghi “nước mắm nguyên chất” thì chỉ có cá và muối. Một thìa canh nước mắm đã có khoảng 3,6 g muối, hơn hai phần ba mức cả ngày.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "nau-an-voi-ruou-bia",
+"tieu_de": "Nấu ăn với rượu và bia: món nào hợp, cho lúc nào, và cồn có bay hết không",
+"muc": "ruou-bia",
+"anh": "nau-an-voi-ruou-bia.svg",
+"tom_tat": "Cồn không bay hết như nhiều người nghĩ: đun nhỏ lửa 15 phút vẫn còn khoảng 40%, hai tiếng rưỡi mới còn 5%. Kèm cách dùng rượu trắng, rượu vang, bia trong món nhà và món nào nên tránh cho trẻ em, bà bầu.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "mo-lon-hay-dau-an",
+"tieu_de": "Mỡ lợn hay dầu ăn: món nào dùng loại nào, dùng bao nhiêu",
+"muc": "nguyen-lieu",
+"anh": "mo-lon-dau-an.svg",
+"tom_tat": "Không có loại chất béo hoàn hảo. Dầu thực vật dùng hằng ngày, mỡ lợn dùng vừa phải cho món cần thơm; đừng để dầu bốc khói và đừng chiên đi chiên lại.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "giam-khao-thi-ruou",
+"tieu_de": "Làm giám khảo thi pha chế, thi rượu: chuẩn bị gì, chấm thế nào cho công bằng, và phiếu 100 điểm đọc ra sao",
+"muc": "pha-che",
+"anh": "giam-khao-phieu-100.svg",
+"tom_tat": "Không nước hoa, không quen thân, không bàn điểm trước khi chốt phiếu. Nhấp rồi nhổ, chấm theo phiếu chứ không theo sở thích. Kèm phiếu 100 điểm của OIV và cách tính điểm.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "cac-loai-ruou-vang-thuong-thuc",
+"tieu_de": "Các loại rượu vang và cách thưởng thức: rót bao nhiêu, cầm ly thế nào, nhìn – ngửi – nhấp ra sao",
+"muc": "ruou-bia",
+"anh": "vang-bay-kieu.svg",
+"tom_tat": "Bảy kiểu vang từ sủi tăm tới vang ngọt, mỗi kiểu một nhiệt độ. Bốn bước thưởng thức: nhìn, ngửi, nhấp, ngẫm. Kèm cách ghép vang với mâm cơm Việt và giữ chai đã mở.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "cac-loai-bia",
+"tieu_de": "Các loại bia: lager, ale, IPA, stout khác nhau thế nào, rót sao cho đẹp, ăn với món gì",
+"muc": "ruou-bia",
+"anh": "cac-loai-bia.svg",
+"tom_tat": "Bia chia hai nhà lớn là lager và ale. Bảng sáu kiểu bia hay gặp với độ cồn và nhiệt độ rót, cách rót cho có bọt, ghép bia với món Việt và cách giữ bia khỏi hôi.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "cac-cuoc-thi-pha-che-va-ruou",
+"tieu_de": "Các cuộc thi về pha chế và rượu: thi pha, thi phục vụ, thi rượu khác nhau thế nào?",
+"muc": "pha-che",
+"anh": "ba-loai-cuoc-thi.svg",
+"tom_tat": "Có ba loại hay bị gọi lẫn: thi pha chế chấm bartender, thi phục vụ rượu vang chấm sommelier, còn thi rượu thì chấm chính cái chai. Kèm các giải lớn năm 2026 và dấu ấn Việt Nam.",
+"ngay": "2026-12-22"
+},
+{
+"slug": "an-tiec-chuan-hoang-gia",
+"tieu_de": "Ăn tiệc chuẩn hoàng gia: dao nĩa nào trước, ly nào của mình, và những phép lịch sự ở bàn tiệc cung điện",
+"muc": "nguyen-lieu",
+"anh": "ban-tiec-hoang-gia.svg",
+"tom_tat": "Bàn quốc yến ở cung điện Anh bày sáu ly mỗi khách mà vẫn có quy luật dễ nhớ. Dao nĩa từ ngoài vào trong, bánh mì bên trái, ly bên phải, chờ chủ tiệc rồi mới ăn.",
+"ngay": "2026-12-22"
+},
 {
 "slug": "nau-cho-nguoi-dang-hoa-tri",
 "tieu_de": "Nấu cho người thân đang hóa trị: ăn đủ, nấu chín, ăn ngay – và vì sao không cần kiêng đủ thứ",

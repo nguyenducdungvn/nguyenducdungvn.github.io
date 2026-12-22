@@ -36,6 +36,8 @@ Nhà em dựa vào sáu cuốn sách (một cuốn bỏ túi, mấy cuốn sổ 
 - **Thưởng thức whisky mà không say** – ly gì, nhỏ mấy giọt nước, ngửi trước nếm sau.
 - **Rượu vang nhập môn** – đỏ, trắng, hồng, sủi tăm; uống lạnh hay để nguyên.
 
+Mới thêm cho người thích tự tay làm: [Tự làm rượu vang](tu-lam-ruou-vang.html), [Tự nấu bia](tu-lam-bia.html), [Tự làm whisky: khâu nào làm được](tu-lam-whisky.html). Thêm hai bài dễ dùng hằng ngày: [Các loại bia](cac-loai-bia.html) và [Nấu ăn với rượu và bia](nau-an-voi-ruou-bia.html).
+
 Bác nào muốn tìm hiểu sâu hơn – từng vùng rượu, từng kiểu thùng ủ, cách ghi chép mùi vị – thì xem ở **ứng dụng Thưởng thức rượu bia** mà Bếp Cô Kỹ đang làm cùng, sắp mở tại *ruoubia.bepcoky.com*.
 
 Còn em, em vẫn trung thành với cốc trà hoa cúc buổi tối thôi các bác ạ 😂😂😂

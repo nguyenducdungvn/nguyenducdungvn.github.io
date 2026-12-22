@@ -22,7 +22,7 @@ Tệp này bắt đầu bằng dấu gạch dưới nên không hiện trên tra
 - Bài sức khỏe, làm đẹp, kiểm chứng: nói theo trải nghiệm cá nhân hoặc khuyến cáo chính thống, ghi nguồn khi dùng kiến thức người khác.
 - **Bài dựa trên Bs. Trần Văn Phúc hoặc về sức khỏe:** cuối bài có khung trỏ sang Gieo Mầm Sức Khỏe (gieomamsuckhoe.com), xem `giong-van.md` mục 8.
 - **Không làm tiếp thị liên kết (affiliate)** từ 07/12/2026: không gắn link Shopee/Lazada/TikTok tiếp thị, mã giới thiệu hay khung "mua ở đâu" vào bài. Các bài cũ đã gỡ hết (tệp `lien-ket.js` đã xóa).
-- Gửi bản nháp xem trước và được duyệt rồi mới đẩy lên.
+- Bài kiến thức viết xong, kiểm thử xong thì đăng luôn, không cần gửi duyệt trước (anh Dũng cho phép 22/12/2026); báo lại link bài sau khi đăng.
 
 ## Đặt món
 - Trang chỉ tạo tin nhắn để khách tự gửi qua Zalo; Cô Kỹ gọi lại xác nhận rồi mới làm. Trang không thu tiền, không lưu thông tin khách.

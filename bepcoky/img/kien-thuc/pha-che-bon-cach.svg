@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="Be Vietnam Pro, Arial, sans-serif" role="img" aria-label="Bốn cách pha cocktail">
+<rect width="800" height="480" fill="#fff8ec"/>
+<text x="400" y="46" font-size="27" font-weight="700" fill="#A8231A" text-anchor="middle">Bốn cách pha, bốn kiểu ly</text><text x="400" y="76" font-size="17" font-weight="400" fill="#6d5a50" text-anchor="middle">Có chanh, sữa, trứng thì lắc. Toàn rượu trong thì khuấy.</text>
+<rect x="22" y="100" width="180" height="350" rx="16" fill="#fff" stroke="#efdcc4" stroke-width="2"/>
+<path d="M67 190L72 290H152L157 190Z" fill="#c8452f"/>
+<rect x="82" y="200" width="24" height="24" rx="4" fill="#fff" fill-opacity=".8" stroke="#a9d3e6" stroke-width="2" transform="rotate(10 94 212)"/>
+<rect x="116" y="212" width="24" height="24" rx="4" fill="#fff" fill-opacity=".8" stroke="#a9d3e6" stroke-width="2" transform="rotate(-14 128 224)"/>
+<rect x="94" y="246" width="24" height="24" rx="4" fill="#fff" fill-opacity=".8" stroke="#a9d3e6" stroke-width="2" transform="rotate(20 106 258)"/>
+<path d="M64 160L72 290H152L160 160" fill="none" stroke="#7a4a20" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="112" y="336" font-size="21" font-weight="700" fill="#2a1a14" text-anchor="middle">Dựng trong ly</text>
+<text x="112" y="366" font-size="17" font-weight="700" fill="#A8231A" text-anchor="middle">rót, khuấy nhẹ</text>
+<text x="112" y="396" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">Negroni</text>
+<rect x="214" y="100" width="180" height="350" rx="16" fill="#fff" stroke="#efdcc4" stroke-width="2"/>
+<path d="M262 205V285Q262 292 270 292H338Q346 292 346 285V205Z" fill="#F2C14E"/>
+<rect x="272" y="216" width="24" height="24" rx="4" fill="#fff" fill-opacity=".8" stroke="#a9d3e6" stroke-width="2" transform="rotate(8 284 228)"/>
+<rect x="308" y="228" width="24" height="24" rx="4" fill="#fff" fill-opacity=".8" stroke="#a9d3e6" stroke-width="2" transform="rotate(-12 320 240)"/>
+<rect x="288" y="258" width="24" height="24" rx="4" fill="#fff" fill-opacity=".8" stroke="#a9d3e6" stroke-width="2" transform="rotate(18 300 270)"/>
+<path d="M262 160V285Q262 292 270 292H338Q346 292 346 285V160" fill="none" stroke="#7a4a20" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M340 118L300 270" fill="none" stroke="#8a8f96" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="304" y="336" font-size="21" font-weight="700" fill="#2a1a14" text-anchor="middle">Khuấy</text>
+<text x="304" y="366" font-size="17" font-weight="700" fill="#A8231A" text-anchor="middle">30–45 giây</text>
+<text x="304" y="396" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">Dry Martini,</text>
+<text x="304" y="420" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">Manhattan</text>
+<rect x="406" y="100" width="180" height="350" rx="16" fill="#fff" stroke="#efdcc4" stroke-width="2"/>
+<g transform="rotate(18 496 210)"><path d="M464 205L472 135H520L528 205Z" fill="#d5dade" stroke="#8a8f96" stroke-width="3"/><path d="M458 200H534L524 292H468Z" fill="#b9c0c6" stroke="#8a8f96" stroke-width="3"/></g>
+<path d="M424 170q-10 25 0 50M568 200q10 25 0 50" fill="none" stroke="#A8231A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="496" y="336" font-size="21" font-weight="700" fill="#2a1a14" text-anchor="middle">Lắc</text>
+<text x="496" y="366" font-size="17" font-weight="700" fill="#A8231A" text-anchor="middle">12–15 giây</text>
+<text x="496" y="396" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">Daiquiri,</text>
+<text x="496" y="420" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">Margarita</text>
+<rect x="598" y="100" width="180" height="350" rx="16" fill="#fff" stroke="#efdcc4" stroke-width="2"/>
+<path d="M652 215L655 292H721L724 215Z" fill="#dff0d8"/>
+<ellipse cx="672" cy="268" rx="15" ry="8" fill="#4d9a5b" transform="rotate(25 672 268)"/>
+<ellipse cx="700" cy="276" rx="15" ry="8" fill="#4d9a5b" transform="rotate(-20 700 276)"/>
+<ellipse cx="684" cy="250" rx="15" ry="8" fill="#4d9a5b" transform="rotate(60 684 250)"/>
+<ellipse cx="706" cy="252" rx="15" ry="8" fill="#4d9a5b" transform="rotate(10 706 252)"/>
+<path d="M648 145L655 292H721L728 145" fill="none" stroke="#7a4a20" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M698 118L690 240" fill="none" stroke="#a8703a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="688" y="336" font-size="21" font-weight="700" fill="#2a1a14" text-anchor="middle">Dầm</text>
+<text x="688" y="366" font-size="17" font-weight="700" fill="#A8231A" text-anchor="middle">ấn nhẹ lá, quả</text>
+<text x="688" y="396" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">Mojito</text>
+</svg>

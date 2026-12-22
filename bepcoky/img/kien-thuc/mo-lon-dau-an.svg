@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="Be Vietnam Pro, Arial, sans-serif" role="img" aria-label="Trong mỗi loại dầu mỡ có gì?">
+<rect width="800" height="480" fill="#fff8ec"/>
+<text x="400" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#A8231A">Trong mỗi loại dầu mỡ có gì?</text>
+<rect x="190" y="64" width="18" height="18" rx="4" fill="#D9472F"/><text x="216" y="79" font-size="15.5" font-weight="400" fill="#2a1a14" text-anchor="start">Bão hòa</text>
+<rect x="330" y="64" width="18" height="18" rx="4" fill="#F2C14E"/><text x="356" y="79" font-size="15.5" font-weight="400" fill="#2a1a14" text-anchor="start">Không bão hòa đơn</text>
+<rect x="560" y="64" width="18" height="18" rx="4" fill="#5AA57A"/><text x="586" y="79" font-size="15.5" font-weight="400" fill="#2a1a14" text-anchor="start">Không bão hòa đa</text>
+<text x="178" y="121" font-size="17" font-weight="400" fill="#2a1a14" text-anchor="end">Dầu hạt cải</text>
+<rect x="190.0" y="100" width="46.4" height="30" fill="#D9472F"/><text x="213.2" y="121" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">8%</text>
+<rect x="236.4" y="100" width="371.2" height="30" fill="#F2C14E"/><text x="422.0" y="121" font-size="14" font-weight="700" fill="#2a1a14" text-anchor="middle">64%</text>
+<rect x="607.6" y="100" width="162.4" height="30" fill="#5AA57A"/><text x="688.8" y="121" font-size="14" font-weight="700" fill="#0c2417" text-anchor="middle">28%</text>
+<text x="178" y="162" font-size="17" font-weight="400" fill="#2a1a14" text-anchor="end">Dầu hướng dương</text>
+<rect x="190.0" y="141" width="63.8" height="30" fill="#D9472F"/><text x="221.9" y="162" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">11%</text>
+<rect x="253.8" y="141" width="116.0" height="30" fill="#F2C14E"/><text x="311.8" y="162" font-size="14" font-weight="700" fill="#2a1a14" text-anchor="middle">20%</text>
+<rect x="369.8" y="141" width="400.2" height="30" fill="#5AA57A"/><text x="569.9" y="162" font-size="14" font-weight="700" fill="#0c2417" text-anchor="middle">69%</text>
+<text x="178" y="203" font-size="17" font-weight="400" fill="#2a1a14" text-anchor="end">Dầu đậu nành</text>
+<rect x="190.0" y="182" width="92.8" height="30" fill="#D9472F"/><text x="236.4" y="203" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">16%</text>
+<rect x="282.8" y="182" width="133.4" height="30" fill="#F2C14E"/><text x="349.5" y="203" font-size="14" font-weight="700" fill="#2a1a14" text-anchor="middle">23%</text>
+<rect x="416.2" y="182" width="353.8" height="30" fill="#5AA57A"/><text x="593.1" y="203" font-size="14" font-weight="700" fill="#0c2417" text-anchor="middle">61%</text>
+<text x="178" y="244" font-size="17" font-weight="400" fill="#2a1a14" text-anchor="end">Dầu ô liu</text>
+<rect x="190.0" y="223" width="98.6" height="30" fill="#D9472F"/><text x="239.3" y="244" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">17%</text>
+<rect x="288.6" y="223" width="423.4" height="30" fill="#F2C14E"/><text x="500.3" y="244" font-size="14" font-weight="700" fill="#2a1a14" text-anchor="middle">73%</text>
+<rect x="712.0" y="223" width="58.0" height="30" fill="#5AA57A"/><text x="741.0" y="244" font-size="14" font-weight="700" fill="#0c2417" text-anchor="middle">10%</text>
+<text x="178" y="285" font-size="17" font-weight="400" fill="#2a1a14" text-anchor="end">Dầu lạc</text>
+<rect x="190.0" y="264" width="98.6" height="30" fill="#D9472F"/><text x="239.3" y="285" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">17%</text>
+<rect x="288.6" y="264" width="353.8" height="30" fill="#F2C14E"/><text x="465.5" y="285" font-size="14" font-weight="700" fill="#2a1a14" text-anchor="middle">61%</text>
+<rect x="642.4" y="264" width="127.6" height="30" fill="#5AA57A"/><text x="706.2" y="285" font-size="14" font-weight="700" fill="#0c2417" text-anchor="middle">21%</text>
+<rect x="14" y="300" width="772" height="40" rx="8" fill="#fbe3c0"/><text x="178" y="326" font-size="17" font-weight="700" fill="#2a1a14" text-anchor="end">Mỡ lợn</text>
+<rect x="190.0" y="305" width="237.8" height="30" fill="#D9472F"/><text x="308.9" y="326" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">41%</text>
+<rect x="427.8" y="305" width="272.6" height="30" fill="#F2C14E"/><text x="564.1" y="326" font-size="14" font-weight="700" fill="#2a1a14" text-anchor="middle">47%</text>
+<rect x="700.4" y="305" width="69.6" height="30" fill="#5AA57A"/><text x="735.2" y="326" font-size="14" font-weight="700" fill="#0c2417" text-anchor="middle">12%</text>
+<text x="178" y="367" font-size="17" font-weight="400" fill="#2a1a14" text-anchor="end">Dầu cọ</text>
+<rect x="190.0" y="346" width="301.6" height="30" fill="#D9472F"/><text x="340.8" y="367" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">52%</text>
+<rect x="491.6" y="346" width="220.4" height="30" fill="#F2C14E"/><text x="601.8" y="367" font-size="14" font-weight="700" fill="#2a1a14" text-anchor="middle">39%</text>
+<rect x="712.0" y="346" width="58.0" height="30" fill="#5AA57A"/><text x="741.0" y="367" font-size="14" font-weight="700" fill="#0c2417" text-anchor="middle">10%</text>
+<text x="178" y="408" font-size="17" font-weight="400" fill="#2a1a14" text-anchor="end">Dầu dừa</text>
+<rect x="190.0" y="387" width="527.8" height="30" fill="#D9472F"/><text x="453.9" y="408" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">91%</text>
+<rect x="717.8" y="387" width="40.6" height="30" fill="#F2C14E"/><text x="738.1" y="408" font-size="14" font-weight="700" fill="#2a1a14" text-anchor="middle">7%</text>
+<rect x="758.4" y="387" width="11.6" height="30" fill="#5AA57A"/><text x="400" y="454" font-size="16" font-weight="700" fill="#A8231A" text-anchor="middle">Dầu ít màu đỏ dùng hằng ngày · mỡ lợn vài thìa cho thơm · đừng để dầu bốc khói</text>
+</svg>

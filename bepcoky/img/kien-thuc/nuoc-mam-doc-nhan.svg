@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="Be Vietnam Pro, Arial, sans-serif" role="img" aria-label="Bốn dòng cần đọc trên nhãn nước mắm">
+<rect width="800" height="480" fill="#fff8ec"/>
+<text x="400" y="44" text-anchor="middle" font-size="26" font-weight="700" fill="#A8231A">Bốn dòng cần đọc trên nhãn nước mắm</text>
+<rect x="178" y="70" width="64" height="34" rx="6" fill="#A8231A"/><path d="M186,104 h48 v46 c0,24 56,30 56,74 v190 q0,22 -22,22 h-116 q-22,0 -22,-22 v-190 c0,-44 56,-50 56,-74 z" fill="#b5651d" stroke="#6b3a12" stroke-width="3"/><path d="M144,232 c4,-18 20,-28 30,-40" stroke="#e8a45c" stroke-width="7" fill="none" stroke-linecap="round"/>
+<rect x="132" y="236" width="156" height="172" fill="#fffdf6" stroke="#D9472F" stroke-width="2"/>
+<text x="210" y="262" font-size="17" font-weight="700" fill="#A8231A" text-anchor="middle">NƯỚC MẮM</text>
+<text x="210" y="282" font-size="14" font-weight="700" fill="#A8231A" text-anchor="middle">NGUYÊN CHẤT</text>
+<text x="210" y="312" font-size="13" font-weight="400" fill="#2a1a14" text-anchor="middle">Cá, muối</text>
+<text x="210" y="340" font-size="13" font-weight="400" fill="#2a1a14" text-anchor="middle">Nitơ tổng số: 30 g/l</text>
+<text x="210" y="358" font-size="13" font-weight="400" fill="#2a1a14" text-anchor="middle">Nitơ axit amin: 45%</text>
+<text x="210" y="386" font-size="13" font-weight="400" fill="#2a1a14" text-anchor="middle">NSX – HSD – nơi làm</text>
+<path d="M290,266 L358,114" stroke="#D9472F" stroke-width="2" stroke-dasharray="5 4"/><rect x="358" y="74" width="414" height="82" rx="14" fill="#fff" stroke="#F2A93B" stroke-width="2"/><circle cx="386" cy="101" r="15" fill="#A8231A"/><text x="386" y="107" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="412" y="107" font-size="18" font-weight="700" fill="#2a1a14" text-anchor="start">Tên gọi</text>
+<text x="376" y="129" font-size="15" font-weight="400" fill="#4a372e" text-anchor="start">“Nguyên chất” = chỉ cá và muối, ủ từ 6 tháng</text>
+<text x="376" y="148" font-size="15" font-weight="400" fill="#4a372e" text-anchor="start">“Nước mắm” = đã pha chế thêm</text>
+<path d="M290,308 L358,208" stroke="#D9472F" stroke-width="2" stroke-dasharray="5 4"/><rect x="358" y="168" width="414" height="82" rx="14" fill="#fff" stroke="#F2A93B" stroke-width="2"/><circle cx="386" cy="195" r="15" fill="#A8231A"/><text x="386" y="201" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="412" y="201" font-size="18" font-weight="700" fill="#2a1a14" text-anchor="start">Thành phần</text>
+<text x="376" y="223" font-size="15" font-weight="400" fill="#4a372e" text-anchor="start">Nguyên chất: cá, muối. Pha chế: thêm nước,</text>
+<text x="376" y="242" font-size="15" font-weight="400" fill="#4a372e" text-anchor="start">đường, phụ gia – đều phải ghi rõ</text>
+<path d="M290,346 L358,302" stroke="#D9472F" stroke-width="2" stroke-dasharray="5 4"/><rect x="358" y="262" width="414" height="82" rx="14" fill="#fff" stroke="#F2A93B" stroke-width="2"/><circle cx="386" cy="289" r="15" fill="#A8231A"/><text x="386" y="295" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="412" y="295" font-size="18" font-weight="700" fill="#2a1a14" text-anchor="start">Hai con số</text>
+<text x="376" y="317" font-size="15" font-weight="400" fill="#4a372e" text-anchor="start">Độ đạm = gam nitơ trong 1 lít (tối thiểu 10)</text>
+<text x="376" y="336" font-size="15" font-weight="400" fill="#4a372e" text-anchor="start">Nitơ axit amin: từ 35% trở lên</text>
+<path d="M290,382 L358,396" stroke="#D9472F" stroke-width="2" stroke-dasharray="5 4"/><rect x="358" y="356" width="414" height="82" rx="14" fill="#fff" stroke="#F2A93B" stroke-width="2"/><circle cx="386" cy="383" r="15" fill="#A8231A"/><text x="386" y="389" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="412" y="389" font-size="18" font-weight="700" fill="#2a1a14" text-anchor="start">Nơi làm, ngày, hạn dùng</text>
+<text x="376" y="411" font-size="15" font-weight="400" fill="#4a372e" text-anchor="start">Can không nhãn, không rõ ai làm:</text>
+<text x="376" y="430" font-size="15" font-weight="400" fill="#4a372e" text-anchor="start">thôi, đi tiếp</text>
+<text x="400" y="466" font-size="15" font-weight="700" fill="#A8231A" text-anchor="middle">Số trên nhãn chỉ là ví dụ · 1 thìa canh nước mắm có khoảng 3,6 g muối</text>
+</svg>

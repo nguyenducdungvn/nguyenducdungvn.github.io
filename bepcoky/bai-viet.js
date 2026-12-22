@@ -20,6 +20,72 @@
    số điện thoại hay thông tin của khách vào đây.
    ========================================================= */
 window.BAI_VIET = [
+{ngay:"2026-12-22", muc:"bep", tieuDe:"Pha chế và thi rượu: bảy bài, đọc xong xem thi như giám khảo", anh:["kien-thuc/ba-loai-cuoc-thi.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/#pha-che", chu:"📖 Xem cả chuyên mục"},
+noiDung:`Nghe "thi rượu" cứ tưởng thi xem ai uống khỏe. Không phải đâu ạ, thi nghề thì càng tỉnh càng dễ thắng 😂
+
+Em mở chuyên mục mới, chia bảy bài ngắn cho dễ đọc: pha chế căn bản, phục vụ rượu tại bàn, các cuộc thi, thể lệ thi pha chế, thi phục vụ rượu vang, việc của thí sinh và việc của giám khảo.
+
+Đọc để hiểu nghề, để xem thi cho hay. Còn đã uống thì không lái xe, câu này em nhắc hoài không chán.`},
+{ngay:"2026-12-22", muc:"bep", tieuDe:"Tự làm rượu vang: 10 kg nho, 6 chai và rất nhiều kiên nhẫn", anh:["kien-thuc/tu-lam-ruou-vang.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/tu-lam-ruou-vang.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Hũ nho xếp đường thì nhiều nhà làm rồi. Còn vang đúng nghĩa thì phải đo đường, giữ men, gạn cặn, rồi… ngồi chờ 😂
+
+Em viết từng bước cho mẻ 10 kg nho đỏ, có bảng bù đường và lịch từng ngày. Nhớ một câu: đang lên men thì đừng bao giờ đậy kín.`},
+{ngay:"2026-12-22", muc:"bep", tieuDe:"Tự nấu bia tại nhà: mẻ 10 lít đầu tiên", anh:["kien-thuc/tu-lam-bia.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/tu-lam-bia.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Bia có bốn thứ: nước, mạch nha, hoa bia, men. Mình chỉ là người dọn chỗ, men mới là thợ chính 😜
+
+Bài có công thức 10 lít cho người mới, cách giữ mát khi trời nóng và cách cân đường để chai khỏi thành pháo.`},
+{ngay:"2026-12-22", muc:"bep", tieuDe:"Tự làm whisky: khâu nào làm được, khâu nào đừng", anh:["kien-thuc/tu-lam-whisky.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/tu-lam-whisky.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Ai mê whisky đọc bài này trước khi mua nồi nhé. Em nói thẳng vì sao không nên tự chưng cất ở nhà, và mẹo "bỏ chén rượu đầu là hết methanol" sai ở đâu.
+
+Phần vui nhất thì vẫn làm được: một hũ thủy tinh, 3 g gỗ sồi, một lít rượu có nhãn, mỗi tuần nếm vài giọt.`},
+{ngay:"2026-12-22", muc:"bep", tieuDe:"Lager, ale, IPA, stout: đứng trước tủ bia hết bối rối", anh:["kien-thuc/cac-loai-bia.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/cac-loai-bia.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Bia đen không mạnh hơn bia vàng đâu các bác, phải nhìn số độ cồn 😜
+
+Em gom sáu kiểu bia hay gặp vào một bảng: vị ra sao, rót lạnh bao nhiêu, ăn với món Việt nào. Đã uống một lon thì cũng không lái xe nhé.`},
+{ngay:"2026-12-22", muc:"bep", tieuDe:"Đun lên là bay hết cồn? Chưa đâu ạ", anh:["kien-thuc/nau-an-voi-ruou-bia.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/nau-an-voi-ruou-bia.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Đun nhỏ lửa 15 phút, cồn vẫn còn khoảng 40%. Hầm hai tiếng rưỡi mới còn khoảng 5%.
+
+Bài này em chỉ cách dùng rượu trắng, rượu vang, bia trong bếp cho đúng việc, kèm bảng thay thế khi nhà có trẻ nhỏ, bà bầu, người kiêng rượu.`},
+{ngay:"2026-12-22", muc:"bep", tieuDe:"Pha nước chấm: nhớ 1 – 1 – 1 – 5 là xong", anh:["kien-thuc/nuoc-cham-ti-le.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/pha-nuoc-cham-theo-mon.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Nem rán giòn tan mà bát nước chấm mặn chát thì coi như công toi 😂
+
+Em gom tỉ lệ cho nem, bún chả, bánh xèo, cá hấp, ốc, vịt, thịt luộc, cá rán vào một bảng, đong bằng đúng một cái thìa. Có cả cách chữa cháy khi lỡ tay mặn, ngọt, chua, đắng.
+
+Bí quyết nhỏ: nếm cho vừa rồi mới cho tỏi ớt.`},
+{ngay:"2026-12-22", muc:"bep", tieuDe:"Nước mắm: đọc nhãn nửa phút, ngon cơm cả tháng", anh:["kien-thuc/nuoc-mam-doc-nhan.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/nuoc-mam-do-dam.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Chai nào cũng "cốt", cũng "nhĩ", cũng "thượng hạng". Chữ to ở mặt trước là để ngắm, chữ nhỏ ở mặt sau mới là để mua 😜
+
+Em viết một bài: độ đạm là gì, "nước mắm nguyên chất" khác "nước mắm" ở chỗ nào, bốn dòng cần đọc trên nhãn, và nêm thế nào cho ngon mà bớt mặn. Một thìa canh nước mắm đã có khoảng 3,6 g muối đấy các bác.`},
+{ngay:"2026-12-22", muc:"bep", tieuDe:"Quế và hồi: bé tí mà nức cả nồi phở", anh:["kien-thuc/que-hoi-phan-biet.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/que-va-hoi.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Thả đúng tay thì nức mũi, quá tay thì nồi phở thành nồi thuốc bắc 😂
+
+Bài này em kể cách chọn quế, chọn hồi, rang và cất sao cho giữ mùi. Có hai điều cần cẩn thận: đừng ăn nhiều bột quế mỗi ngày, và đừng pha trà hồi cho trẻ nhỏ.`},
+{ngay:"2026-12-22", muc:"bep", tieuDe:"Mỡ lợn hay dầu ăn? Món nào loại nấy", anh:["kien-thuc/mo-lon-dau-an.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/mo-lon-hay-dau-an.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Không có loại dầu mỡ nào hoàn hảo, chỉ có dùng đúng chỗ hay sai chỗ. Dầu để nấu hằng ngày, mỡ lợn để dành cho mỡ hành, tóp mỡ và món cần thơm.
+
+Trong bài có bảng so tám loại dầu mỡ, cách rán mỡ cho trắng, lượng dùng mỗi ngày và năm điều đừng làm với chảo dầu.`},
+{ngay:"2026-12-22", muc:"bep", tieuDe:"Ăn tiệc chuẩn hoàng gia: dao nĩa nào trước, ly nào của mình?", anh:["kien-thuc/ban-tiec-hoang-gia.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/an-tiec-chuan-hoang-gia.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Nhìn ảnh quốc yến ai cũng hoa mắt: dao nĩa một hàng, mỗi khách sáu cái ly. Vậy mà gom lại chỉ cần ba câu: dao nĩa dùng từ ngoài vào trong, bánh mì bên trái, ly bên phải.
+
+Em viết hẳn một bài: từ lúc mở khăn ăn đến lúc đứng lên, dao nĩa đặt thế nào là "em ăn xong rồi", vì sao nâng ly mà không cụng ly, và cách mang chút hoàng gia về bàn ăn nhà mình.
+
+Riêng khoản tám người đánh bóng bộ bạc suốt ba tuần thì em xin phép không học theo 😂`},
+{ngay:"2026-12-22", muc:"bep", tieuDe:"Các loại rượu vang và cách thưởng thức cho đúng điệu", anh:["kien-thuc/vang-bay-kieu.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/cac-loai-ruou-vang-thuong-thuc.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Cuối năm nhà nào cũng có chai vang được biếu. Bài này em kể bảy kiểu vang hay gặp, mỗi kiểu rót ở bao nhiêu độ, cầm ly ra sao, bốn bước nhìn – ngửi – nhấp – ngẫm, và ghép vang với bánh xèo, gỏi cuốn, phở bò, bò kho.
+
+Bài để tìm hiểu, không quảng cáo cho loại rượu nào. Rót ít, nhấp chậm, đã uống thì không lái xe các bác nhé.`},
 {ngay:"2026-12-18", muc:"bep", tieuDe:"Mâm cơm giàu sắt: nấu thế nào cho sắt vào người", anh:["kien-thuc/mam-com-giau-sat.svg"], nguon:"Bếp Cô Kỹ",
 link:{href:"kien-thuc/mam-com-giau-sat.html", chu:"📖 Đọc bài kiến thức"},
 noiDung:`Em nghe lại buổi Bs. Phúc nói về sắt rồi soát lại mâm cơm nhà mình. Sắt trong thịt cá vào người dễ, sắt trong rau đậu thì kém và rất dễ bị trà, cà phê chặn.

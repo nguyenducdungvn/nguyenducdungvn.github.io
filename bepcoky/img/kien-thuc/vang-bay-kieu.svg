@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="Be Vietnam Pro, Arial, sans-serif" role="img" aria-label="Bảy kiểu rượu vang và nhiệt độ rót"><title>Bảy kiểu rượu vang và nhiệt độ rót</title>
+<rect width="1200" height="675" fill="#fbf6ee"/>
+<text x="600" y="86" text-anchor="middle" font-size="44" font-weight="700" fill="#3b2a1e">Bảy kiểu vang, rót ở bao nhiêu độ?</text>
+<text x="600" y="132" text-anchor="middle" font-size="26" font-weight="400" fill="#7a6555">Càng nhẹ, càng ngọt thì càng lạnh</text>
+<clipPath id="c0"><path d="M81 250 C70 315 84 350 102 350 C120 350 134 315 123 250 Z"/></clipPath><path d="M81 250 C70 315 84 350 102 350 C120 350 134 315 123 250 Z" fill="#fff"/><rect x="32" y="305" width="140" height="200" fill="#e0a030" clip-path="url(#c0)"/><path d="M81 250 C70 315 84 350 102 350 C120 350 134 315 123 250 Z" fill="none" stroke="#7a4a20" stroke-width="3"/><path d="M102 350V430M70 432H134" stroke="#7a4a20" stroke-width="5" stroke-linecap="round"/>
+<text x="102" y="484" text-anchor="middle" font-size="25" font-weight="700" fill="#3b2a1e">Vang ngọt</text>
+<text x="102" y="520" text-anchor="middle" font-size="23" font-weight="700" fill="#a8231a">6–8°C</text>
+<text x="102" y="554" text-anchor="middle" font-size="19" font-weight="400" fill="#7a6555">Sauternes</text>
+<clipPath id="c1"><path d="M252 190 C243 294 254 350 268 350 C282 350 293 294 284 190 Z"/></clipPath><path d="M252 190 C243 294 254 350 268 350 C282 350 293 294 284 190 Z" fill="#fff"/><rect x="198" y="230" width="140" height="200" fill="#f3dc8c" clip-path="url(#c1)"/><circle cx="262" cy="320" r="3" fill="#fff"/><circle cx="273" cy="300" r="3" fill="#fff"/><circle cx="265" cy="278" r="3" fill="#fff"/><circle cx="274" cy="256" r="3" fill="#fff"/><path d="M252 190 C243 294 254 350 268 350 C282 350 293 294 284 190 Z" fill="none" stroke="#7a4a20" stroke-width="3"/><path d="M268 350V430M236 432H300" stroke="#7a4a20" stroke-width="5" stroke-linecap="round"/>
+<text x="268" y="484" text-anchor="middle" font-size="25" font-weight="700" fill="#3b2a1e">Sủi tăm</text>
+<text x="268" y="520" text-anchor="middle" font-size="23" font-weight="700" fill="#a8231a">6–10°C</text>
+<text x="268" y="554" text-anchor="middle" font-size="19" font-weight="400" fill="#7a6555">Champagne,</text>
+<text x="268" y="580" text-anchor="middle" font-size="19" font-weight="400" fill="#7a6555">Prosecco</text>
+<clipPath id="c2"><path d="M404 215 C386 303 407 350 434 350 C461 350 482 303 464 215 Z"/></clipPath><path d="M404 215 C386 303 407 350 434 350 C461 350 482 303 464 215 Z" fill="#fff"/><rect x="364" y="301" width="140" height="200" fill="#f1e6a0" clip-path="url(#c2)"/><path d="M404 215 C386 303 407 350 434 350 C461 350 482 303 464 215 Z" fill="none" stroke="#7a4a20" stroke-width="3"/><path d="M434 350V430M402 432H466" stroke="#7a4a20" stroke-width="5" stroke-linecap="round"/>
+<text x="434" y="484" text-anchor="middle" font-size="25" font-weight="700" fill="#3b2a1e">Trắng nhẹ</text>
+<text x="434" y="520" text-anchor="middle" font-size="23" font-weight="700" fill="#a8231a">7–10°C</text>
+<text x="434" y="554" text-anchor="middle" font-size="19" font-weight="400" fill="#7a6555">Riesling,</text>
+<text x="434" y="580" text-anchor="middle" font-size="19" font-weight="400" fill="#7a6555">Pinot Grigio</text>
+<clipPath id="c3"><path d="M570 215 C552 303 573 350 600 350 C627 350 648 303 630 215 Z"/></clipPath><path d="M570 215 C552 303 573 350 600 350 C627 350 648 303 630 215 Z" fill="#fff"/><rect x="530" y="301" width="140" height="200" fill="#f2a3a8" clip-path="url(#c3)"/><path d="M570 215 C552 303 573 350 600 350 C627 350 648 303 630 215 Z" fill="none" stroke="#7a4a20" stroke-width="3"/><path d="M600 350V430M568 432H632" stroke="#7a4a20" stroke-width="5" stroke-linecap="round"/>
+<text x="600" y="484" text-anchor="middle" font-size="25" font-weight="700" fill="#3b2a1e">Hồng</text>
+<text x="600" y="520" text-anchor="middle" font-size="23" font-weight="700" fill="#a8231a">7–10°C</text>
+<text x="600" y="554" text-anchor="middle" font-size="19" font-weight="400" fill="#7a6555">nho đỏ</text>
+<text x="600" y="580" text-anchor="middle" font-size="19" font-weight="400" fill="#7a6555">ngâm vỏ ngắn</text>
+<clipPath id="c4"><path d="M736 215 C718 303 739 350 766 350 C793 350 814 303 796 215 Z"/></clipPath><path d="M736 215 C718 303 739 350 766 350 C793 350 814 303 796 215 Z" fill="#fff"/><rect x="696" y="301" width="140" height="200" fill="#e8c65c" clip-path="url(#c4)"/><path d="M736 215 C718 303 739 350 766 350 C793 350 814 303 796 215 Z" fill="none" stroke="#7a4a20" stroke-width="3"/><path d="M766 350V430M734 432H798" stroke="#7a4a20" stroke-width="5" stroke-linecap="round"/>
+<text x="766" y="484" text-anchor="middle" font-size="25" font-weight="700" fill="#3b2a1e">Trắng đậm</text>
+<text x="766" y="520" text-anchor="middle" font-size="23" font-weight="700" fill="#a8231a">10–13°C</text>
+<text x="766" y="554" text-anchor="middle" font-size="19" font-weight="400" fill="#7a6555">Chardonnay</text>
+<text x="766" y="580" text-anchor="middle" font-size="19" font-weight="400" fill="#7a6555">ủ gỗ sồi</text>
+<clipPath id="c5"><path d="M892 205 C870 299 897 350 932 350 C967 350 994 299 972 205 Z"/></clipPath><path d="M892 205 C870 299 897 350 932 350 C967 350 994 299 972 205 Z" fill="#fff"/><rect x="862" y="298" width="140" height="200" fill="#b03a4a" clip-path="url(#c5)"/><path d="M892 205 C870 299 897 350 932 350 C967 350 994 299 972 205 Z" fill="none" stroke="#7a4a20" stroke-width="3"/><path d="M932 350V430M900 432H964" stroke="#7a4a20" stroke-width="5" stroke-linecap="round"/>
+<text x="932" y="484" text-anchor="middle" font-size="25" font-weight="700" fill="#3b2a1e">Đỏ nhẹ</text>
+<text x="932" y="520" text-anchor="middle" font-size="23" font-weight="700" fill="#a8231a">khoảng 13°C</text>
+<text x="932" y="554" text-anchor="middle" font-size="19" font-weight="400" fill="#7a6555">Pinot Noir,</text>
+<text x="932" y="580" text-anchor="middle" font-size="19" font-weight="400" fill="#7a6555">Gamay</text>
+<clipPath id="c6"><path d="M1058 205 C1036 299 1063 350 1098 350 C1133 350 1160 299 1138 205 Z"/></clipPath><path d="M1058 205 C1036 299 1063 350 1098 350 C1133 350 1160 299 1138 205 Z" fill="#fff"/><rect x="1028" y="298" width="140" height="200" fill="#6e1626" clip-path="url(#c6)"/><path d="M1058 205 C1036 299 1063 350 1098 350 C1133 350 1160 299 1138 205 Z" fill="none" stroke="#7a4a20" stroke-width="3"/><path d="M1098 350V430M1066 432H1130" stroke="#7a4a20" stroke-width="5" stroke-linecap="round"/>
+<text x="1098" y="484" text-anchor="middle" font-size="25" font-weight="700" fill="#3b2a1e">Đỏ đậm</text>
+<text x="1098" y="520" text-anchor="middle" font-size="23" font-weight="700" fill="#a8231a">15–18°C</text>
+<text x="1098" y="554" text-anchor="middle" font-size="19" font-weight="400" fill="#7a6555">Cabernet,</text>
+<text x="1098" y="580" text-anchor="middle" font-size="19" font-weight="400" fill="#7a6555">Syrah</text>
+<text x="600" y="640" text-anchor="middle" font-size="23" font-weight="400" fill="#5a4a3d">Rót khoảng 1/3 ly, vang sủi rót cao hơn. Đã uống thì không lái xe.</text>
+</svg>

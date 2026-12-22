@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="Be Vietnam Pro, Arial, sans-serif" role="img" aria-label="Thời gian một lượt thi pha chế">
+<rect width="800" height="480" fill="#fff8ec"/>
+<text x="400" y="46" font-size="27" font-weight="700" fill="#A8231A" text-anchor="middle">Một lượt thi pha chế: 7 phút, 5 ly giống hệt</text><text x="400" y="76" font-size="17" font-weight="400" fill="#6d5a50" text-anchor="middle">Theo thể lệ kiểu Classic của Hiệp hội Bartender Quốc tế, bản 2024</text>
+<rect x="40" y="112" width="172" height="130" rx="14" fill="#5AA57A" stroke="#5AA57A" stroke-width="2"/>
+<text x="126.0" y="170" font-size="30" font-weight="700" fill="#17231c" text-anchor="middle">15 phút</text>
+<text x="126.0" y="204" font-size="20" font-weight="700" fill="#17231c" text-anchor="middle">Trang trí</text>
+<text x="126.0" y="268" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">cắt tỉa tại chỗ</text>
+<rect x="223" y="112" width="172" height="130" rx="14" fill="#a9d3e6" stroke="#a9d3e6" stroke-width="2"/>
+<text x="309.0" y="170" font-size="30" font-weight="700" fill="#17231c" text-anchor="middle">2 phút</text>
+<text x="309.0" y="204" font-size="20" font-weight="700" fill="#17231c" text-anchor="middle">Bày đồ</text>
+<text x="309.0" y="268" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">chưa được rót</text>
+<rect x="406" y="112" width="172" height="130" rx="14" fill="#F2C14E" stroke="#F2C14E" stroke-width="2"/>
+<text x="492.0" y="170" font-size="30" font-weight="700" fill="#17231c" text-anchor="middle">1 phút</text>
+<text x="492.0" y="204" font-size="20" font-weight="700" fill="#17231c" text-anchor="middle">Giới thiệu</text>
+<text x="492.0" y="268" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">kể ý tưởng</text>
+<rect x="589" y="112" width="172" height="130" rx="14" fill="#A8231A" stroke="#A8231A" stroke-width="2"/>
+<text x="675.0" y="170" font-size="30" font-weight="700" fill="#fff" text-anchor="middle">7 phút</text>
+<text x="675.0" y="204" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">Pha</text>
+<text x="675.0" y="268" font-size="16" font-weight="400" fill="#6d5a50" text-anchor="middle">không lố giờ</text>
+<path d="M108 324H152L130 350Z" fill="#c98a12"/>
+<path d="M94 308H166L130 350L94 308M130 350V388M110 390H150" fill="none" stroke="#7a4a20" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="130" y="420" font-size="17" font-weight="700" fill="#8a5a12" text-anchor="middle">nếm</text>
+<path d="M243 324H287L265 350Z" fill="#c98a12"/>
+<path d="M229 308H301L265 350L229 308M265 350V388M245 390H285" fill="none" stroke="#7a4a20" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="265" y="420" font-size="17" font-weight="700" fill="#8a5a12" text-anchor="middle">nếm</text>
+<path d="M378 324H422L400 350Z" fill="#c98a12"/>
+<path d="M364 308H436L400 350L364 308M400 350V388M380 390H420" fill="none" stroke="#7a4a20" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="400" y="420" font-size="17" font-weight="700" fill="#8a5a12" text-anchor="middle">nếm</text>
+<path d="M513 324H557L535 350Z" fill="#c98a12"/>
+<path d="M499 308H571L535 350L499 308M535 350V388M515 390H555" fill="none" stroke="#7a4a20" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="535" y="420" font-size="17" font-weight="700" fill="#8a5a12" text-anchor="middle">nếm</text>
+<path d="M648 324H692L670 350Z" fill="#0F8A5F"/>
+<path d="M634 308H706L670 350L634 308M670 350V388M650 390H690" fill="none" stroke="#7a4a20" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="670" y="420" font-size="17" font-weight="700" fill="#0F8A5F" text-anchor="middle">trưng bày</text>
+<text x="400" y="456" font-size="17" font-weight="400" fill="#2a1a14" text-anchor="middle">Tối đa 6 nguyên liệu và 7 cl rượu mỗi ly. Mực rượu năm ly phải bằng nhau.</text>
+</svg>

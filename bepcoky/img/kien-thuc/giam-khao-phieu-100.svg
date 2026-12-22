@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="Be Vietnam Pro, Arial, sans-serif" role="img" aria-label="Phiếu 100 điểm chấm rượu vang của OIV">
+<rect width="800" height="480" fill="#fff8ec"/>
+<text x="400" y="46" font-size="27" font-weight="700" fill="#A8231A" text-anchor="middle">Phiếu 100 điểm chấm rượu vang</text><text x="400" y="76" font-size="17" font-weight="400" fill="#6d5a50" text-anchor="middle">Theo quy tắc của OIV, nghị quyết năm 2025</text>
+<text x="150" y="130" font-size="21" font-weight="700" fill="#2a1a14" text-anchor="end">Nhìn</text>
+<rect x="168" y="104" width="130" height="38" rx="8" fill="#a9d3e6"/>
+<text x="312" y="132" font-size="24" font-weight="700" fill="#2a1a14" text-anchor="start">10</text>
+<text x="170" y="162" font-size="15.5" font-weight="400" fill="#6d5a50" text-anchor="start">độ trong, màu sắc</text>
+<text x="150" y="200" font-size="21" font-weight="700" fill="#2a1a14" text-anchor="end">Ngửi</text>
+<rect x="168" y="174" width="390" height="38" rx="8" fill="#F2C14E"/>
+<text x="572" y="202" font-size="24" font-weight="700" fill="#2a1a14" text-anchor="start">30</text>
+<text x="170" y="232" font-size="15.5" font-weight="400" fill="#6d5a50" text-anchor="start">sạch mùi, cường độ, phức hợp</text>
+<text x="150" y="270" font-size="21" font-weight="700" fill="#2a1a14" text-anchor="end">Nếm</text>
+<rect x="168" y="244" width="520" height="38" rx="8" fill="#c2573d"/>
+<text x="702" y="272" font-size="24" font-weight="700" fill="#2a1a14" text-anchor="start">40</text>
+<text x="170" y="302" font-size="15.5" font-weight="400" fill="#6d5a50" text-anchor="start">sạch vị, cường độ, cấu trúc, hậu vị</text>
+<text x="150" y="340" font-size="21" font-weight="700" fill="#2a1a14" text-anchor="end">Tổng thể</text>
+<rect x="168" y="314" width="260" height="38" rx="8" fill="#5AA57A"/>
+<text x="442" y="342" font-size="24" font-weight="700" fill="#2a1a14" text-anchor="start">20</text>
+<text x="170" y="372" font-size="15.5" font-weight="400" fill="#6d5a50" text-anchor="start">cân bằng, đánh giá chung</text>
+<rect x="70" y="396" width="210" height="54" rx="27" fill="#7d858c"/><text x="175" y="430" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">Bạc: từ 85</text>
+<rect x="295" y="396" width="210" height="54" rx="27" fill="#b07a08"/><text x="400" y="430" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">Vàng: từ 89</text>
+<rect x="520" y="396" width="210" height="54" rx="27" fill="#A8231A"/><text x="625" y="430" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">Vàng lớn: từ 93</text>
+</svg>
