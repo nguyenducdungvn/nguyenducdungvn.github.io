@@ -2,6 +2,10 @@
 
 Mỗi phiên làm việc ghi: ngày, đã làm gì, tệp đã sửa, việc còn dở, quyết định mới. Mới nhất ở trên.
 
+## 22/12/2026 (đêm) – Gỡ hẳn mục mời trà sữa
+
+Theo lời anh Dũng: thay "Mời Cô Kỹ ly trà sữa" bằng lời mời gửi trang cho một người bạn (`#moi-chia-se`). Ly trà sữa trong căn bếp đổi thành hộp quà "Rủ bạn". Xóa `tra-sua.js`, `img/qr-vib.svg`; đổi nút ở 9 bài kiểm chứng và `tools/kiem_chung.py`; `nha-chung/` lấy bản chung mới (không còn khối mời cà phê). Địa chỉ cũ `#moi-tra-sua` tự dẫn về mục mới.
+
 ## 22/12/2026 (tối) – Mở chuyên mục Pha chế & thi rượu, bảy bài
 
 **Yêu cầu (anh Dũng):** viết loạt bài về pha chế, phục vụ rượu, các cuộc thi: thể lệ, cách chấm, thí sinh làm gì, giám khảo làm gì; tách nhiều bài cho dễ đọc.

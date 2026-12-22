@@ -34,7 +34,7 @@
    PICTURE: căn bếp vẽ tay, cửa sổ đổi trời theo giờ, nồi phở bốc khói; hũ thịt chưng 3D xoay được
    COLOUR : đỏ ớt nhãn hũ + vàng nghệ huy hiệu + xanh lá trầu; nền trắng ấm, đêm là nâu nước tương
    TYPE   : Oswald (giống chữ trên nhãn) + Be Vietnam Pro; Dancing Script cho thơ & chữ ký
-   LAYOUT : bếp tràn màn đầu → về Bếp Cô Kỹ → gian hàng → em làm → nhật ký bếp → kiến thức → cùng Cô Kỹ → Tết → trà sữa
+   LAYOUT : bếp tràn màn đầu → về Bếp Cô Kỹ → gian hàng → em làm → nhật ký bếp → kiến thức → cùng Cô Kỹ → Tết → mời chia sẻ
    03/12/2026: bài cá nhân (chồng con, nội ngoại, vườn, sống khỏe, đi đây đó, bài hát) chuyển sang trang riêng của Cô Kỹ. */
 :root{color-scheme:light dark;
 --bg:light-dark(#fffdf8,#17110e);--ink:light-dark(#2a1a14,#f4eadf);--mute:light-dark(#6d5a50,#bba99c);
@@ -208,7 +208,7 @@ dialog .x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-ra
 .count span{font-size:13px}
 @media(max-width:760px){.tet{grid-template-columns:1fr}}
 
-/* thêm: hành trình, cùng cô kỹ, trà sữa */
+/* thêm: hành trình, cùng cô kỹ */
 .journey{margin-top:clamp(28px,4vw,48px)}
 .journey ol{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:j}
 .journey li{background:var(--paper);border-radius:18px;padding:16px;position:relative}
@@ -258,41 +258,8 @@ dialog .x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-ra
 .pick.pop{animation:pop .4s}@keyframes pop{0%{transform:scale(.92)}60%{transform:scale(1.04)}100%{transform:scale(1)}}
 @media(prefers-reduced-motion:reduce){.pick.pop{animation:none}}
 .tea{background:var(--paper)}
-.teagrid{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:clamp(24px,4vw,56px);align-items:center}
-.cup svg{width:100%;max-width:260px;display:block;margin:auto}
-.cup path#teaFill{transition:d .4s}
-.opts{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 18px}
-.opts button{min-height:64px;min-width:110px;border-radius:16px;border:0;background:var(--card);color:var(--ink);font:15px/1.3 "Be Vietnam Pro",system-ui,sans-serif;cursor:pointer;box-shadow:inset 0 0 0 2px var(--line);transition:transform .15s,box-shadow .15s}
-.opts button:hover{transform:translateY(-2px)}
-.opts button[aria-checked=true]{box-shadow:inset 0 0 0 3px var(--red)}
-.step{display:flex;align-items:center;gap:10px;margin:6px 0 4px;font-weight:700;font-size:17px}
-.step b{width:28px;height:28px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:15px;flex:none}
-.tnote{margin:0 0 12px;font-size:14.5px;color:var(--mute)}
-.banks{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:10px}
-.nh{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 6px 10px;border-radius:16px;background:var(--card);color:var(--ink);text-decoration:none;box-shadow:inset 0 0 0 1px var(--line);border:0;cursor:pointer;font:inherit;transition:transform .15s,box-shadow .15s}
-.nh:hover,.nh:focus-visible{transform:translateY(-2px);box-shadow:inset 0 0 0 2px var(--red),0 6px 16px rgba(80,30,10,.12)}
-.nh:active{transform:scale(.96)}
-.nh-l{width:52px;height:52px;border-radius:14px;background:#fff;display:grid;place-items:center;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.08)}
-.nh-l img{width:100%;height:100%;object-fit:contain}
-.nh-l b{font:700 15px "Be Vietnam Pro",sans-serif;color:#c62a1e}
-.nh-t{font-size:12.5px;line-height:1.25;text-align:center;font-weight:500}
-.nh i{position:absolute;top:-7px;right:-4px;font:600 10.5px/1 "Be Vietnam Pro",sans-serif;font-style:normal;background:var(--red);color:#fff;padding:4px 6px;border-radius:99px}
-.nh.them{display:none}.banks.mo .nh.them{display:flex}
-.teaok{margin:12px 0 0;padding:12px 14px;border-radius:14px;background:var(--card);box-shadow:inset 0 0 0 2px var(--leaf);font-size:15px}
-.teamore{margin-top:16px}
-.teamore summary{cursor:pointer;font-weight:600;color:var(--red);font-size:15px;padding:6px 0}
-.tea .pc-only{display:none}.tea.pc .pc-only{display:inline}.tea.pc .mb-only{display:none}
-.tea.pc .step-app{display:none}
-.tea.pc .teamore summary{color:var(--ink)}
-.bank{display:grid;grid-template-columns:200px minmax(0,1fr);gap:18px;margin-top:10px;background:var(--card);border-radius:18px;padding:16px;align-items:center}
-.bank .acc{margin:0 0 10px;font-size:17px}.bank .acc b{font-size:22px;letter-spacing:.5px}.bank .acc span{font-size:14px;color:var(--mute)}
-.bank .msg{margin:12px 0 0;font-size:14px;color:var(--mute)}
-.lnk{border:0;background:none;color:var(--red);font:600 14px "Be Vietnam Pro",sans-serif;text-decoration:underline;cursor:pointer;padding:4px}
-.qr.qrimg{margin:0;display:block;text-align:center;border:0;aspect-ratio:auto;background:#fff;padding:8px;border-radius:12px;color:#6d5a50;font-size:13px}.qr.qrimg img{width:100%;height:auto;image-rendering:pixelated}
-.qr{aspect-ratio:1;border-radius:12px;border:2px dashed var(--line);display:grid;place-content:center;text-align:center;font-size:14px;color:var(--mute)}
-.bank code{font-size:14px;background:var(--paper);padding:3px 8px;border-radius:8px}
-.tthanks{margin:16px 0 0;font-size:14px;color:var(--mute)}
-@media(max-width:700px){.teagrid{grid-template-columns:1fr}.cup svg{max-width:130px}.bank{grid-template-columns:1fr;justify-items:center;text-align:center}.qr{max-width:220px}.banks{grid-template-columns:repeat(3,minmax(0,1fr))}}
+#moi-chia-se .wrap{text-align:center}#moi-chia-se .lead{margin:8px auto 18px}
+.chia-nut{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.chia-bao{min-height:1.4em;margin-top:10px;color:var(--mute)}
 dialog .when{margin:0 0 6px}
 
 .ofields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0}
@@ -499,12 +466,6 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
 @media(max-width:700px){.today .nha-tt-l,.today .nha-tt-nut,.today .nha-tt-tim{justify-content:flex-start}}</style>
 <script>window.NHA_CONFIG={site:'bepcoky',counterUrl:''};</script>
 <script src="nha-chung/nha-chung.js" defer></script>
-<!-- TẠM ẨN MỜI TRÀ SỮA (11/12/2026, theo lời anh Dũng). BẬT LẠI: xoá dòng script ngay dưới (giữ dòng style cũng được). -->
-<script>document.documentElement.classList.add('an-tra-sua')</script>
-<style>.an-tra-sua #moi-tra-sua,.an-tra-sua [data-go="#moi-tra-sua"],.an-tra-sua a[href$="#moi-tra-sua"]{display:none!important}
-#moi-chia-se{display:none}.an-tra-sua #moi-chia-se{display:block}
-#moi-chia-se .wrap{text-align:center}#moi-chia-se .lead{margin:8px auto 18px}
-.chia-nut{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.chia-bao{min-height:1.4em;margin-top:10px;color:var(--mute)}</style>
 </head>
 <body>
 <div class="bep-chuoi"><nav data-nha="chuoi"></nav></div>
@@ -512,7 +473,7 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
   <nav class="nav" aria-label="Chính">
     <a class="logo" href="#top"><img src="favicon.svg?v=3" width="40" height="40" alt="" style="border-radius:10px;flex:none"><span>Bếp Cô Kỹ<small>Chọn đúng · Nấu lành · Khỏe đẹp</small></span></a>
     <div class="menu">
-      <a href="#gian-hang">Gian hàng</a><a href="#kien-thuc">Kiến thức</a><a href="#nhat-ky">Nhật ký bếp</a><a href="#em-lam">Em làm</a><a href="#cung-co-ky">Cùng Cô Kỹ</a><a href="youtube/">YouTube</a><a href="#ve-em">Về Bếp</a><a href="#moi-tra-sua">Trà sữa</a>
+      <a href="#gian-hang">Gian hàng</a><a href="#kien-thuc">Kiến thức</a><a href="#nhat-ky">Nhật ký bếp</a><a href="#em-lam">Em làm</a><a href="#cung-co-ky">Cùng Cô Kỹ</a><a href="youtube/">YouTube</a><a href="#ve-em">Về Bếp</a><a href="#moi-chia-se">Rủ bạn</a>
     </div>
     <a class="qbtn" href="#huong-dan" aria-label="Hướng dẫn sử dụng trang" title="Hướng dẫn">?</a>
     <a class="btn" href="#dat-hang">Đặt món</a>
@@ -645,11 +606,11 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
         </g>
         <g class="tag"><rect x="110" y="300" width="120" height="32" rx="16" fill="#2a1a14"/><text x="170" y="321" text-anchor="middle" fill="#fff" font-size="15" font-family="Be Vietnam Pro">Ăn gì?</text></g>
       </g>
-      <!-- ly trà sữa: Mời trà sữa -->
-      <g class="hot" data-go="#moi-tra-sua" tabindex="0" role="link" aria-label="Ly trà sữa – Mời Cô Kỹ ly trà sữa">
+      <!-- hộp quà: mời chia sẻ -->
+      <g class="hot" data-go="#moi-chia-se" tabindex="0" role="link" aria-label="Hộp quà – Gửi trang cho một người bạn">
         <ellipse class="ring" cx="338" cy="370" rx="34" ry="48"/>
-        <g class="lift"><path d="M346 318 l-8 32" stroke="#c62a1e" stroke-width="5" stroke-linecap="round"/><path d="M318 346 h40 l-5 58 h-30z" fill="#f6e3c8" stroke="#2a1a14" stroke-width="2"/><path d="M320 362 h36 l-3.6 40 h-28.8z" fill="#c9915a"/><circle cx="330" cy="396" r="3.5" fill="#2a1a14"/><circle cx="339" cy="398" r="3.5" fill="#2a1a14"/><circle cx="347" cy="395" r="3.5" fill="#2a1a14"/></g>
-        <g class="tag"><rect x="270" y="270" width="136" height="32" rx="16" fill="#2a1a14"/><text x="338" y="291" text-anchor="middle" fill="#fff" font-size="15" font-family="Be Vietnam Pro">Mời trà sữa</text></g>
+        <g class="lift"><rect x="318" y="366" width="42" height="38" rx="2" fill="#f0b566" stroke="#2a1a14" stroke-width="2"/><rect x="314" y="354" width="50" height="13" rx="2" fill="#f6c98a" stroke="#2a1a14" stroke-width="2"/><rect x="335" y="354" width="8" height="50" fill="#c62a1e"/><path d="M339 353 q-19 -20 -15 -5 q3 6 15 5 q19 -20 15 -5 q-3 6 -15 5" fill="none" stroke="#c62a1e" stroke-width="4" stroke-linejoin="round"/></g>
+        <g class="tag"><rect x="270" y="270" width="136" height="32" rx="16" fill="#2a1a14"/><text x="338" y="291" text-anchor="middle" fill="#fff" font-size="15" font-family="Be Vietnam Pro">Rủ bạn</text></g>
       </g>
       <!-- sách nấu ăn: Cùng Cô Kỹ -->
       <g class="hot" data-go="#cung-co-ky" tabindex="0" role="link" aria-label="Chồng sách – Cùng Cô Kỹ học nấu ăn, ngoại ngữ, làm đẹp">
@@ -707,7 +668,7 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
     </svg>
     <p class="hint">Bấm vào từng đồ vật trong bếp – các nhánh sẽ tỏa ra, chọn nhánh để ghé · <a href="#huong-dan">Lần đầu ghé thăm?</a></p>
     <div class="chips" aria-label="Các góc trong bếp">
-      <a href="#nhat-ky" id="tin-moi">🔔 Tin mới</a><a href="#gian-hang">Gian hàng</a><a href="#kien-thuc">Kiến thức bếp</a><a href="youtube/">▶ YouTube</a><a href="#em-lam">Em làm thế nào</a><a href="#nhat-ky">Nhật ký bếp</a><a href="#cung-co-ky">Cùng Cô Kỹ</a><a href="#ve-em">Về Bếp Cô Kỹ</a><a href="#moi-tra-sua">Mời trà sữa</a><a href="#huong-dan">Hướng dẫn</a>
+      <a href="#nhat-ky" id="tin-moi">🔔 Tin mới</a><a href="#gian-hang">Gian hàng</a><a href="#kien-thuc">Kiến thức bếp</a><a href="youtube/">▶ YouTube</a><a href="#em-lam">Em làm thế nào</a><a href="#nhat-ky">Nhật ký bếp</a><a href="#cung-co-ky">Cùng Cô Kỹ</a><a href="#ve-em">Về Bếp Cô Kỹ</a><a href="#moi-chia-se">Rủ bạn</a><a href="#huong-dan">Hướng dẫn</a>
     </div>
     <div class="reel" aria-label="Ảnh thật từ bếp nhà em – bấm để đọc chuyện"><div class="reel-track" id="reel"></div></div>
   </div>
@@ -995,43 +956,7 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
   </div>
 </section>
 
-<section class="band tea" id="moi-tra-sua">
-  <div class="wrap teagrid">
-    <div class="cup" aria-hidden="true">
-      <svg viewBox="0 0 200 260"><path d="M120 10 L104 90" stroke="#c62a1e" stroke-width="10" stroke-linecap="round"/><path d="M40 70 h120 l-14 170 q-2 12 -14 12 h-64 q-12 0 -14 -12z" fill="#f6e3c8" stroke="#2a1a14" stroke-width="4"/><path id="teaFill" d="M46 110 h108 l-11 128 q-1 8 -10 8 h-66 q-9 0 -10 -8z" fill="#c9915a"/><g id="boba" fill="#2a1a14"><circle cx="70" cy="226" r="8"/><circle cx="92" cy="232" r="8"/><circle cx="114" cy="228" r="8"/><circle cx="132" cy="220" r="7"/><circle cx="82" cy="212" r="7"/><circle cx="104" cy="214" r="7"/></g><rect x="34" y="58" width="132" height="16" rx="8" fill="#fff" stroke="#2a1a14" stroke-width="4"/></svg>
-    </div>
-    <div>
-      <h2>Mời Cô Kỹ ly trà sữa</h2>
-      <p class="lead">Đọc chuyện bếp thấy vui, học được món hay thì mời em ly trà sữa nhé – hai bước là xong ạ 😘</p>
-      <p class="step"><b>1</b> Chọn ly</p>
-      <div class="opts" role="radiogroup" aria-label="Chọn ly">
-        <button type="button" role="radio" aria-checked="false" data-v="25000">Ly nhỏ<br><b>25.000đ</b></button>
-        <button type="button" role="radio" aria-checked="true" data-v="35000">Ly vừa<br><b>35.000đ</b></button>
-        <button type="button" role="radio" aria-checked="false" data-v="50000">Ly to<br><b>50.000đ</b></button>
-      </div>
-      <div class="step-app">
-        <p class="step"><b>2</b> Bấm vào app ngân hàng các bác đang dùng</p>
-        <p class="tnote">App tự mở lên – nhiều app điền sẵn luôn số tài khoản, số tiền <b id="teaTien">35.000đ</b> và lời nhắn, các bác chỉ việc xác nhận.</p>
-        <div class="banks" id="teaBanks" aria-label="Chọn app ngân hàng"></div>
-        <p class="teaok" id="teaOk" role="status" hidden></p>
-      </div>
-      <details class="teamore" id="teaMore">
-        <summary><span class="pc-only">Trên máy tính: quét mã bằng app ngân hàng trên điện thoại</span><span class="mb-only">Không thấy app của mình? Quét mã hoặc chép số tài khoản</span></summary>
-        <div class="bank">
-          <figure class="qr qrimg"><img src="img/qr-vib.svg" width="330" height="330" alt="Mã VietQR chuyển khoản VIB 342668311 – TRAN THI KY"><figcaption>Quét bằng app ngân hàng</figcaption></figure>
-          <div>
-            <p class="acc">VIB · <b>342668311</b><br><span>TRAN THI KY (Trần Thị Kỹ)</span></p>
-            <button class="btn" type="button" id="accCopy">Chép số tài khoản</button>
-            <p class="msg">Lời nhắn: <code id="teaMsg">Tra sua Co Ky 35k</code> <button class="lnk" type="button" id="teaCopy">chép</button></p>
-          </div>
-        </div>
-      </details>
-      <p class="tthanks">Chuyển xong không cần báo em đâu ạ – tên các bác hiện trong sao kê, em ghi sổ hết 📒</p>
-    </div>
-  </div>
-</section>
-
-<!-- MỜI CHIA SẺ: chỉ hiện khi mục trà sữa đang tạm ẩn (lớp an-tra-sua ở <head>) -->
+<!-- MỜI CHIA SẺ (22/12/2026: thay hẳn mục mời trà sữa, theo lời anh Dũng) -->
 <section class="band tea" id="moi-chia-se">
   <div class="wrap">
     <h2>Gửi Bếp Cô Kỹ cho một người bạn</h2>
@@ -1049,7 +974,8 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
   var URL_TRANG = 'https://bepcoky.com/', sec = document.getElementById('moi-chia-se'), bao = document.getElementById('chiaBao');
   var may = sec.querySelector('[data-chia="may"]');
   if (!navigator.share) may.hidden = true;
-  if (document.documentElement.classList.contains('an-tra-sua') && location.hash === '#moi-tra-sua') history.replaceState(null, '', '#moi-chia-se');
+  // địa chỉ cũ của mục trà sữa
+  if (location.hash === '#moi-tra-sua') { history.replaceState(null, '', '#moi-chia-se'); addEventListener('load', function () { sec.scrollIntoView(); }); }
   may.addEventListener('click', function () {
     navigator.share({ title: 'Bếp Cô Kỹ', text: 'Trang bếp nhà làm có nguồn rõ ràng, bạn xem thử nhé', url: URL_TRANG }).catch(function () {});
   });
@@ -1113,7 +1039,7 @@ body.bep-nghi .loa-noi,body.bep-nghi #loaBep,body.bep-nghi .chip-loa{display:non
     <div><strong style="font:700 24px Oswald">Bếp Cô Kỹ</strong><p>Món nhà làm theo mẻ nhỏ. Uy tín – Chất lượng – 100% không chất bảo quản.</p></div>
     <div><strong>Đặt món</strong><p>Zalo: <a href="https://zalo.me/0342668311" target="_blank" rel="noopener">0342.668.311</a><br>Facebook: <a href="https://www.facebook.com/tran.ky.794" target="_blank" rel="noopener">Trần Thị Kỹ</a><br>YouTube: <a class="yt-foot" href="https://www.youtube.com/@bepcoky" target="_blank" rel="noopener"><span class="tri" aria-hidden="true"></span>Bếp Cô Kỹ · @bepcoky</a></p></div>
     <div><strong>Nhận thực đơn mỗi tuần</strong><p>Kết bạn Zalo Bếp Cô Kỹ, nhắn “thực đơn” – em gửi món mới mỗi cuối tuần.</p></div>
-    <div><small><b>Quyền riêng tư:</b> trang không dùng cookie quảng cáo, không lưu thông tin bạn nhập; phiếu đặt món chỉ tạo tin nhắn trên máy bạn. Bộ đếm lượt ghé chỉ dùng một mã ngẫu nhiên do trình duyệt tạo, không lưu IP, tên hay email.<br><a href="#kien-thuc">Kiến thức bếp</a> · <a href="#huong-dan">Hướng dẫn</a> · <a href="#cai-dat">Cài lên điện thoại</a> · <a href="#mien-tru">Miễn trừ trách nhiệm</a><br>© <span id="yr">2026</span> Trần Thị Kỹ · bepcoky.com<br><a href="#moi-tra-sua">Mời Cô Kỹ ly trà sữa</a></small></div>
+    <div><small><b>Quyền riêng tư:</b> trang không dùng cookie quảng cáo, không lưu thông tin bạn nhập; phiếu đặt món chỉ tạo tin nhắn trên máy bạn. Bộ đếm lượt ghé chỉ dùng một mã ngẫu nhiên do trình duyệt tạo, không lưu IP, tên hay email.<br><a href="#kien-thuc">Kiến thức bếp</a> · <a href="#huong-dan">Hướng dẫn</a> · <a href="#cai-dat">Cài lên điện thoại</a> · <a href="#mien-tru">Miễn trừ trách nhiệm</a><br>© <span id="yr">2026</span> Trần Thị Kỹ · bepcoky.com<br><a href="#moi-chia-se">Gửi trang cho một người bạn</a></small></div>
   </div>
 </footer>
 
@@ -1404,7 +1330,6 @@ if('serviceWorker' in navigator&&/^https?:/.test(location.protocol)){addEventLis
 </script>
 <script src="tin-moi.js?v=1"></script>
 <script src="menu-do-vat.js?v=4"></script>
-<script src="tra-sua.js"></script>
 <script src="giao-dien.js"></script>
 </body>
 </html>

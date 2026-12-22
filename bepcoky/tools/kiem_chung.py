@@ -104,7 +104,7 @@ def trang(b, tat_ca):
 <section class="more">
 <h2>Xem thêm</h2>
 <ul>{khac}</ul>
-<p class="cta"><a class="btn" href="{APP_URL}">Tự soi bằng ứng dụng</a> <a class="btn ghost" href="https://www.facebook.com/tran.ky.794" target="_blank" rel="noopener">Facebook của em</a> <a class="btn ghost" href="/#moi-tra-sua">Mời em ly trà sữa</a></p>
+<p class="cta"><a class="btn" href="{APP_URL}">Tự soi bằng ứng dụng</a> <a class="btn ghost" href="https://www.facebook.com/tran.ky.794" target="_blank" rel="noopener">Facebook của em</a> <a class="btn ghost" href="/#moi-chia-se">Gửi trang cho một người bạn</a></p>
 </section>
 </main>
 <footer><div class="wrap"><small>© 2026 Trần Thị Kỹ · bepcoky.com · <a href="/#mien-tru">Miễn trừ trách nhiệm</a> · Zalo <a href="https://zalo.me/0342668311" target="_blank" rel="noopener">0342.668.311</a> · <a href="https://www.facebook.com/tran.ky.794" target="_blank" rel="noopener">Facebook Trần Thị Kỹ</a></small></div></footer>

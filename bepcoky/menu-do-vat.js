@@ -14,7 +14,7 @@
     'cung-lam-dep': [['💄', 'Làm đẹp', '#cung-lam-dep'], ['🌸', 'Đẹp từ gốc', 'lam-dep/'], ['🔬', 'Vết nám & lột mặt', 'lam-dep/vet-nam-va-lot-mat.html'], ['🧴', 'Da có mấy lớp', 'lam-dep/da-co-may-lop.html']],
     'gian-hang': [['🫙', 'Gian hàng', '#gian-hang'], ['🛒', 'Đặt Bếp Cô Kỹ làm', '#dat-hang'], ['🦐', 'Em làm thế nào', '#em-lam'], ['🔎', 'Soi cùng Cô Kỹ', 'https://soi.bepcoky.com/'], ['🛡️', 'Kiểm chứng trước khi mua', '#cung-thong-tin']],
     'cung-an-gi': [['🍽️', 'Hôm nay ăn gì?', '#cung-an-gi'], ['🍳', 'Cùng nấu ăn', '#cung-nau-an'], ['📒', 'Nhật ký bếp', '#nhat-ky'], ['🛒', 'Đặt món nhà làm', '#dat-hang']],
-    'moi-tra-sua': [['🧋', 'Mời Cô Kỹ ly trà sữa', '#moi-tra-sua'], ['❓', 'Hướng dẫn', '#huong-dan'], ['📲', 'Cài lên điện thoại', '#cai-dat']],
+    'moi-chia-se': [['🎁', 'Rủ bạn', '#moi-chia-se'], ['❓', 'Hướng dẫn', '#huong-dan'], ['📲', 'Cài lên điện thoại', '#cai-dat']],
     'cung-co-ky': [['📖', 'Kiến thức bếp', '#kien-thuc'], ['🍳', 'Cùng nấu ăn', '#cung-nau-an'], ['🗣️', '5 từ tiếng Anh hôm nay', '#cung-ngoai-ngu'], ['💄', 'Làm đẹp', '#cung-lam-dep'], ['🌸', 'Đẹp từ gốc', 'lam-dep/'], ['🛍️', 'Đồ em dùng', '#cung-do-dung']],
     'nhat-ky': [['📒', 'Nhật ký bếp', '#nhat-ky'], ['🥬', 'Kim chi nhà làm', 'kien-thuc/kim-chi-nha-lam.html'], ['🍳', 'Chảo lồi giữa', 'kien-thuc/chao-loi-giua.html'], ['🔪', 'Rãnh trên lưỡi dao', 'kien-thuc/ranh-tren-luoi-dao.html'], ['🧽', 'Miếng rửa chén', 'kien-thuc/mieng-rua-chen.html'], ['🥣', 'Phễu lọc chóp nón', 'kien-thuc/pheu-loc-chop-non.html']],
     'tin-moi': function () { return window.TIN_MOI_NHANH ? window.TIN_MOI_NHANH() : [['📒', 'Nhật ký bếp', '#nhat-ky']]; },

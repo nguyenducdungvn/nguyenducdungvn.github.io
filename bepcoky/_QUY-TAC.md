@@ -31,7 +31,7 @@ Tệp này bắt đầu bằng dấu gạch dưới nên không hiện trên tra
 - Không đưa ảnh các con, ảnh chụp tin nhắn, giấy tờ tùy thân, địa chỉ nhà, số điện thoại hay danh sách đơn của khách.
 - Không xóa bài cũ, chỉ sửa hoặc bổ sung.
 - Không chép nguyên văn hay lấy ảnh của người khác.
-- Số tài khoản ngân hàng/VietQR (mục Mời trà sữa) chỉ đưa lên khi Cô Kỹ đồng ý.
+- Không để số tài khoản ngân hàng, mã QR, lời mời trà sữa hay cà phê (từ 22/12/2026). Thay bằng lời mời gửi trang cho một người bạn quan tâm (mục `#moi-chia-se`).
 
 ## Việc định kỳ
 - Mỗi tuần: xem bài mới đã lên trang, link Zalo còn chạy.
