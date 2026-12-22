@@ -54,9 +54,22 @@ for _s, _x in [('bong-ro', TRUNG), ('bong-ban', THAN), ('quyen-anh', TRUNG), ('t
                ('teqball', TRUNG), ('netball', TRUNG), ('floorball', TRUNG), ('ultimate', TRUNG),
                ('chay-dinh-huong', THAN), ('vat-tay', THAN), ('polo', TRUNG),
                ('mma', TRUNG), ('kickboxing', THAN), ('vo-co-truyen', TRUNG), ('vat-dan-toc', TRUNG), ('thai-cuc-quyen', THAN),
-               ('bong-cua', TRUNG), ('soft-tennis', THAN), ('bong-da-bai-bien', THAN), ('rugby-15', TRUNG)]:
+               ('bong-cua', TRUNG), ('soft-tennis', THAN), ('bong-da-bai-bien', THAN), ('rugby-15', TRUNG),
+               ('pilates', THAN), ('aerobic', THAN), ('hyrox', THAN), ('calisthenics', THAN),
+               ('lan-su-rong', TRUNG), ('ca-kheo', TRUNG), ('danh-quay', TRUNG), ('tha-dieu', TRUNG),
+               ('van-dieu-van-buom', TRUNG), ('luot-van-keo', TRUNG), ('cau-ca', TRUNG),
+               ('co-caro', TRUNG), ('the-thao-dien-tu', TRUNG), ('boccia-goalball', TRUNG), ('disc-golf', TRUNG),
+               ('bong-chuyen-hoi', TRUNG), ('korfball', TRUNG), ('mo-to-nuoc', TRUNG), ('co-vu', TRUNG),
+               ('powerlifting', TRUNG), ('bong-go', TRUNG), ('di-bo-duong-rung', TRUNG), ('sambo-kurash', TRUNG),
+               ('o-an-quan', TRUNG), ('bong-da-uc', TRUNG), ('bong-ne', TRUNG), ('roundnet', TRUNG),
+               ('nem-con', TRUNG), ('bridge', TRUNG), ('vuot-chuong-ngai', TRUNG), ('arnis', TRUNG),
+               ('bi-lac', TRUNG), ('capoeira', TRUNG), ('slackline', TRUNG), ('ban-sung-son', TRUNG)]:
     M[_s + '-cho-nguoi-moi'] = VD + _x
 M['co-tuong-cho-nguoi-moi'] = M['co-vua-cho-nguoi-moi'] = None  # đã có trong HTML
+# loạt tập thể hình: nhóm cơ và kế hoạch 12 tuần (tools/bai_the_hinh.py)
+for _s, _x in [('tap-nguc', TRUNG), ('tap-lung', THAN), ('tap-vai', THAN), ('tap-tay', TRUNG), ('tap-dui', THAN), ('tap-mong', TRUNG), ('tap-bung', THAN), ('lich-12-tuan', THAN), ('an-12-tuan', TRUNG)]:
+    M[_s + '-cho-nguoi-moi'] = VD + _x
+M['nghi-12-tuan-cho-nguoi-moi'] = 'Khó ngủ sau ngày dài? Thử <a href="'+G+'bai-viet/tho-4-7-8-truoc-khi-ngu.html" rel="noopener">thở 4-7-8 trước khi ngủ</a> ở Gieo Mầm Sức Khỏe.' + THAN
 
 def html(slug):
     x = M.get(slug)
