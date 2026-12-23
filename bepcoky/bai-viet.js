@@ -20,6 +20,20 @@
    số điện thoại hay thông tin của khách vào đây.
    ========================================================= */
 window.BAI_VIET = [
+{ngay:"2026-12-23", muc:"bep", tieuDe:"Gà ta hay gà tây cho bữa Noel, đêm giao thừa dương lịch?", anh:["kien-thuc/ga-tay-ga-ta.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/#ga", chu:"📖 Xem cả sáu bài về gà"},
+noiDung:`Cuối năm, con gà nào cũng bận 😂 Con thì lên đĩa luộc, con thì vào lò, con thì còn nằm trong tủ đá chờ người nhớ ra mà rã đông.
+
+Em viết liền sáu bài: gà tây khác gà ta thế nào, nướng gà tây từng bước, gà quay cho nhà ít người, món gà ta cho mâm lễ, cách chọn và sơ chế gà, và ăn không hết thì cất ra sao.
+
+Nhà bốn người thì một con gà ta là đẹp mâm. Nhà mười người hẵng tính tới gà tây các bác nhé.`},
+{ngay:"2026-12-23", muc:"bep", tieuDe:"Gà tây đông lạnh: nhớ rã đông trước mấy ngày", anh:["kien-thuc/ga-tay-lich-ra-dong.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/ga-tay-nuong-noel.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Con gà tây 5 kg cần 2–3 ngày trong ngăn mát mới tan hết đá. Ăn tối 31/12 thì sáng 27 đã phải chuyển nó xuống rồi ạ.
+
+Lỡ quên thì ngâm nước lạnh, gà để nguyên bao, 30 phút thay nước một lần. Đừng để trên bàn bếp cho nhanh, nhanh kiểu ấy là vi khuẩn mừng trước nhà mình.
+
+Muối bao nhiêu, nướng mấy tiếng, đo nhiệt chỗ nào, em viết đủ trong bài.`},
 {ngay:"2026-12-22", muc:"bep", tieuDe:"Pha chế và thi rượu: bảy bài, đọc xong xem thi như giám khảo", anh:["kien-thuc/ba-loai-cuoc-thi.svg"], nguon:"Bếp Cô Kỹ",
 link:{href:"kien-thuc/#pha-che", chu:"📖 Xem cả chuyên mục"},
 noiDung:`Nghe "thi rượu" cứ tưởng thi xem ai uống khỏe. Không phải đâu ạ, thi nghề thì càng tỉnh càng dễ thắng 😂

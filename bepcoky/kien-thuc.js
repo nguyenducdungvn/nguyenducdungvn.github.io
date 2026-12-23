@@ -1,6 +1,54 @@
 /* Tự sinh bởi _cong-cu/dung_kien_thuc.py – đừng sửa tay, sửa bài trong kien-thuc/_nguon/ rồi chạy lại. */
-window.KIEN_THUC_MUC = [{"k": "dung-cu", "t": "Dụng cụ bếp", "ic": "🔪"}, {"k": "an-toan", "t": "An toàn thực phẩm", "ic": "🛡️"}, {"k": "nguyen-lieu", "t": "Nguyên liệu & món", "ic": "🥬"}, {"k": "ruou-bia", "t": "Rượu – bia", "ic": "🍶"}, {"k": "pha-che", "t": "Pha chế & thi rượu", "ic": "🍸"}, {"k": "nuoc-mam", "t": "Nước mắm", "ic": "🐟"}, {"k": "gia-vi", "t": "Gia vị", "ic": "🌶️"}];
+window.KIEN_THUC_MUC = [{"k": "dung-cu", "t": "Dụng cụ bếp", "ic": "🔪"}, {"k": "an-toan", "t": "An toàn thực phẩm", "ic": "🛡️"}, {"k": "nguyen-lieu", "t": "Nguyên liệu & món", "ic": "🥬"}, {"k": "ga", "t": "Gà & gà tây", "ic": "🍗"}, {"k": "ruou-bia", "t": "Rượu – bia", "ic": "🍶"}, {"k": "pha-che", "t": "Pha chế & thi rượu", "ic": "🍸"}, {"k": "nuoc-mam", "t": "Nước mắm", "ic": "🐟"}, {"k": "gia-vi", "t": "Gia vị", "ic": "🌶️"}];
 window.KIEN_THUC = [
+{
+"slug": "mon-ga-ta-dip-le",
+"tieu_de": "Gà ta cho mâm lễ: luộc vàng da, hấp muối sả, gỏi xé phay, nấu nấm, và ba thực đơn đón năm mới",
+"muc": "ga",
+"anh": "ga-ta-bon-mon.svg",
+"tom_tat": "Năm món gà ta dễ làm cho Noel và Tết dương lịch, món nọ dùng nốt phần của món kia. Có mẹo luộc không nứt da, tỉ lệ nước trộn gỏi và thực đơn cho 4, 8 và 12 người.",
+"ngay": "2026-12-23"
+},
+{
+"slug": "ga-tay-nuong-noel",
+"tieu_de": "Gà tây nướng Noel, Tết dương lịch: rã đông mấy ngày, ướp bao nhiêu muối, nướng mấy tiếng",
+"muc": "ga",
+"anh": "ga-tay-lich-ra-dong.svg",
+"tom_tat": "Bốn việc quyết định con gà tây ngon hay khô là rã đông đủ ngày, ướp muối trước, đo nhiệt độ và cho thịt nghỉ. Có bảng thời gian theo cân nặng, lịch tính ngược cho đêm 24 và đêm 31.",
+"ngay": "2026-12-23"
+},
+{
+"slug": "ga-tay-khac-ga-ta",
+"tieu_de": "Gà tây khác gà ta thế nào: con nào nướng, con nào luộc, nhà mấy người thì mua",
+"muc": "ga",
+"anh": "ga-tay-ga-ta.svg",
+"tom_tat": "Gà tây to gấp ba, bốn lần gà ta, ức dày, ít mỡ nên dễ khô. Gà ta nhỏ, thịt săn, da vàng, hợp luộc và hấp. Có bảng so sánh, bảng dinh dưỡng và cách chọn theo số người ăn.",
+"ngay": "2026-12-23"
+},
+{
+"slug": "ga-tay-an-khong-het",
+"tieu_de": "Gà tây, gà quay ăn không hết: cất thế nào, để mấy ngày, nấu lại thành năm món mới",
+"muc": "ga",
+"anh": "ga-thua-cat-tu.svg",
+"tom_tat": "Lọc thịt khỏi xương, chia hộp nông, cất tủ lạnh trong 2 tiếng, ăn trong 3–4 ngày. Phần còn lại thành miến, cháo, gỏi, bánh mì, cơm rang mà không ai nhận ra đồ hôm qua.",
+"ngay": "2026-12-23"
+},
+{
+"slug": "ga-quay-thay-ga-tay",
+"tieu_de": "Gà quay thay gà tây: một con gà vừa lò, vừa túi tiền cho bữa Noel và đêm giao thừa dương lịch",
+"muc": "ga",
+"anh": "ga-quay-do-nhiet.svg",
+"tom_tat": "Nhà ít người, lò nhỏ thì một con gà 1,6 kg quay bơ lá thơm là đủ đẹp mâm. Có hai vị (bơ chanh kiểu Âu, mật ong ngũ vị kiểu mình), khay rau củ nướng cùng và bảng thời gian.",
+"ngay": "2026-12-23"
+},
+{
+"slug": "chon-va-so-che-ga",
+"tieu_de": "Chọn gà, sơ chế gà: phần nào nấu món gì, có nên rửa gà sống, thế nào là chín",
+"muc": "ga",
+"anh": "ga-phan-thit-mon.svg",
+"tom_tat": "Ức hợp món nhanh, đùi hợp món lâu, phao câu và da cổ thì bỏ. Không cần rửa gà sống dưới vòi. Thịt sát xương đỏ chưa chắc là sống, và nhiệt kế 74°C là câu trả lời chắc nhất.",
+"ngay": "2026-12-23"
+},
 {
 "slug": "tu-lam-whisky",
 "tieu_de": "Tự làm whisky tại nhà: khâu nào làm được, khâu nào đừng làm",

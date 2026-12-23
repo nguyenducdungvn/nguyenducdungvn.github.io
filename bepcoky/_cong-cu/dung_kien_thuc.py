@@ -7,7 +7,7 @@ Ra:     kien-thuc/<slug>.html, kien-thuc/index.html, kien-thuc.js (trang chủ �
 Chạy:   python3 _cong-cu/dung_kien_thuc.py      (cần: pip install markdown)
 
 Khối đầu bài:
-  slug, tieu_de, muc (dung-cu | an-toan | nguyen-lieu | ruou-bia | pha-che | nuoc-mam | gia-vi),
+  slug, tieu_de, muc (dung-cu | an-toan | nguyen-lieu | ga | ruou-bia | pha-che | nuoc-mam | gia-vi),
   anh, chu_thich_anh, anh2, chu_thich_anh2 (ảnh để trong img/kien-thuc/),
   tom_tat, ngay (YYYY-MM-DD), tham_khao,
   thu_tu (tùy chọn: số thứ tự khi các bài là một loạt đọc lần lượt).
@@ -22,6 +22,7 @@ MUC = [  # khóa, tên, biểu tượng, lời giới thiệu
     ('dung-cu', 'Dụng cụ bếp', '🔪', 'Dao, chảo, nồi, tạp dề… dùng đúng thì bền, mua đúng thì đỡ tiền.'),
     ('an-toan', 'An toàn thực phẩm', '🛡️', 'Những điều nhà mình nên biết để ăn ngon mà vẫn yên tâm.'),
     ('nguyen-lieu', 'Nguyên liệu & món', '🥬', 'Vì sao các cụ nấu thế – nhìn bằng con mắt bếp nhà.'),
+    ('ga', 'Gà & gà tây', '🍗', 'Chọn gà, sơ chế, luộc, quay, nướng gà tây cho dịp Noel và năm mới, và cách dùng nốt phần còn lại.'),
     ('ruou-bia', 'Rượu – bia', '🍶', 'Em không thích rượu bia, nhưng tìm hiểu để biết mà giới thiệu cho các bác. Uống để thưởng thức chứ đừng để say, đã uống rượu bia thì không lái xe. Tìm hiểu sâu hơn ở ứng dụng Thưởng thức rượu bia (đang phát triển, sắp mở tại ruoubia.bepcoky.com).'),
     ('pha-che', 'Pha chế & thi rượu', '🍸', 'Pha thế nào, rót cho ai trước, các cuộc thi chấm ra sao, thí sinh và giám khảo cần làm gì. Đọc để hiểu nghề, xem thi cho hay; uống thì chừng mực, đã uống thì không lái xe.'),
     ('nuoc-mam', 'Nước mắm', '🐟', 'Độ đạm, mắm nguyên chất – mắm pha chế, cách đọc nhãn và nêm cho vừa.'),

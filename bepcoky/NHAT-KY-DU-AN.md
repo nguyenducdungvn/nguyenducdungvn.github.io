@@ -2,6 +2,17 @@
 
 Mỗi phiên làm việc ghi: ngày, đã làm gì, tệp đã sửa, việc còn dở, quyết định mới. Mới nhất ở trên.
 
+## 23/12/2026 – Mở chuyên mục Gà & gà tây, sáu bài
+
+**Yêu cầu (anh Dũng):** viết các bài về gà, món gà, gà tây dịp Noel và Tết dương lịch, gà tây khác gà ta; kèm các câu hỏi để đăng trên tomomotti.com.
+
+**Đã làm (nhánh `bai-ga-ga-tay`), chuyên mục mới `ga`, hiện cho mọi khách, đọc theo thứ tự:**
+1. `ga-tay-khac-ga-ta` 2. `ga-tay-nuong-noel` 3. `ga-quay-thay-ga-tay` 4. `mon-ga-ta-dip-le` 5. `chon-va-so-che-ga` 6. `ga-tay-an-khong-het`
+- Sáu hình SVG tự vẽ, hai tin nhật ký bếp. Bs. Phúc số 0057. `sw.js` 2026-12-23b, `?v=20261223b` cho bai-viet.js, kien-thuc.js.
+- Tám câu hỏi về gà đăng ở kho nguyenducdungvn/tomomotti (trang Tò Mò Một Tí), theo mẫu của trang đó.
+
+**Lưu ý khi cập nhật:** bài 2 có lịch theo ngày 24/12 và 31/12, năm sau vẫn dùng được. Giá gà tây trong bài 1 là số 2016–2023, có giá mới thì thay. **Gợi ý kế tiếp:** vịt và ngỗng dịp lễ, gà cúng giao thừa Tết âm.
+
 ## 22/12/2026 (đêm) – Gỡ hẳn mục mời trà sữa
 
 Theo lời anh Dũng: thay "Mời Cô Kỹ ly trà sữa" bằng lời mời gửi trang cho một người bạn (`#moi-chia-se`). Ly trà sữa trong căn bếp đổi thành hộp quà "Rủ bạn". Xóa `tra-sua.js`, `img/qr-vib.svg`; đổi nút ở 9 bài kiểm chứng và `tools/kiem_chung.py`; `nha-chung/` lấy bản chung mới (không còn khối mời cà phê). Địa chỉ cũ `#moi-tra-sua` tự dẫn về mục mới.
@@ -70,7 +81,7 @@ Theo lời anh Dũng: thay "Mời Cô Kỹ ly trà sữa" bằng lời mời g�
 
 Khi anh Dũng chỉ nói "làm tiếp", làm theo thứ tự dưới đây. Mỗi việc: nhánh riêng → PR → bài viết thì gộp luôn (anh Dũng cho phép 22/12/2026) → báo anh link bài.
 
-**Trạng thái trang thật (07/12/2026):** đã gộp PR #4 (gỡ affiliate, tạm bỏ lịch YouTube, bài cơm nguội, bài trứng), PR #5 (👁 lượt xem, ♥ thả tim, chia sẻ cho mọi bài – `bai-dem.js`), PR #6 (bài chọn gạo, khung trỏ sang Gieo Mầm Sức Khỏe). `sw.js` bepcoky-2026-12-07e (PR #7). Kho kiến thức có 42 bài (22/12/2026).
+**Trạng thái trang thật (07/12/2026):** đã gộp PR #4 (gỡ affiliate, tạm bỏ lịch YouTube, bài cơm nguội, bài trứng), PR #5 (👁 lượt xem, ♥ thả tim, chia sẻ cho mọi bài – `bai-dem.js`), PR #6 (bài chọn gạo, khung trỏ sang Gieo Mầm Sức Khỏe). `sw.js` bepcoky-2026-12-07e (PR #7). Kho kiến thức có 48 bài (23/12/2026).
 
 **Việc anh Dũng phải tự làm (nhắc anh đầu buổi sau):**
 1. Dán `_dem/worker.js` vào Worker `bep-dem` trên Cloudflare rồi bấm Deploy (các bước ở `_dem/HUONG-DAN.md`, mục "Nâng cấp 07/12/2026"). Chưa làm thì thanh đếm chỉ hiện nút tim, chia sẻ; số lượt xem chưa hiện. Container cloud không gọi được workers.dev: kiểm bằng trình duyệt trên máy anh.
