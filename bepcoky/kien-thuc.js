@@ -2,6 +2,14 @@
 window.KIEN_THUC_MUC = [{"k": "dung-cu", "t": "Dụng cụ bếp", "ic": "🔪"}, {"k": "an-toan", "t": "An toàn thực phẩm", "ic": "🛡️"}, {"k": "nguyen-lieu", "t": "Nguyên liệu & món", "ic": "🥬"}, {"k": "ga", "t": "Gà & gà tây", "ic": "🍗"}, {"k": "ruou-bia", "t": "Rượu – bia", "ic": "🍶"}, {"k": "pha-che", "t": "Pha chế & thi rượu", "ic": "🍸"}, {"k": "nuoc-mam", "t": "Nước mắm", "ic": "🐟"}, {"k": "gia-vi", "t": "Gia vị", "ic": "🌶️"}];
 window.KIEN_THUC = [
 {
+"slug": "bua-com-khong-dien-thoai",
+"tieu_de": "Bữa cơm và viên kẹo: nấu gì để cả nhà quên cái điện thoại?",
+"muc": "nguyen-lieu",
+"anh": "bua-com-vien-keo.svg",
+"tom_tat": "Bs. Trần Văn Phúc ví phim truyền thống như bữa cơm, phim AI như viên kẹo ngọt lịm. Mượn ví dụ ấy, em gom năm kiểu món ai cũng phải đặt điện thoại xuống mới ăn được, cùng thực đơn bảy tối không màn hình.",
+"ngay": "2026-12-26"
+},
+{
 "slug": "mon-ga-ta-dip-le",
 "tieu_de": "Gà ta cho mâm lễ: luộc vàng da, hấp muối sả, gỏi xé phay, nấu nấm, và ba thực đơn đón năm mới",
 "muc": "ga",

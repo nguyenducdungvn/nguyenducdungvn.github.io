@@ -20,6 +20,13 @@
    số điện thoại hay thông tin của khách vào đây.
    ========================================================= */
 window.BAI_VIET = [
+{ngay:"2026-12-26", muc:"bep", tieuDe:"Bữa cơm và viên kẹo: nấu gì để cả nhà quên cái điện thoại?", anh:["kien-thuc/bua-com-vien-keo.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/bua-com-khong-dien-thoai.html", chu:"📖 Đọc cả bài"},
+noiDung:`Bs. Phúc bảo phim AI như viên kẹo, phim xưa như bữa cơm. Em nghe trúng nghề quá 😂
+
+Vậy là em gom năm kiểu món “khóa tay”: cuốn, nhúng, gỡ, nướng, tự ghép. Tay dính nước chấm thì ai còn vuốt điện thoại được nữa.
+
+Các bác thử ba tối một tuần thôi. Nhớ để cái rổ đựng máy ở góc bàn, máy của người nấu bỏ vào trước nhé.`},
 {ngay:"2026-12-23", muc:"bep", tieuDe:"Gà ta hay gà tây cho bữa Noel, đêm giao thừa dương lịch?", anh:["kien-thuc/ga-tay-ga-ta.svg"], nguon:"Bếp Cô Kỹ",
 link:{href:"kien-thuc/#ga", chu:"📖 Xem cả sáu bài về gà"},
 noiDung:`Cuối năm, con gà nào cũng bận 😂 Con thì lên đĩa luộc, con thì vào lò, con thì còn nằm trong tủ đá chờ người nhớ ra mà rã đông.

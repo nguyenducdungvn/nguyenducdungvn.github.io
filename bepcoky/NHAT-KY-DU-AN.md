@@ -2,6 +2,10 @@
 
 Mỗi phiên làm việc ghi: ngày, đã làm gì, tệp đã sửa, việc còn dở, quyết định mới. Mới nhất ở trên.
 
+## 26/12/2026 – Bài “Bữa cơm và viên kẹo”
+
+Bài `bua-com-khong-dien-thoai` (chuyên mục Nguyên liệu & món), theo buổi 146 của Bs. Trần Văn Phúc: năm kiểu món “khóa tay”, thực đơn bảy tối không màn hình. Hình SVG tự vẽ, một tin nhật ký bếp. `sw.js` 2026-12-26a, `?v=20261226a` cho bai-viet.js, kien-thuc.js.
+
 ## 23/12/2026 – Mở chuyên mục Gà & gà tây, sáu bài
 
 **Yêu cầu (anh Dũng):** viết các bài về gà, món gà, gà tây dịp Noel và Tết dương lịch, gà tây khác gà ta; kèm các câu hỏi để đăng trên tomomotti.com.
