@@ -20,6 +20,20 @@
    số điện thoại hay thông tin của khách vào đây.
    ========================================================= */
 window.BAI_VIET = [
+{ngay:"2026-12-27", muc:"bep", tieuDe:"Tết này không có 30: lịch làm dưa hành, dưa kiệu, thịt đông", anh:["kien-thuc/lich-dua-thit-dong-tet.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/#mam-tet", chu:"📖 Xem cả sáu bài"},
+noiDung:`Giao thừa năm nay rơi vào 29 tháng Chạp, tức 5/2/2027. Ai hẹn “30 Tết em làm” là hụt đấy ạ 😂
+
+Dưa hành muối quãng 18–20/1, dưa kiệu ngâm 22–23/1, thịt đông để tới 4/2 hẵng nấu cho tươi.
+
+Em viết liền sáu bài: nấu thịt đông, chữa nồi thịt không đông, gà nấu đông, dưa hành, dưa kiệu, và lịch từng ngày. Các bác lưu lại, tới ngày mở ra làm theo là thong thả.`},
+{ngay:"2026-12-27", muc:"bep", tieuDe:"Thịt đông: bao nhiêu bì cho một cân thịt?", anh:["kien-thuc/thit-dong-ti-le.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/thit-dong-mien-bac.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Một cân chân giò, hai lạng bì. Ít bì thì thành canh, nhiều bì thì thành cục tẩy 😜
+
+Muốn nước trong thì lửa nhỏ, hé vung, chịu khó hớt bọt. Trước khi múc ra bát, để một thìa nước vào ngăn mát 10 phút, đông là yên tâm.
+
+Còn lỡ sáng ra nó vẫn lỏng, em có hẳn một bài chữa nồi thịt đông có chuyện.`},
 {ngay:"2026-12-26", muc:"bep", tieuDe:"Bữa cơm và viên kẹo: nấu gì để cả nhà quên cái điện thoại?", anh:["kien-thuc/bua-com-vien-keo.svg"], nguon:"Bếp Cô Kỹ",
 link:{href:"kien-thuc/bua-com-khong-dien-thoai.html", chu:"📖 Đọc cả bài"},
 noiDung:`Bs. Phúc bảo phim AI như viên kẹo, phim xưa như bữa cơm. Em nghe trúng nghề quá 😂

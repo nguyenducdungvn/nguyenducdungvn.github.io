@@ -1,6 +1,54 @@
 /* Tự sinh bởi _cong-cu/dung_kien_thuc.py – đừng sửa tay, sửa bài trong kien-thuc/_nguon/ rồi chạy lại. */
-window.KIEN_THUC_MUC = [{"k": "dung-cu", "t": "Dụng cụ bếp", "ic": "🔪"}, {"k": "an-toan", "t": "An toàn thực phẩm", "ic": "🛡️"}, {"k": "nguyen-lieu", "t": "Nguyên liệu & món", "ic": "🥬"}, {"k": "ga", "t": "Gà & gà tây", "ic": "🍗"}, {"k": "ruou-bia", "t": "Rượu – bia", "ic": "🍶"}, {"k": "pha-che", "t": "Pha chế & thi rượu", "ic": "🍸"}, {"k": "nuoc-mam", "t": "Nước mắm", "ic": "🐟"}, {"k": "gia-vi", "t": "Gia vị", "ic": "🌶️"}];
+window.KIEN_THUC_MUC = [{"k": "dung-cu", "t": "Dụng cụ bếp", "ic": "🔪"}, {"k": "an-toan", "t": "An toàn thực phẩm", "ic": "🛡️"}, {"k": "nguyen-lieu", "t": "Nguyên liệu & món", "ic": "🥬"}, {"k": "mam-tet", "t": "Thịt đông & dưa hành", "ic": "🧧"}, {"k": "ga", "t": "Gà & gà tây", "ic": "🍗"}, {"k": "ruou-bia", "t": "Rượu – bia", "ic": "🍶"}, {"k": "pha-che", "t": "Pha chế & thi rượu", "ic": "🍸"}, {"k": "nuoc-mam", "t": "Nước mắm", "ic": "🐟"}, {"k": "gia-vi", "t": "Gia vị", "ic": "🌶️"}];
 window.KIEN_THUC = [
+{
+"slug": "thit-ga-nau-dong",
+"tieu_de": "Thịt gà nấu đông: nhẹ bụng hơn, trong hơn, hợp nhà ngại mỡ",
+"muc": "mam-tet",
+"anh": "thit-ga-nau-dong.svg",
+"tom_tat": "Nửa con gà già, ít bì hoặc vài cái chân gà là thành bát thịt đông thanh, thơm nấm hương. Có cách làm từng bước và bảng so với thịt đông chân giò.",
+"ngay": "2026-12-27"
+},
+{
+"slug": "thit-dong-mien-bac",
+"tieu_de": "Thịt đông miền Bắc: bao nhiêu bì cho một cân thịt, nấu sao cho trong và rung rinh",
+"muc": "mam-tet",
+"anh": "thit-dong-ti-le.svg",
+"tom_tat": "Một cân chân giò đi với khoảng 200 g bì, nước xâm xấp, lửa nhỏ và cái muôi hớt bọt. Có bảng tỉ lệ, từng bước nấu, mẹo thử đông trước khi múc ra bát.",
+"ngay": "2026-12-27"
+},
+{
+"slug": "thit-dong-chua-hong",
+"tieu_de": "Thịt đông không đông, bị đục, bị cứng: chữa từng ca, cất tủ mấy ngày",
+"muc": "mam-tet",
+"anh": "thit-dong-chua-hong.svg",
+"tom_tat": "Thịt không đông phần lớn vì ít bì hoặc nhiều nước, đun lại là cứu được. Có bảng bắt bệnh, cách cất tủ, cách xử lý bát thịt đã chảy nước.",
+"ngay": "2026-12-27"
+},
+{
+"slug": "hanh-kieu-lich-lam-tet",
+"tieu_de": "Hành, kiệu và lịch làm dưa, nấu thịt đông đón Tết Đinh Mùi 2027",
+"muc": "mam-tet",
+"anh": "lich-dua-thit-dong-tet.svg",
+"tom_tat": "Tết năm nay không có 30, giao thừa rơi vào 29 tháng Chạp tức 5/2/2027. Có lịch từng ngày cho dưa hành, dưa kiệu, thịt đông, cách phân biệt hành với kiệu và ăn bao nhiêu là vừa.",
+"ngay": "2026-12-27"
+},
+{
+"slug": "dua-kieu-ngam-chua-ngot",
+"tieu_de": "Dưa kiệu trắng giòn: ngâm giấm đường kiểu miền Nam, ngâm nước mắm kiểu miền Trung",
+"muc": "mam-tet",
+"anh": "dua-kieu-hai-kieu.svg",
+"tom_tat": "Kiệu ngon ở khâu làm sạch và làm héo, nước ngâm chỉ là chuyện sau. Có tỉ lệ cho 1 kg kiệu, cách làm khi trời không nắng, và lời giải có cần phèn chua hay không.",
+"ngay": "2026-12-27"
+},
+{
+"slug": "dua-hanh-muoi-chua",
+"tieu_de": "Dưa hành: ngâm cho bớt hăng, bao nhiêu muối một lít nước, muối từ ngày nào thì kịp Tết",
+"muc": "mam-tet",
+"anh": "dua-hanh-lich-len-men.svg",
+"tom_tat": "Một cân hành, một lít nước, 50 g muối hạt, nén ngập và chờ 10–15 ngày. Có cách khử hăng, bảng chữa hũ dưa nổi váng, dưa khú, và một thứ tuyệt đối không cho vào hũ.",
+"ngay": "2026-12-27"
+},
 {
 "slug": "bua-com-khong-dien-thoai",
 "tieu_de": "Bữa cơm và viên kẹo: nấu gì để cả nhà quên cái điện thoại?",

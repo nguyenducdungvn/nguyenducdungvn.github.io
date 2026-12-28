@@ -2,6 +2,16 @@
 
 Mỗi phiên làm việc ghi: ngày, đã làm gì, tệp đã sửa, việc còn dở, quyết định mới. Mới nhất ở trên.
 
+## 27/12/2026 – Mở chuyên mục Thịt đông & dưa hành, sáu bài
+
+**Yêu cầu (anh Dũng):** tìm hiểu và viết loạt bài về thịt đông, dưa hành, dưa kiệu.
+
+**Đã làm (nhánh `bai-thit-dong-dua-hanh`), chuyên mục mới `mam-tet`, hiện cho mọi khách, đọc theo thứ tự:**
+1. `thit-dong-mien-bac` 2. `thit-dong-chua-hong` 3. `thit-ga-nau-dong` 4. `dua-hanh-muoi-chua` 5. `dua-kieu-ngam-chua-ngot` 6. `hanh-kieu-lich-lam-tet`
+- Sáu hình SVG tự vẽ, hai tin nhật ký bếp. Bs. Phúc số 0063 (muối dưa). `sw.js` 2026-12-27a, `?v=20261227a` cho bai-viet.js, kien-thuc.js.
+
+**Lưu ý khi cập nhật:** bài 6 có lịch riêng cho Tết Đinh Mùi 2027 (tháng Chạp thiếu, giao thừa 5/2/2027), sang năm phải tính lại bảng, hình và tiêu đề. Tỉ lệ là mức gom từ nguồn, chưa phải công thức Cô Kỹ tự nấu; Cô Kỹ có tỉ lệ riêng thì sửa lại. **Gợi ý kế tiếp:** bánh chưng, giò xào, canh măng, hành ngâm giấm nhanh.
+
 ## 26/12/2026 – Bài “Bữa cơm và viên kẹo”
 
 Bài `bua-com-khong-dien-thoai` (chuyên mục Nguyên liệu & món), theo buổi 146 của Bs. Trần Văn Phúc: năm kiểu món “khóa tay”, thực đơn bảy tối không màn hình. Hình SVG tự vẽ, một tin nhật ký bếp. `sw.js` 2026-12-26a, `?v=20261226a` cho bai-viet.js, kien-thuc.js.
@@ -85,7 +95,7 @@ Theo lời anh Dũng: thay "Mời Cô Kỹ ly trà sữa" bằng lời mời g�
 
 Khi anh Dũng chỉ nói "làm tiếp", làm theo thứ tự dưới đây. Mỗi việc: nhánh riêng → PR → bài viết thì gộp luôn (anh Dũng cho phép 22/12/2026) → báo anh link bài.
 
-**Trạng thái trang thật (07/12/2026):** đã gộp PR #4 (gỡ affiliate, tạm bỏ lịch YouTube, bài cơm nguội, bài trứng), PR #5 (👁 lượt xem, ♥ thả tim, chia sẻ cho mọi bài – `bai-dem.js`), PR #6 (bài chọn gạo, khung trỏ sang Gieo Mầm Sức Khỏe). `sw.js` bepcoky-2026-12-07e (PR #7). Kho kiến thức có 48 bài (23/12/2026).
+**Trạng thái trang thật (07/12/2026):** đã gộp PR #4 (gỡ affiliate, tạm bỏ lịch YouTube, bài cơm nguội, bài trứng), PR #5 (👁 lượt xem, ♥ thả tim, chia sẻ cho mọi bài – `bai-dem.js`), PR #6 (bài chọn gạo, khung trỏ sang Gieo Mầm Sức Khỏe). `sw.js` bepcoky-2026-12-07e (PR #7). Kho kiến thức có 55 bài (27/12/2026).
 
 **Việc anh Dũng phải tự làm (nhắc anh đầu buổi sau):**
 1. Dán `_dem/worker.js` vào Worker `bep-dem` trên Cloudflare rồi bấm Deploy (các bước ở `_dem/HUONG-DAN.md`, mục "Nâng cấp 07/12/2026"). Chưa làm thì thanh đếm chỉ hiện nút tim, chia sẻ; số lượt xem chưa hiện. Container cloud không gọi được workers.dev: kiểm bằng trình duyệt trên máy anh.
