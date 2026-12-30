@@ -20,6 +20,11 @@
    số điện thoại hay thông tin của khách vào đây.
    ========================================================= */
 window.BAI_VIET = [
+{ngay:"2026-12-30", muc:"bep", tieuDe:"Mâm cơm giàu canxi, magie, vitamin D: nấu gì để bớt phải uống viên", anh:["kien-thuc/mam-com-giau-canxi-magie-vitamin-d.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/mam-com-giau-canxi-magie-vitamin-d.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Bs. Phúc gọi canxi, magie, vitamin D là “tam giác vàng”. Lên mâm thì dễ nhớ lắm: cá nhỏ kho nhừ ăn cả xương, đậu phụ, sữa chua lo canxi; hạt bí, vừng, đậu, rau lá lo magie; cá béo, trứng và chút nắng lo vitamin D.
+
+Nồi nước hầm xương thì ngon thật mà canxi chẳng có bao nhiêu, các bác đừng trông vào nước nhé. Bài có bảng số liệu và ba mâm mẫu nấu được ngay.`},
 {ngay:"2026-12-27", muc:"bep", tieuDe:"Tết này không có 30: lịch làm dưa hành, dưa kiệu, thịt đông", anh:["kien-thuc/lich-dua-thit-dong-tet.svg"], nguon:"Bếp Cô Kỹ",
 link:{href:"kien-thuc/#mam-tet", chu:"📖 Xem cả sáu bài"},
 noiDung:`Giao thừa năm nay rơi vào 29 tháng Chạp, tức 5/2/2027. Ai hẹn “30 Tết em làm” là hụt đấy ạ 😂

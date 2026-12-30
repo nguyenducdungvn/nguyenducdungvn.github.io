@@ -2,6 +2,14 @@
 window.KIEN_THUC_MUC = [{"k": "dung-cu", "t": "Dụng cụ bếp", "ic": "🔪"}, {"k": "an-toan", "t": "An toàn thực phẩm", "ic": "🛡️"}, {"k": "nguyen-lieu", "t": "Nguyên liệu & món", "ic": "🥬"}, {"k": "mam-tet", "t": "Thịt đông & dưa hành", "ic": "🧧"}, {"k": "ga", "t": "Gà & gà tây", "ic": "🍗"}, {"k": "ruou-bia", "t": "Rượu – bia", "ic": "🍶"}, {"k": "pha-che", "t": "Pha chế & thi rượu", "ic": "🍸"}, {"k": "nuoc-mam", "t": "Nước mắm", "ic": "🐟"}, {"k": "gia-vi", "t": "Gia vị", "ic": "🌶️"}];
 window.KIEN_THUC = [
 {
+"slug": "mam-com-giau-canxi-magie-vitamin-d",
+"tieu_de": "Mâm cơm giàu canxi, magie, vitamin D: nấu gì để bớt phải uống viên",
+"muc": "nguyen-lieu",
+"anh": "mam-com-giau-canxi-magie-vitamin-d.svg",
+"tom_tat": "Cá nhỏ ăn cả xương, đậu phụ, sữa chua lo phần canxi; rau lá, đậu, hạt, gạo lứt lo phần magie; cá béo, trứng và chút nắng lo vitamin D. Kèm bảng số liệu, ba mâm mẫu và mẹo nấu để không hao.",
+"ngay": "2026-12-30"
+},
+{
 "slug": "thit-ga-nau-dong",
 "tieu_de": "Thịt gà nấu đông: nhẹ bụng hơn, trong hơn, hợp nhà ngại mỡ",
 "muc": "mam-tet",
