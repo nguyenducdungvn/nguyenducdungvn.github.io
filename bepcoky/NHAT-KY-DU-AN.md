@@ -2,6 +2,10 @@
 
 Mỗi phiên làm việc ghi: ngày, đã làm gì, tệp đã sửa, việc còn dở, quyết định mới. Mới nhất ở trên.
 
+## 31/12/2026 – Gắn mã đếm Cloudflare Web Analytics
+
+Gắn mã trước `</body>` ở 72 trang công khai và trong hai công cụ dựng trang (`_cong-cu/dung_kien_thuc.py`, `tools/kiem_chung.py`) để bảng myweb có số lượt xem. Không gắn ở `quan-ly/` (có ô nhập PIN), `soi/` (trang chuyển hướng) và `404.html`. **Trang viết tay mới (vd `lam-dep/`) phải chép đoạn mã này.**
+
 ## 27/12/2026 – Mở chuyên mục Thịt đông & dưa hành, sáu bài
 
 **Yêu cầu (anh Dũng):** tìm hiểu và viết loạt bài về thịt đông, dưa hành, dưa kiệu.

@@ -47,6 +47,9 @@ def doc_nguon():
         bai.append(meta)
     return sorted(bai, key=lambda b: (b['thu_tu'], b['slug']))
 
+# Mã đếm Cloudflare Web Analytics (cho bảng myweb); trang viết tay cũng phải có đoạn này trước </body>
+MA_DEM = """<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0ba3352fac154366a291db322a62b2e0"}'></script><!-- End Cloudflare Web Analytics -->"""
+
 def trang(b, tat_ca):
     url = f"{SITE}/kiem-chung/{b['slug']}.html"
     t, d = html.escape(b['tieu_de']), html.escape(b['mo_ta'])
@@ -109,6 +112,7 @@ def trang(b, tat_ca):
 </main>
 <footer><div class="wrap"><small>© 2026 Trần Thị Kỹ · bepcoky.com · <a href="/#mien-tru">Miễn trừ trách nhiệm</a> · Zalo <a href="https://zalo.me/0342668311" target="_blank" rel="noopener">0342.668.311</a> · <a href="https://www.facebook.com/tran.ky.794" target="_blank" rel="noopener">Facebook Trần Thị Kỹ</a></small></div></footer>
 <script src="/bai-dem.js?v=1" defer></script>
+{MA_DEM}
 </body>
 </html>
 '''

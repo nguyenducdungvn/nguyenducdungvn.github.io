@@ -58,6 +58,9 @@ def ngay_vn(d):
 CSS = open(os.path.join(GOC, '_cong-cu', 'kien-thuc.css'), encoding='utf-8').read()
 
 
+# Mã đếm Cloudflare Web Analytics (cho bảng myweb); trang viết tay cũng phải có đoạn này trước </body>
+MA_DEM = """<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0ba3352fac154366a291db322a62b2e0"}'></script><!-- End Cloudflare Web Analytics -->"""
+
 def khung(tieu_de, mo_ta, url, anh_og, than, ve='../'):
     return f'''<!DOCTYPE html>
 <html lang="vi">
@@ -92,6 +95,7 @@ def khung(tieu_de, mo_ta, url, anh_og, than, ve='../'):
 <footer><div class="wrap"><small>© 2026 Trần Thị Kỹ · bepcoky.com · <a href="{ve}#mien-tru">Miễn trừ trách nhiệm</a> · Zalo <a href="https://zalo.me/0342668311" target="_blank" rel="noopener">0342.668.311</a> · <a href="https://www.facebook.com/tran.ky.794" target="_blank" rel="noopener">Facebook Trần Thị Kỹ</a></small></div></footer>
 <script src="{ve}giao-dien.js"></script>
 <script src="{ve}bai-dem.js?v=1" defer></script>
+{MA_DEM}
 </body>
 </html>
 '''

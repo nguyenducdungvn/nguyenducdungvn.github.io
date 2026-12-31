@@ -63,4 +63,5 @@ const C=[
 let n=0;document.getElementById('st').innerHTML=C.map(([h,l])=>`<section class="st"><h3>${h}</h3><ol start="${n+1}">${l.map(([t,u])=>{n++;return u?`<li><a href="${u}">${t}</a><span class="badge">Đọc</span> <span data-bai-so="ld-${u.replace('.html','')}"></span></li>`:`<li><span>${t}</span></li>`}).join('')}</ol></section>`).join('');
 }</script>
 <script src="../bai-dem.js?v=1" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "0ba3352fac154366a291db322a62b2e0"}'></script><!-- End Cloudflare Web Analytics -->
 </body></html>
