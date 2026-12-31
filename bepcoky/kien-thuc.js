@@ -2,6 +2,14 @@
 window.KIEN_THUC_MUC = [{"k": "dung-cu", "t": "Dụng cụ bếp", "ic": "🔪"}, {"k": "an-toan", "t": "An toàn thực phẩm", "ic": "🛡️"}, {"k": "nguyen-lieu", "t": "Nguyên liệu & món", "ic": "🥬"}, {"k": "mam-tet", "t": "Thịt đông & dưa hành", "ic": "🧧"}, {"k": "ga", "t": "Gà & gà tây", "ic": "🍗"}, {"k": "ruou-bia", "t": "Rượu – bia", "ic": "🍶"}, {"k": "pha-che", "t": "Pha chế & thi rượu", "ic": "🍸"}, {"k": "nuoc-mam", "t": "Nước mắm", "ic": "🐟"}, {"k": "gia-vi", "t": "Gia vị", "ic": "🌶️"}];
 window.KIEN_THUC = [
 {
+"slug": "am-nuoc-nha-minh",
+"tieu_de": "Ấm nước nhà mình: đun mấy phút, để được bao lâu, đun lại có sao không?",
+"muc": "an-toan",
+"anh": "am-nuoc-nha-minh.svg",
+"tom_tat": "Đun sôi 3 phút, đựng bình sạch có nắp, dùng trong 24 đến 48 giờ. Đun lại vài lần không thành thuốc độc. Kèm chuyện cặn trắng đáy ấm, nước lọc nấu canh, nước ép thay nước lọc và mấy lời mời mua nước “thần kỳ”.",
+"ngay": "2026-12-31"
+},
+{
 "slug": "mam-com-giau-canxi-magie-vitamin-d",
 "tieu_de": "Mâm cơm giàu canxi, magie, vitamin D: nấu gì để bớt phải uống viên",
 "muc": "nguyen-lieu",

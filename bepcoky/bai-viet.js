@@ -20,6 +20,11 @@
    số điện thoại hay thông tin của khách vào đây.
    ========================================================= */
 window.BAI_VIET = [
+{ngay:"2026-12-31", muc:"bep", tieuDe:"Ấm nước nhà mình: đun mấy phút, để được bao lâu, đun lại có sao không?", anh:["kien-thuc/am-nuoc-nha-minh.svg"], nguon:"Bếp Cô Kỹ",
+link:{href:"kien-thuc/am-nuoc-nha-minh.html", chu:"📖 Đọc bài kiến thức"},
+noiDung:`Sôi già thêm 3 phút, bình sạch đậy nắp, dùng trong 24 đến 48 giờ. Đun lại vài lần không thành thuốc độc đâu các bác ạ, cái đáng lo là để lâu nhiễm khuẩn.
+
+Bài có thêm chuyện cặn trắng đáy ấm, nước ép thay nước lọc, và ba câu hỏi lại khi có người mời mua nước “thần kỳ”.`},
 {ngay:"2026-12-30", muc:"bep", tieuDe:"Mâm cơm giàu canxi, magie, vitamin D: nấu gì để bớt phải uống viên", anh:["kien-thuc/mam-com-giau-canxi-magie-vitamin-d.svg"], nguon:"Bếp Cô Kỹ",
 link:{href:"kien-thuc/mam-com-giau-canxi-magie-vitamin-d.html", chu:"📖 Đọc bài kiến thức"},
 noiDung:`Bs. Phúc gọi canxi, magie, vitamin D là “tam giác vàng”. Lên mâm thì dễ nhớ lắm: cá nhỏ kho nhừ ăn cả xương, đậu phụ, sữa chua lo canxi; hạt bí, vừng, đậu, rau lá lo magie; cá béo, trứng và chút nắng lo vitamin D.
